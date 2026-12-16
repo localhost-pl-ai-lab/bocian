@@ -11,10 +11,10 @@ Wyniki wszystkich prób są w katalogu [`wyniki`](../wyniki), a opis metod w [ra
 | [`jezyk`](jezyk) | 22 zadania językowe z Open PL LLM Leaderboard | SGLang i lm-evaluation-harness |
 | [`when2call`](when2call) | kiedy użyć narzędzia, a kiedy dopytać lub odmówić | polska wersja danych¹, klucz OpenRouter |
 | [`agentbench`](agentbench) | zadania w terminalu i bazie danych | polska wersja danych¹, Docker, AgentBench |
-| [`bfcl`](bfcl) | wywołania funkcji, Berkeley po polsku | polska wersja danych¹, bfcl-eval 2025.12.17 |
-| [`tau2`](tau2) | obsługa klienta, τ²-bench | polska wersja danych¹, biblioteka tau2 |
+| [`bfcl`](bfcl) | wywołania funkcji, Berkeley po polsku (1040 zadań) | bfcl-eval 2025.12.17 |
+| [`tau2`](tau2) | obsługa klienta, τ²-bench po polsku (150 spraw) | biblioteka tau2, klucz OpenRouter |
 
-¹ Polskich wersji danych nie ma w tym repozytorium. Skrypt pokazuje sposób pomiaru i oceny.
+¹ Tych danych nie ma w repozytorium. Skrypt pokazuje sposób pomiaru i oceny.
 
 Polecenia poniżej uruchamiaj z głównego katalogu repozytorium. Zakładają serwer SGLang z [głównego README](../README.md).
 Dla llama.cpp użyj adresu `http://127.0.0.1:18080/v1`.
@@ -75,7 +75,11 @@ python3 testy/jezyk/lbscore.py wyniki/nowe/jezyk
 
 `lbscore.py` liczy średnią według wzoru z Open PL LLM Leaderboard i wypisuje brakujące zadania.
 
+## Berkeley i τ²-bench
+
+Polskie dane są w repozytorium. Instrukcje: [`bfcl/README.md`](bfcl/README.md) i [`tau2/README.md`](tau2/README.md).
+
 ## Licencje
 
-Nasze skrypty: Apache-2.0. `tau2/agent_metrics.py` pochodzi z [τ²-bench](https://github.com/sierra-research/tau2-bench) (MIT, `tau2/LICENSE`).
+Nasze skrypty: Apache-2.0. Dane i `agent_metrics.py` w `tau2` pochodzą z [τ²-bench](https://github.com/sierra-research/tau2-bench) (MIT, `tau2/LICENSE`), a dane w `bfcl` z [BFCL](https://github.com/ShishirPatil/gorilla) (Apache-2.0, `bfcl/NOTICE.md`).
 `jezyk/lm-eval-bocian.patch` zmienia [lm-evaluation-harness](https://github.com/speakleash/lm-evaluation-harness) i jest na jego licencji (MIT).

@@ -6,3 +6,6 @@ wyniki/nowe/
 /lm-evaluation-harness/
 /bocian-tokenizer/
 *.gguf
+/tau2-bench/
+/venv-tau2/
+/venv-bfcl/

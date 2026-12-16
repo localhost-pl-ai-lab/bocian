@@ -1,0 +1,18 @@
+{
+  "kind": "text-only-pack-v1",
+  "draft_sha256": "8ce4ec69e5e0144ea2c891f84269217f79cd14d7bbe2260351b5fe1e852d4d1b",
+  "content_approval": {
+    "content_sha256": "8ce4ec69e5e0144ea2c891f84269217f79cd14d7bbe2260351b5fe1e852d4d1b",
+    "reviewed_by": "Bocian team (pending native review)"
+  },
+  "voice": null,
+  "files": {
+    "pack.yaml": "cfcf8cad183651c5e5c1102f9135b551edb133b257b4ead5fb2e6af4df791629",
+    "tasks/retail.metadata.json": "f3c4ffa7a6514e7dbeb15d7abb24e5fd7fff4555a785c8cd91ec730d3554ced3",
+    "regional/retail.json": "3907e2563e77fab4e71fdd78fb730043b0835e2ac09cf7f4edd2ca1e7b5d0ffb",
+    "tasks/telecom.metadata.json": "5d5d5b9f53afc65b4a612ef7a59289c8f04dc6ad62beda6574d64a384a6b507c",
+    "regional/telecom.json": "1c82580637dcc23a550559ec14775d470d5593acf7d007d64f90bf6ef422ab35",
+    "tasks/airline.metadata.json": "a809a5c55a7b569479006b5c499116e3e5e710e6096f1f7cdd8ed3c77ac9b00d",
+    "regional/airline.json": "1d5dd816e707fe576e7791c95c3dfe67494d06c3ae0f0c025fabe16aab30fe20"
+  }
+}

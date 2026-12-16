@@ -1,0 +1,400 @@
+{"id": "simple_python_0", "ground_truth": [{"calculate_triangle_area": {"base": [10], "height": [5], "unit": ["units", "jednostki", ""]}}]}
+{"id": "simple_python_1", "ground_truth": [{"math.factorial": {"number": [5]}}]}
+{"id": "simple_python_2", "ground_truth": [{"math.hypot": {"x": [4], "y": [5], "z": ["", 0]}}]}
+{"id": "simple_python_3", "ground_truth": [{"algebra.quadratic_roots": {"a": [1], "b": [-3], "c": [2]}}]}
+{"id": "simple_python_4", "ground_truth": [{"solve_quadratic_equation": {"a": [2], "b": [6], "c": [5]}}]}
+{"id": "simple_python_5", "ground_truth": [{"solve_quadratic": {"a": [3], "b": [-11], "c": [-4], "root_type": ["all"]}}]}
+{"id": "simple_python_6", "ground_truth": [{"solve_quadratic": {"a": [2], "b": [5], "c": [3]}}]}
+{"id": "simple_python_7", "ground_truth": [{"calculate_circumference": {"radius": [100], "unit": ["mm", "milimetry", "millimeters"]}}]}
+{"id": "simple_python_8", "ground_truth": [{"geometry.area_circle": {"radius": [10], "units": ["meters", ""]}}]}
+{"id": "simple_python_9", "ground_truth": [{"geometry.calculate_area_circle": {"radius": [5], "unit": ["units", "jednostki", ""]}}]}
+{"id": "simple_python_10", "ground_truth": [{"calculate_area": {"base": [6], "height": [10], "unit": ["cm", ""]}}]}
+{"id": "simple_python_11", "ground_truth": [{"calculate_triangle_area": {"base": [10], "height": [5]}}]}
+{"id": "simple_python_12", "ground_truth": [{"geometry.circumference": {"radius": [3], "units": ["cm", ""]}}]}
+{"id": "simple_python_13", "ground_truth": [{"calculate_area_under_curve": {"function": ["x**2", "lambda x: x**2", "y=x**2"], "interval": [[1.0, 3.0]], "method": ["", "trapezoidal"]}}]}
+{"id": "simple_python_14", "ground_truth": [{"calculate_derivative": {"function": ["3x**2 + 2x - 1", "lambda x: 3x**2 + 2x - 1"], "x_value": ["", 0.0]}}]}
+{"id": "simple_python_15", "ground_truth": [{"integrate": {"function": ["x**3", "lambda x: x**3"], "start_x": [-2], "end_x": [3], "method": ["simpson"]}}]}
+{"id": "simple_python_16", "ground_truth": [{"calculus.derivative": {"function": ["2x**2", "lambda x: 2x**2"], "value": [1], "function_variable": ["x", ""]}}]}
+{"id": "simple_python_17", "ground_truth": [{"get_prime_factors": {"number": [450], "formatted": [true, ""]}}]}
+{"id": "simple_python_18", "ground_truth": [{"number_analysis.prime_factors": {"number": [123456]}}]}
+{"id": "simple_python_19", "ground_truth": [{"math.gcd": {"num1": [40], "num2": [50]}}]}
+{"id": "simple_python_20", "ground_truth": [{"math.hcf": {"number1": [36], "number2": [24]}}]}
+{"id": "simple_python_21", "ground_truth": [{"number_theory.gcd": {"number1": [36], "number2": [48]}}]}
+{"id": "simple_python_22", "ground_truth": [{"math.gcd": {"num1": [12], "num2": [15]}}]}
+{"id": "simple_python_23", "ground_truth": [{"prime_factorize": {"number": [60], "return_type": ["dictionary"]}}]}
+{"id": "simple_python_24", "ground_truth": [{"math.gcd": {"num1": [12], "num2": [18]}}]}
+{"id": "simple_python_25", "ground_truth": [{"calculate_final_velocity": {"height": [150], "initial_velocity": [0, ""], "gravity": [9.81, ""]}}]}
+{"id": "simple_python_26", "ground_truth": [{"calculate_velocity": {"distance": [50], "duration": [2], "unit": ["", "km/h"]}}]}
+{"id": "simple_python_27", "ground_truth": [{"final_velocity": {"initial_velocity": [10], "acceleration": [2], "time": [5]}}]}
+{"id": "simple_python_28", "ground_truth": [{"calculate_displacement": {"initial_velocity": [10], "time": [5], "acceleration": [9.8]}}]}
+{"id": "simple_python_29", "ground_truth": [{"calculate_final_speed": {"initial_speed": [0, ""], "time": [5], "gravity": [-9.81, ""]}}]}
+{"id": "simple_python_30", "ground_truth": [{"kinematics.final_velocity_from_distance": {"acceleration": [4], "distance": [300], "initial_velocity": ["", 0.0]}}]}
+{"id": "simple_python_31", "ground_truth": [{"calculate_final_velocity": {"initial_velocity": [0], "acceleration": [9.8], "time": [5]}}]}
+{"id": "simple_python_32", "ground_truth": [{"calculate_final_speed": {"initial_velocity": [0], "height": [100], "gravity": [9.8, ""]}}]}
+{"id": "simple_python_33", "ground_truth": [{"get_directions": {"start_location": ["Wroc\u0142aw", "Wroclaw", "Wroc\u0142aw, Polska", "Wroclaw, Polska", "Wroc\u0142aw, Poland", "Wroclaw, Poland"], "end_location": ["Pozna\u0144", "Poznan", "Pozna\u0144, Polska", "Poznan, Polska", "Pozna\u0144, Poland", "Poznan, Poland"], "route_type": ["fastest", ""]}}]}
+{"id": "simple_python_34", "ground_truth": [{"travel_itinerary_generator": {"destination": ["Zakopane", "Zakopane, Polska", "Zakopane, Poland"], "days": [7], "daily_budget": [400], "exploration_type": ["nature"]}}]}
+{"id": "simple_python_35", "ground_truth": [{"vegan_restaurant.find_nearby": {"location": ["Krak\u00f3w", "Krakow", "Cracow", "Krak\u00f3w, ma\u0142opolskie", "Krak\u00f3w, malopolskie", "Krakow, ma\u0142opolskie", "Krakow, malopolskie", "Krak\u00f3w, Polska", "Krakow, Polska", "Krak\u00f3w, Poland", "Krakow, Poland", "Cracow, Poland"], "operating_hours": [23]}}]}
+{"id": "simple_python_36", "ground_truth": [{"get_shortest_driving_distance": {"origin": ["Warszawa", "Warsaw", "Warszawa, Polska", "Warszawa, Poland", "Warsaw, Poland"], "destination": ["Gda\u0144sk", "Gdansk", "Gda\u0144sk, Polska", "Gdansk, Polska", "Gda\u0144sk, Poland", "Gdansk, Poland"], "unit": ["km", ""]}}]}
+{"id": "simple_python_37", "ground_truth": [{"route.estimate_time": {"start_location": ["Gda\u0144sk", "Gdansk", "Gda\u0144sk, Polska", "Gdansk, Polska", "Gda\u0144sk, Poland", "Gdansk, Poland"], "end_location": ["Zakopane", "Zakopane, Polska", "Zakopane, Poland"], "stops": [["Warszawa", "Kielce"], ["Kielce", "Warszawa"], ["Warsaw", "Kielce"], ["Kielce", "Warsaw"]]}}]}
+{"id": "simple_python_38", "ground_truth": [{"calculate_electrostatic_potential": {"charge1": [1e-09], "charge2": [2e-09], "distance": [0.05], "constant": ["", 8990000000.0]}}]}
+{"id": "simple_python_39", "ground_truth": [{"calculate_electric_field": {"charge": [2], "distance": [3], "permitivity": ["", 8.854e-12]}}]}
+{"id": "simple_python_40", "ground_truth": [{"calculate_magnetic_field": {"current": [5], "radius": [4], "permeability": ["", 125700000000.0]}}]}
+{"id": "simple_python_41", "ground_truth": [{"electromagnetic_force": {"charge1": [5], "charge2": [7], "distance": [3], "medium_permittivity": ["", 8.854e-12]}}]}
+{"id": "simple_python_42", "ground_truth": [{"calculate_resonant_frequency": {"inductance": [0.05], "capacitance": [0.0001], "round_off": ["", 2]}}]}
+{"id": "simple_python_43", "ground_truth": [{"calculate_magnetic_field_strength": {"current": [20], "distance": [10], "permeability": ["", 1.257e-06]}}]}
+{"id": "simple_python_44", "ground_truth": [{"calculate_electric_field_strength": {"charge": [0.01], "distance": [4], "medium": ["", "vacuum"]}}]}
+{"id": "simple_python_45", "ground_truth": [{"thermo.calculate_energy": {"mass": [100], "phase_transition": ["vaporization"], "substance": ["woda", "water", ""]}}]}
+{"id": "simple_python_46", "ground_truth": [{"calculate_final_temperature": {"mass1": [20], "temperature1": [30], "mass2": [15], "temperature2": [60], "specific_heat_capacity": ["", 4.2]}}]}
+{"id": "simple_python_47", "ground_truth": [{"get_boiling_melting_points": {"substance": ["woda", "water"], "sea_level": [5000]}}]}
+{"id": "simple_python_48", "ground_truth": [{"calculate_density": {"mass": [45], "volume": [15], "unit": ["", "kg/m\u00b3"]}}]}
+{"id": "simple_python_49", "ground_truth": [{"calc_absolute_pressure": {"atm_pressure": [1], "gauge_pressure": [2]}}]}
+{"id": "simple_python_50", "ground_truth": [{"entropy_change.calculate": {"substance": ["l\u00f3d", "lod", "ice"], "mass": [1], "initial_temperature": [0], "final_temperature": [100], "pressure": ["", 1]}}]}
+{"id": "simple_python_51", "ground_truth": [{"calculate_entropy_change": {"initial_temp": [300], "final_temp": [400], "heat_capacity": [5], "isothermal": ["", true]}}]}
+{"id": "simple_python_52", "ground_truth": [{"calc_heat_capacity": {"temp": [298], "volume": [10], "gas": ["powietrze", "air", ""]}}]}
+{"id": "simple_python_53", "ground_truth": [{"fetch_DNA_sequence": {"DNA_id": ["DNA123"], "format": ["", "fasta"], "upstream": ["", 0]}}]}
+{"id": "simple_python_54", "ground_truth": [{"get_protein_sequence": {"gene": ["BRCA1"], "species": ["Homo sapiens", ""]}}]}
+{"id": "simple_python_55", "ground_truth": [{"biology.get_cell_info": {"cell_type": ["ludzka", "kom\u00f3rka ludzka", "komorka ludzka", "ludzka kom\u00f3rka", "ludzka komorka", "human"], "detailed": [true]}}]}
+{"id": "simple_python_56", "ground_truth": [{"cellbio.get_proteins": {"cell_compartment": ["b\u0142ona kom\u00f3rkowa", "blona komorkowa", "b\u0142ona plazmatyczna", "blona plazmatyczna", "plasma membrane"], "include_description": ["", true, false]}}]}
+{"id": "simple_python_57", "ground_truth": [{"calculate_cell_density": {"optical_density": [0.6], "dilution": [5], "calibration_factor": [1000000000.0, ""]}}]}
+{"id": "simple_python_58", "ground_truth": [{"cell_biology.function_lookup": {"molecule": ["syntaza ATP", "ATP synthase"], "organelle": ["mitochondria", "mitochondrium"], "specific_function": [true]}}]}
+{"id": "simple_python_59", "ground_truth": [{"calculate_molecular_weight": {"compound": ["C6H12O6"], "to_unit": ["grams/mole", "g/mol"]}}]}
+{"id": "simple_python_60", "ground_truth": [{"mutation_type.find": {"snp_id": ["rs6034464"], "species": ["Homo sapiens", ""]}}]}
+{"id": "simple_python_61", "ground_truth": [{"diabetes_prediction": {"weight": [150], "height": [70], "activity_level": ["lightly active"]}}]}
+{"id": "simple_python_62", "ground_truth": [{"analyze_dna_sequence": {"sequence": ["AGTCGATCGAACGTACGTACG"], "reference_sequence": ["AGTCCATCGAACGTACGTACG"], "mutation_type": ["substitution", ""]}}]}
+{"id": "simple_python_63", "ground_truth": [{"genetics.calculate_similarity": {"species1": ["cz\u0142owiek", "czlowiek", "Human", "human"], "species2": ["szympans", "Chimp", "chimp", "Chimpanzee", "chimpanzee"], "format": ["percentage", ""]}}]}
+{"id": "simple_python_64", "ground_truth": [{"calculate_genotype_frequency": {"allele_frequency": [0.3], "genotype": ["AA"]}}]}
+{"id": "simple_python_65", "ground_truth": [{"calculate_density": {"country": ["Polska", "Poland"], "year": ["2022"], "population": [38000000], "land_area": [312000]}}]}
+{"id": "simple_python_66", "ground_truth": [{"ecology_data.precipitation_stats": {"location": ["Puszcza Bia\u0142owieska", "Puszcza Bialowieska", "Bia\u0142owie\u017ca Forest", "Bialowieza Forest"], "time_frame": ["six_months"]}}]}
+{"id": "simple_python_67", "ground_truth": [{"identify_bird": {"color": ["zielony", "green"], "habitat": ["las", "forest"], "size": ["small"]}}]}
+{"id": "simple_python_68", "ground_truth": [{"forest_growth_forecast": {"location": ["Bieszczadzki Park Narodowy", "Bieszczady National Park"], "years": [5], "include_human_impact": [true]}}]}
+{"id": "simple_python_69", "ground_truth": [{"ecology.get_turtle_population": {"location": ["rzeka Bug", "Bug", "Bug River"], "year": [2020], "species": [true]}}]}
+{"id": "simple_python_70", "ground_truth": [{"calculate_vehicle_emission": {"vehicle_type": ["gas"], "miles_driven": [1500], "emission_factor": ["", 355.48]}}]}
+{"id": "simple_python_71", "ground_truth": [{"generate_DNA_sequence": {"length": [100], "preferences": [["G", "C"], ["C", "G"]]}}]}
+{"id": "simple_python_72", "ground_truth": [{"calculate_fitness": {"trait_values": [[0.8, 0.7]], "trait_contributions": [[0.4, 0.6]]}}]}
+{"id": "simple_python_73", "ground_truth": [{"population_projections": {"country": ["Polska", "Poland"], "years": [20], "growth_rate": ["", 1.2]}}]}
+{"id": "simple_python_74", "ground_truth": [{"calculate_bacteria_evolution_rate": {"start_population": [5000], "duplication_frequency": [1], "duration": [6], "generation_time": [20, ""]}}]}
+{"id": "simple_python_75", "ground_truth": [{"elephant_population_estimate": {"current_population": [35000], "growth_rate": [0.015], "years": [5]}}]}
+{"id": "simple_python_76", "ground_truth": [{"prediction.evolution": {"species": ["Homo Sapiens", "homo sapiens", "Homo sapiens"], "years": [50], "model": ["Darwin"]}}]}
+{"id": "simple_python_77", "ground_truth": [{"restaurant.find_nearby": {"location": ["Pozna\u0144", "Poznan", "Pozna\u0144, wielkopolskie", "Poznan, wielkopolskie", "Pozna\u0144, Polska", "Poznan, Polska", "Pozna\u0144, Poland", "Poznan, Poland"], "dietary_preference": [["Vegan"]]}}]}
+{"id": "simple_python_78", "ground_truth": [{"average_temperature": {"location": ["\u0141\u00f3d\u017a", "Lodz", "\u0141\u00f3d\u017a, Polska", "Lodz, Polska", "\u0141\u00f3d\u017a, Poland", "Lodz, Poland"], "days": [3], "temp_unit": ["Celsius"]}}]}
+{"id": "simple_python_79", "ground_truth": [{"create_histogram": {"data": [[85, 90, 88, 92, 86, 89, 91]], "bins": [5]}}]}
+{"id": "simple_python_80", "ground_truth": [{"find_restaurants": {"location": ["Mokot\u00f3w, Warszawa", "Mokotow, Warszawa", "Mokot\u00f3w, Warsaw", "Mokotow, Warsaw", "Mokot\u00f3w", "Mokotow"], "food_type": ["kuchnia tajska", "tajska", "tajskie", "Thai"], "number": [5], "dietary_requirements": [["wega\u0144skie"], ["weganskie"], ["wega\u0144ska"], ["weganska"], ["vegan"], ["Vegan"]]}}]}
+{"id": "simple_python_81", "ground_truth": [{"map_routing.fastest_route": {"start_location": ["Warszawa", "Warsaw", "Warszawa, Polska", "Warszawa, Poland", "Warsaw, Poland"], "end_location": ["Pozna\u0144", "Poznan", "Pozna\u0144, Polska", "Poznan, Polska", "Pozna\u0144, Poland", "Poznan, Poland"], "avoid_tolls": [true]}}]}
+{"id": "simple_python_82", "ground_truth": [{"calculate_average": {"numbers": [[12.0, 15.0, 18.0, 20.0, 21.0, 26.0, 30.0]]}}]}
+{"id": "simple_python_83", "ground_truth": [{"calculate_distance": {"coord1": [[52.2297, 21.0122]], "coord2": [[40.7128, -74.006]], "unit": ["kilometers"]}}]}
+{"id": "simple_python_84", "ground_truth": [{"calculate_bmi": {"weight": [85], "height": [180], "unit": ["metric", ""]}}]}
+{"id": "simple_python_85", "ground_truth": [{"geo_distance.calculate": {"start_location": ["Katowice", "Katowice, \u015bl\u0105skie", "Katowice, slaskie", "Katowice, Polska", "Katowice, Poland"], "end_location": ["Lublin", "Lublin, lubelskie", "Lublin, Polska", "Lublin, Poland"], "units": ["kilometers"]}}]}
+{"id": "simple_python_86", "ground_truth": [{"city_distance.find_shortest": {"start_city": ["Szczecin", "Szczecin, Polska", "Szczecin, Poland"], "end_city": ["Rzesz\u00f3w", "Rzeszow", "Rzesz\u00f3w, Polska", "Rzeszow, Polska", "Rzesz\u00f3w, Poland", "Rzeszow, Poland"], "transportation": ["poci\u0105g", "pociag", "train"], "allow_transfer": [true]}}]}
+{"id": "simple_python_87", "ground_truth": [{"array_sort": {"list": [[5.0, 3.0, 4.0, 1.0, 2.0]], "order": ["ascending"]}}]}
+{"id": "simple_python_88", "ground_truth": [{"calculate_BMI": {"weight_kg": [70], "height_m": [1.75]}}]}
+{"id": "simple_python_89", "ground_truth": [{"db_fetch_records": {"database_name": ["StudentDB"], "table_name": ["uczniowie", "students"], "conditions": [{"department": ["przyrodniczy", "profil przyrodniczy", "nauki przyrodnicze", "Science"], "school": ["II LO im. Marii Konopnickiej", "II Liceum Og\u00f3lnokszta\u0142c\u0105ce im. Marii Konopnickiej", "II Liceum Ogolnoksztalcace im. Marii Konopnickiej"]}], "fetch_limit": ["", 0]}}]}
+{"id": "simple_python_90", "ground_truth": [{"employee.fetch_data": {"company_name": ["ABC Sp. z o.o."], "employee_id": [345], "data_field": [["Personal Info", "Job History"]]}}]}
+{"id": "simple_python_91", "ground_truth": [{"get_restaurant": {"cuisine": ["sushi"], "location": ["Gdynia", "Gdynia, Polska", "Gdynia, Poland"], "condition": ["otwarta w niedziele", "otwarte w niedziele", "czynna w niedziele", "otwarta w niedziel\u0119", "open on Sundays", "opens on Sundays"]}}]}
+{"id": "simple_python_92", "ground_truth": [{"imdb.find_movies_by_actor": {"actor_name": ["Tomasz Kot"], "year": [2018], "category": ["", "all"]}}]}
+{"id": "simple_python_93", "ground_truth": [{"get_theater_movie_releases": {"location": ["Wawa", "WAW", "Warszawa", "Warsaw"], "timeframe": [7], "format": ["IMAX"]}}]}
+{"id": "simple_python_94", "ground_truth": [{"update_user_info": {"user_id": [43523], "update_info": [{"name": ["\u0141ukasz W\u00f3jcik", "Lukasz Wojcik"], "email": ["lukasz.wojcik@email.pl"]}], "database": ["CustomerInfo", ""]}}]}
+{"id": "simple_python_95", "ground_truth": [{"calc_area_triangle": {"base": [5], "height": [3]}}]}
+{"id": "simple_python_96", "ground_truth": [{"database.query": {"table": ["user"], "conditions": [[{"field": ["wiek", "age"], "operation": [">"], "value": ["25"]}, {"field": ["zaw\u00f3d", "zawod", "job"], "operation": ["="], "value": ["in\u017cynier"]}]]}}]}
+{"id": "simple_python_97", "ground_truth": [{"math.factorial": {"number": [5]}}]}
+{"id": "simple_python_98", "ground_truth": [{"calculate_clock_angle": {"hours": [6], "minutes": [30], "round_to": ["", 2]}}]}
+{"id": "simple_python_99", "ground_truth": [{"plot_sine_wave": {"start_range": [0.0], "end_range": [6.2832], "frequency": [5], "amplitude": [1, ""], "phase_shift": [0, ""]}}]}
+{"id": "simple_python_100", "ground_truth": [{"light_travel_time": {"distance_in_light_years": [4], "speed_of_light": [299792458, ""]}}]}
+{"id": "simple_python_101", "ground_truth": [{"calculate_speed": {"distance": [450], "time": [20], "to_unit": ["km/h"]}}]}
+{"id": "simple_python_102", "ground_truth": [{"calculate_distance": {"body1": ["Ziemia", "Earth"], "body2": ["Ksi\u0119\u017cyc", "Ksiezyc", "Moon"], "unit": ["m", "meters", "metres", "meter", "metr", "metry"]}}]}
+{"id": "simple_python_103", "ground_truth": [{"mathematics.calculate_area_under_curve": {"polynomial": [[3.0, 2.0, -4.0]], "limits": [[-1.0, 2.0]]}}]}
+{"id": "simple_python_104", "ground_truth": [{"geometry.area_triangle": {"base": [6], "height": [10], "unit": ["", "square meters"]}}]}
+{"id": "simple_python_105", "ground_truth": [{"math.power": {"base": [3], "exponent": [4], "mod": ["", 1]}}]}
+{"id": "simple_python_106", "ground_truth": [{"train_random_forest_classifier": {"dataset": ["dane_klientow"], "max_depth": [5], "n_estimators": [100]}}]}
+{"id": "simple_python_107", "ground_truth": [{"calculate_bmi": {"weight": [70], "height": [175], "system": ["metric", ""]}}]}
+{"id": "simple_python_108", "ground_truth": [{"run_linear_regression": {"predictors": [["wiek", "dochod", "wyksztalcenie"]], "target": ["kwota_zakupu"], "standardize": [true]}}]}
+{"id": "simple_python_109", "ground_truth": [{"random_forest.train": {"n_estimators": [100], "max_depth": [5], "data": ["moje_dane"]}}]}
+{"id": "simple_python_110", "ground_truth": [{"predict_house_price": {"bedrooms": [3], "bathrooms": [2], "area": [1800], "location": ["San Francisco", "San Francisco, CA"]}}]}
+{"id": "simple_python_111", "ground_truth": [{"random.normalvariate": {"mu": [0], "sigma": [1]}}]}
+{"id": "simple_python_112", "ground_truth": [{"calculate_probability": {"total_outcomes": [52], "favorable_outcomes": [4], "round_to": ["", 2]}}]}
+{"id": "simple_python_113", "ground_truth": [{"probability.dice_roll": {"desired_number": [6], "number_of_rolls": [2], "die_sides": [6, ""]}}]}
+{"id": "simple_python_114", "ground_truth": [{"prob_dist.binomial": {"trials": [10], "successes": [5], "p": [0.5, ""]}}]}
+{"id": "simple_python_115", "ground_truth": [{"calculate_binomial_probability": {"number_of_trials": [8], "number_of_successes": [5], "probability_of_success": ["", 0.5]}}]}
+{"id": "simple_python_116", "ground_truth": [{"probabilities.calculate_single": {"total_outcomes": [52], "event_outcomes": [4], "round": [2, ""]}}]}
+{"id": "simple_python_117", "ground_truth": [{"probability_of_event": {"success_outcomes": [13], "total_outcomes": [52], "format_as_ratio": [true]}}]}
+{"id": "simple_python_118", "ground_truth": [{"stats.t_test": {"array_1": [[10, 15, 12, 14, 11]], "array_2": [[18, 16, 17, 20, 22]], "alpha": [0.05]}}]}
+{"id": "simple_python_119", "ground_truth": [{"hypothesis_testing.ttest_ind": {"sample1": [[22, 33, 42, 12, 34]], "sample2": [[23, 45, 44, 14, 38]], "significance_level": [0.05]}}]}
+{"id": "simple_python_120", "ground_truth": [{"run_two_sample_ttest": {"group1": [[3, 4, 5, 6, 4]], "group2": [[7, 8, 9, 8, 7]], "equal_variance": [true]}}]}
+{"id": "simple_python_121", "ground_truth": [{"calc_binomial_prob": {"num_trials": [100], "num_success": [60], "prob_success": [0.5]}}]}
+{"id": "simple_python_122", "ground_truth": [{"chi_squared_test": {"table": [[[10, 20], [30, 40]]], "alpha": [0.05, ""]}}]}
+{"id": "simple_python_123", "ground_truth": [{"hypothesis_testing.two_sample_t_test": {"group1": [[12.4, 15.6, 11.2, 18.9]], "group2": [[10.5, 9.8, 15.2, 13.8]], "alpha": [0.05, ""]}}]}
+{"id": "simple_python_124", "ground_truth": [{"t_test": {"dataset_A": [[12, 24, 36]], "dataset_B": [[15, 30, 45]], "alpha": [0.05, ""]}}]}
+{"id": "simple_python_125", "ground_truth": [{"predict_house_price": {"area": [2500], "rooms": [5], "year": [1990], "location": ["San Francisco", "SF"]}}]}
+{"id": "simple_python_126", "ground_truth": [{"linear_regression.get_r_squared": {"dataset_path": ["C:/dane/samochody.csv"], "independent_variables": [["pojemnosc_silnika", "spalanie"], ["pojemno\u015b\u0107_silnika", "spalanie"]], "dependent_variable": ["cena_samochodu"]}}]}
+{"id": "simple_python_127", "ground_truth": [{"calculate_NPV": {"cash_flows": [[200, 300, 400, 500]], "discount_rate": [0.1], "initial_investment": [2000]}}]}
+{"id": "simple_python_128", "ground_truth": [{"finance.calculate_quarterly_dividend_per_share": {"total_payout": [50000000], "outstanding_shares": [100000000]}}]}
+{"id": "simple_python_129", "ground_truth": [{"calculate_discounted_cash_flow": {"coupon_payment": [100], "period": [5], "discount_rate": [0.04], "face_value": ["", 1000]}}]}
+{"id": "simple_python_130", "ground_truth": [{"finance_calculator.npv": {"cash_flows": [[-50000, 10000, 15000, 20000, 25000, 30000]], "discount_rate": [0.08], "years": ["", []]}}]}
+{"id": "simple_python_131", "ground_truth": [{"calculate_compound_interest": {"principal": [10000], "rate": [0.05], "time": [10], "n": [4]}}]}
+{"id": "simple_python_132", "ground_truth": [{"calculate_return_on_equity": {"net_income": [2000000], "shareholder_equity": [10000000], "dividends_paid": [200000]}}]}
+{"id": "simple_python_133", "ground_truth": [{"finance.predict_future_value": {"present_value": [5000], "annual_interest_rate": [0.05], "compounding_periods_per_year": [12], "time_years": [3]}}]}
+{"id": "simple_python_134", "ground_truth": [{"investment.predictProfit": {"investment_amount": [5000], "annual_return": [0.07], "years": [5]}}]}
+{"id": "simple_python_135", "ground_truth": [{"calculate_return_on_investment": {"purchase_price": [20], "sale_price": [25], "dividend": [2]}}]}
+{"id": "simple_python_136", "ground_truth": [{"compound_interest": {"principal": [10000], "annual_rate": [5.0], "compounding_freq": ["monthly"], "time_in_years": [5]}}]}
+{"id": "simple_python_137", "ground_truth": [{"calculate_stock_return": {"investment_amount": [5000], "annual_growth_rate": [0.06], "holding_period": [5], "dividends": ["", false]}}]}
+{"id": "simple_python_138", "ground_truth": [{"portfolio_future_value": {"stock": ["X"], "invested_amount": [5000], "expected_annual_return": [0.05], "years": [7]}}]}
+{"id": "simple_python_139", "ground_truth": [{"estimate_mutual_fund_return": {"yearly_yield": [5.0], "investment_amount": [2000], "years": [3]}}]}
+{"id": "simple_python_140", "ground_truth": [{"calculate_cagr": {"initial_value": [2000], "final_value": [3000], "period_in_years": [4]}}]}
+{"id": "simple_python_141", "ground_truth": [{"get_metal_price": {"metal": ["z\u0142oto", "zloto", "Gold", "gold"], "measure": ["gram", "g", "grams"]}}]}
+{"id": "simple_python_142", "ground_truth": [{"get_stock_price": {"company_name": ["Amazon", "AMZN"], "date": ["2022-03-11"], "exchange": ["NASDAQ", ""]}}]}
+{"id": "simple_python_143", "ground_truth": [{"get_stock_price": {"company": ["AAPL"], "days": [5], "exchange": ["NASDAQ", ""]}}]}
+{"id": "simple_python_144", "ground_truth": [{"market_performance.get_data": {"indexes": [["WIG20", "S&P 500"]], "days": [5], "detailed": ["", true, false]}}]}
+{"id": "simple_python_145", "ground_truth": [{"calculate_compounded_interest": {"principal": [5000], "interest_rate": [0.05], "period": [10], "compounding_frequency": ["Annually", ""]}}]}
+{"id": "simple_python_146", "ground_truth": [{"stock_price": {"company": ["CD Projekt", "CDR", "CD Projekt S.A."], "days": [3], "data_type": ["Close", ""]}}]}
+{"id": "simple_python_147", "ground_truth": [{"get_stock_prices": {"companies": [["Orlen", "PZU"], ["PKN Orlen", "PZU"], ["PKN", "PZU"]], "duration": ["2 tygodnie", "2 weeks"]}}]}
+{"id": "simple_python_148", "ground_truth": [{"finance.calculate_future_value": {"initial_investment": [20000], "rate_of_return": [0.08], "years": [5], "contribution": ["", 0]}}]}
+{"id": "simple_python_149", "ground_truth": [{"get_stock_price": {"company_names": [["Apple", "Microsoft"], [["Apple"], ["Microsoft"]], ["AAPL", "MSFT"]]}}]}
+{"id": "simple_python_150", "ground_truth": [{"calculate_roi": {"deposit": [1000], "annual_interest_rate": [0.03], "years": [1]}}]}
+{"id": "simple_python_151", "ground_truth": [{"highest_grossing_banks": {"country": ["Polska", "Poland"], "year": [2020], "top_n": [1]}}]}
+{"id": "simple_python_152", "ground_truth": [{"calculate_mutual_fund_balance": {"investment_amount": [50000], "annual_yield": [0.05], "years": [3]}}]}
+{"id": "simple_python_153", "ground_truth": [{"calculate_compounded_interest": {"principal": [5000], "rate": [0.03], "time": [5], "n": [4]}}]}
+{"id": "simple_python_154", "ground_truth": [{"calculate_future_value": {"present_value": [5000], "annual_interest_rate": [0.05], "years": [10], "compounds_per_year": ["", 1]}}]}
+{"id": "simple_python_155", "ground_truth": [{"calculate_future_value": {"initial_investment": [1000], "interest_rate": [0.05], "duration": [2], "compounded": ["", 1]}}]}
+{"id": "simple_python_156", "ground_truth": [{"crime_record.get_record": {"case_number": ["CA123456"], "county": ["San Diego", "San Diego County", "hrabstwo San Diego"], "details": [true]}}]}
+{"id": "simple_python_157", "ground_truth": [{"criminal_history.check_felonies": {"full_name": ["Jan Kowalski"], "birth_date": ["01-01-1980"], "state": ["California", "CA", "Kalifornia"]}}]}
+{"id": "simple_python_158", "ground_truth": [{"get_criminal_records": {"name": ["Pan X", "X"], "location": ["Warszawa", "Warsaw", "Warszawa, mazowieckie", "Warszawa, Polska", "Warszawa, Poland", "Warsaw, Poland"], "from_year": [2012], "to_year": [2015]}}]}
+{"id": "simple_python_159", "ground_truth": [{"get_act_details": {"act_name": ["Kodeks karny", "ustawa o zmianie ustawy Kodeks karny", "ustawa o zmianie ustawy \u2013 Kodeks karny", "Penal Code", "Polish Penal Code", "Criminal Code", "Polish Criminal Code"], "amendment_year": [2013]}}]}
+{"id": "simple_python_160", "ground_truth": [{"get_case_info": {"docket": ["II K 2562/22"], "court": ["S\u0105d Okr\u0119gowy w Krakowie", "Sad Okregowy w Krakowie", "S\u0105d Okr\u0119gowy Krak\u00f3w", "Sad Okregowy Krakow", "SO w Krakowie", "Krak\u00f3w", "Krakow"], "info_type": ["pokrzywdzony", "ofiara", "victim"]}}]}
+{"id": "simple_python_161", "ground_truth": [{"crime_statute_lookup": {"jurisdiction": ["Polska", "Poland"], "crime": ["kradzie\u017c", "kradziez", "theft"], "detail_level": ["detailed"]}}]}
+{"id": "simple_python_162", "ground_truth": [{"generate_law_contract": {"parties": [["Jan", "Alicja"]], "contract_type": ["umowa najmu", "Rental Agreement"], "location": ["Polska", "Poland"]}}]}
+{"id": "simple_python_163", "ground_truth": [{"property_records.get": {"address": ["ul. Lipowa 12", "Lipowa 12", "ulica Lipowa 12"], "parcel_number": ["1234567890"], "county": ["powiat wielicki", "wielicki", "Wieliczka County"], "include_owner": [true]}}]}
+{"id": "simple_python_164", "ground_truth": [{"get_crime_rate": {"city": ["\u0141\u00f3d\u017a", "Lodz"], "state": ["\u0142\u00f3dzkie", "lodzkie", "wojew\u00f3dztwo \u0142\u00f3dzkie", "wojewodztwo lodzkie"], "type": ["violent", "", "z u\u017cyciem przemocy", "przest\u0119pstwa z u\u017cyciem przemocy", "przemoc"], "year": [2020]}}]}
+{"id": "simple_python_165", "ground_truth": [{"civil_cases.retrieve": {"year": [2020], "crime_type": ["kradzie\u017c", "kradziez", "theft"], "location": ["Pozna\u0144", "Poznan", "Pozna\u0144, wielkopolskie", "Poznan, wielkopolskie", "Pozna\u0144, Polska", "Poznan, Polska", "Pozna\u0144, Poland", "Poznan, Poland"]}}]}
+{"id": "simple_python_166", "ground_truth": [{"lawyer.find_nearby": {"city": ["Gda\u0144sk", "Gdansk", "Gda\u0144sk, pomorskie", "Gdansk, pomorskie", "Gda\u0144sk, Polska", "Gdansk, Polska", "Gda\u0144sk, Poland", "Gdansk, Poland"], "specialty": [["Divorce"]], "fee": [400]}}]}
+{"id": "simple_python_167", "ground_truth": [{"law.civil.get_case_details": {"case_title": ["Roe v. Wade"], "include_dissent": [true]}}]}
+{"id": "simple_python_168", "ground_truth": [{"lawsuit_search": {"company": ["Google", "GOOG"], "start_date": ["01-01-2021", "January 1, 2021", "01.01.2021"], "location": ["California", "Kalifornia"], "status": ["ongoing", ""]}}]}
+{"id": "simple_python_169", "ground_truth": [{"court_case.search": {"docket_number": ["123456"], "location": ["Texas", "Teksas"], "full_text": [false, ""]}}]}
+{"id": "simple_python_170", "ground_truth": [{"law_case_search.find_historical": {"subject": ["oszustwo", "fraud"], "from_year": [2010], "to_year": [2015]}}]}
+{"id": "simple_python_171", "ground_truth": [{"fetch_law_case_details": {"case_number": [43403], "court": ["Lublin", "Lublin, Polska", "Lublin, Poland"], "year": [2018]}}]}
+{"id": "simple_python_172", "ground_truth": [{"legal_case.fetch": {"case_id": ["Tysi\u0105c przeciwko Polsce", "Tysiac przeciwko Polsce", "Tysi\u0105c v. Poland", "Tysiac v. Poland"], "details": [true]}}]}
+{"id": "simple_python_173", "ground_truth": [{"law_case_search": {"topic": ["spory o grunty", "spory gruntowe", "land disputes"], "year_range": [[2015, 2021]], "location": ["New York", "Nowy Jork"], "judicial_system": ["state", "stanowy", "stanowe"]}}]}
+{"id": "simple_python_174", "ground_truth": [{"get_top_cases": {"field_of_law": ["prawo konstytucyjne", "konstytucyjne", "constitutional law", "constitutional"], "top_number": [10], "country": ["Polska", "Poland", "PL"]}}]}
+{"id": "simple_python_175", "ground_truth": [{"lawyer.get_experience": {"name": ["Katarzyna Wi\u015bniewska", "Katarzyna Wisniewska"], "law_type": ["upad\u0142o\u015b\u0107", "upadlosc", "sprawy upad\u0142o\u015bciowe", "sprawy upadlosciowe", "upad\u0142o\u015bciowe", "upadlosciowe", "prawo upad\u0142o\u015bciowe", "prawo upadlosciowe", "Bankruptcy"]}}]}
+{"id": "simple_python_176", "ground_truth": [{"lawsuit_details.find": {"company_name": ["Polpharma SA", "Polpharma"], "year": [2010], "case_type": ["Patent", "IPR", "patentowe", "patentowa", "sprawy patentowe"]}}]}
+{"id": "simple_python_177", "ground_truth": [{"get_lawsuit_cases": {"company_name": ["Facebook"], "year": [2018], "status": ["all", ""]}}]}
+{"id": "simple_python_178", "ground_truth": [{"get_lawsuit_details": {"case_number": ["WAW2019080202"], "court_location": ["Warszawa", "Warsaw", "Warszawa, Polska", "Warszawa, Poland", "Warsaw, Poland"], "additional_details": ["", ["attorneys", "plaintiffs", "defendants", "charges", "court_updates"]]}}]}
+{"id": "simple_python_179", "ground_truth": [{"find_latest_court_case": {"company1": ["Apple"], "company2": ["Samsung"], "country": ["USA", "", "Stany Zjednoczone", "United States"]}}]}
+{"id": "simple_python_180", "ground_truth": [{"lawsuits_search": {"company_name": ["Google"], "location": ["Polska", "Poland"], "year": [2020], "case_type": ["", "all"]}}]}
+{"id": "simple_python_181", "ground_truth": [{"get_lawsuit_details": {"case_number": ["123456-ABC"], "court_location": ["Katowice", "Katowice, Polska", "Katowice, Poland"], "with_verdict": [true]}}]}
+{"id": "simple_python_182", "ground_truth": [{"lawsuit_info": {"case_number": ["XYZ123"], "year": ["", 2023], "location": ["", "all"]}}]}
+{"id": "simple_python_183", "ground_truth": [{"lawsuit_search": {"entity": ["Apple"], "county": ["Santa Clara County", "Santa Clara", "hrabstwo Santa Clara"], "state": ["California", "", "Kalifornia"]}}]}
+{"id": "simple_python_184", "ground_truth": [{"lawsuit.check_case": {"case_id": [1234], "closed_status": [true]}}]}
+{"id": "simple_python_185", "ground_truth": [{"detailed_weather_forecast": {"location": ["Rzesz\u00f3w", "Rzeszow", "Rzesz\u00f3w, Polska", "Rzeszow, Polska", "Rzesz\u00f3w, Poland", "Rzeszow, Poland"], "duration": [72], "include_precipitation": [true]}}]}
+{"id": "simple_python_186", "ground_truth": [{"current_weather_condition": {"city": ["Tokio", "Tokyo"], "country": ["Japonia", "Japan"], "measurement": ["c", ""]}}]}
+{"id": "simple_python_187", "ground_truth": [{"get_current_weather": {"location": ["Szczecin", "Szczecin, zachodniopomorskie", "Szczecin, Polska", "Szczecin, Poland"], "include_temperature": [true, ""], "include_humidity": [true, ""]}}]}
+{"id": "simple_python_188", "ground_truth": [{"weather.humidity_forecast": {"location": ["Gdynia", "Gdynia, pomorskie", "Gdynia, Polska", "Gdynia, Poland"], "days": [7], "min_humidity": ["", 0]}}]}
+{"id": "simple_python_189", "ground_truth": [{"weather_forecast_detailed": {"location": ["Wroc\u0142aw", "Wroclaw", "Wroc\u0142aw, Polska", "Wroclaw, Polska", "Wroc\u0142aw, Poland", "Wroclaw, Poland"], "days": [3], "details": [true]}}]}
+{"id": "simple_python_190", "ground_truth": [{"park_information": {"park_name": ["Tatrza\u0144ski Park Narodowy", "Tatrzanski Park Narodowy", "Tatra National Park", "TPN"], "information": [["Elevation", "Area"], ["Area", "Elevation"]]}}]}
+{"id": "simple_python_191", "ground_truth": [{"locate_tallest_mountains": {"location": ["Zakopane", "Zakopane, ma\u0142opolskie", "Zakopane, malopolskie", "Zakopane, Polska", "Zakopane, Poland"], "radius": [50], "amount": [5]}}]}
+{"id": "simple_python_192", "ground_truth": [{"calculate_slope_gradient": {"point1": [[50.0647, 19.945]], "point2": [[49.2992, 19.9496]], "unit": ["degree", ""]}}]}
+{"id": "simple_python_193", "ground_truth": [{"local_nursery.find": {"location": ["Bydgoszcz", "Bydgoszcz, Polska", "Bydgoszcz, Poland"], "plant_types": [["Annual"]]}}]}
+{"id": "simple_python_194", "ground_truth": [{"get_plants_for_slope": {"slope_type": ["wzg\u00f3rze", "wzgorze", "zbocze wzg\u00f3rza", "zbocze wzgorza", "hill", "steep", "moderate", "strome", "umiarkowane"], "num_results": [3]}}]}
+{"id": "simple_python_195", "ground_truth": [{"calculate_carbon_footprint": {"daily_miles": [20], "meat_meals_per_week": [3], "annual_trash_weight": [500], "flights_per_year": ["", 0]}}]}
+{"id": "simple_python_196", "ground_truth": [{"air_quality": {"location": ["Krak\u00f3w", "Krakow", "Cracow", "Krak\u00f3w, Polska", "Krakow, Polska", "Krak\u00f3w, Poland", "Krakow, Poland", "Cracow, Poland"], "date": ["08-16-2022"]}}]}
+{"id": "simple_python_197", "ground_truth": [{"get_air_quality_index": {"location": ["Rybnik", "Rybnik, Polska", "Rybnik, Poland"], "time": ["12:00", "12pm"]}}]}
+{"id": "simple_python_198", "ground_truth": [{"calculate_daily_water_intake": {"weight": [70], "activity_level": ["", "moderate"], "climate": ["", "temperate"]}}]}
+{"id": "simple_python_199", "ground_truth": [{"environmental_data.air_quality_index": {"location": ["Tarn\u00f3w", "Tarnow", "Tarn\u00f3w, Polska", "Tarnow, Polska", "Tarn\u00f3w, Poland", "Tarnow, Poland"], "days": [3]}}]}
+{"id": "simple_python_200", "ground_truth": [{"calculate_emissions": {"distance": [12000], "fuel_type": ["benzyna", "gas", "gasoline", "petrol"], "fuel_efficiency": ["", 25.0], "efficiency_reduction": [0, ""]}}]}
+{"id": "simple_python_201", "ground_truth": [{"estimate_population": {"species": ["\u017cubr", "zubr", "\u017cubry", "zubry", "\u017cubr europejski", "zubr europejski", "European bison", "bison", "Bison bonasus"], "country": ["Polska", "Poland", "PL"], "year": ["", 2024]}}]}
+{"id": "simple_python_202", "ground_truth": [{"calculate_emission_savings": {"energy_type": ["odnawialne", "odnawialna", "energia odnawialna", "odnawialne \u017ar\u00f3d\u0142a energii", "odnawialne zrodla energii", "OZE", "renewable", "renewable energy"], "usage_duration": [3], "region": ["wojew\u00f3dztwo \u015bl\u0105skie", "wojewodztwo slaskie", "woj. \u015bl\u0105skie", "woj. slaskie", "\u015bl\u0105skie", "slaskie", "\u015al\u0105sk", "Slask", "Silesia", "Silesian Voivodeship"]}}]}
+{"id": "simple_python_203", "ground_truth": [{"get_air_quality": {"location": ["Krak\u00f3w", "Krakow", "Cracow", "Krak\u00f3w, Polska", "Krakow, Polska", "Krak\u00f3w, Poland", "Krakow, Poland", "Cracow, Poland"], "detail": [true]}}]}
+{"id": "simple_python_204", "ground_truth": [{"restaurant.find_nearby": {"location": ["Pozna\u0144", "Poznan", "Pozna\u0144, wielkopolskie", "Poznan, wielkopolskie", "Pozna\u0144, Polska", "Poznan, Polska", "Pozna\u0144, Poland", "Poznan, Poland"], "cuisine": ["kuchnia chi\u0144ska", "kuchnia chinska", "chi\u0144ska", "chinska", "Chinese"], "max_distance": [10]}}]}
+{"id": "simple_python_205", "ground_truth": [{"get_traffic_info": {"start_location": ["Katowice", "Katowice, Polska", "Katowice, Poland"], "end_location": ["Krak\u00f3w", "Krakow", "Cracow", "Krak\u00f3w, Polska", "Krakow, Polska", "Krak\u00f3w, Poland", "Krakow, Poland", "Cracow, Poland"], "mode": ["driving", ""]}}]}
+{"id": "simple_python_206", "ground_truth": [{"parks.find_nearby": {"location": ["Wroc\u0142aw", "Wroclaw", "Wroc\u0142aw, dolno\u015bl\u0105skie", "Wroc\u0142aw, dolnoslaskie", "Wroclaw, dolno\u015bl\u0105skie", "Wroclaw, dolnoslaskie", "Wroc\u0142aw, Polska", "Wroclaw, Polska", "Wroc\u0142aw, Poland", "Wroclaw, Poland"], "amenities": [["Tennis Court"]]}}]}
+{"id": "simple_python_207", "ground_truth": [{"calculate_shortest_distance": {"start_location": ["Gda\u0144sk", "Gdansk", "Gda\u0144sk, Polska", "Gdansk, Polska", "Gda\u0144sk, Poland", "Gdansk, Poland"], "end_location": ["Zakopane", "Zakopane, Polska", "Zakopane, Poland"], "route_preference": ["Shortest"]}}]}
+{"id": "simple_python_208", "ground_truth": [{"map_service.get_directions": {"start": ["Warszawa", "Warsaw", "Warszawa, Polska", "Warszawa, Poland", "Warsaw, Poland"], "end": ["Wroc\u0142aw", "Wroclaw", "Wroc\u0142aw, Polska", "Wroclaw, Polska", "Wroc\u0142aw, Poland", "Wroclaw, Poland"], "avoid": [["highways", "tolls"], ["tolls", "highways"]]}}]}
+{"id": "simple_python_209", "ground_truth": [{"public_library.find_nearby": {"location": ["Lublin, lubelskie", "Lublin, woj. lubelskie", "Lublin, wojew\u00f3dztwo lubelskie", "Lublin, wojewodztwo lubelskie", "Lublin", "Lublin, Polska", "Lublin, Poland"], "facilities": [["Fiction", "Wi-Fi"], ["Wi-Fi", "Fiction"]]}}]}
+{"id": "simple_python_210", "ground_truth": [{"get_news": {"topic": ["Bitcoin"], "quantity": [5], "region": ["Polska", "Poland", "PL"]}}]}
+{"id": "simple_python_211", "ground_truth": [{"send_email": {"to": ["marek.kwiatkowski@example.com"], "subject": ["Spotkanie"], "body": ["Spotkajmy si\u0119 jutro o 10:00", "Spotkajmy si\u0119 jutro o 10:00."], "cc": [""], "bcc": [""]}}]}
+{"id": "simple_python_212", "ground_truth": [{"get_stock_info": {"company_name": ["Apple Inc."], "detail_level": ["detailed"], "market": ["", "NASDAQ"]}}]}
+{"id": "simple_python_213", "ground_truth": [{"flight.book": {"departure_location": ["Warszawa", "Warsaw", "Warszawa, Polska", "Warszawa, Poland", "Warsaw, Poland"], "destination_location": ["Londyn", "London", "Londyn, Wielka Brytania", "London, UK"], "date": ["2022-04-27", "04/27/2022", "Apr 27, 2022", "27.04.2022"], "time": ["po po\u0142udniu", "po poludniu", "popo\u0142udnie", "popoludnie", "afternoon", ""], "direct_flight": [true]}}]}
+{"id": "simple_python_214", "ground_truth": [{"event_finder.find_upcoming": {"location": ["Gda\u0144sk", "Gdansk", "Gda\u0144sk, pomorskie", "Gdansk, pomorskie", "Gda\u0144sk, Polska", "Gdansk, Polska", "Gda\u0144sk, Poland", "Gdansk, Poland"], "genre": ["rock", "Rock", "muzyka rockowa"], "days_ahead": [30]}}]}
+{"id": "simple_python_215", "ground_truth": [{"movie_details.brief": {"title": ["Seksmisja"], "extra_info": ["", false]}}]}
+{"id": "simple_python_216", "ground_truth": [{"sentiment_analysis": {"text": ["Uwielbiam tutejsze jedzenie! Zawsze jest \u015bwie\u017ce i pyszne.", "Uwielbiam tutejsze jedzenie! Zawsze jest \u015bwie\u017ce i pyszne"], "language": ["Polish", "polski", "pl", "polish"]}}]}
+{"id": "simple_python_217", "ground_truth": [{"fMRI.analyze": {"data_source": ["~/dane/moje_fMRI.nii"], "sequence_type": ["multi-band"], "smooth": [6], "voxel_size": [2]}}]}
+{"id": "simple_python_218", "ground_truth": [{"patient.get_mri_report": {"patient_id": ["546382"], "mri_type": ["brain", ""], "status": ["concluded"]}}]}
+{"id": "simple_python_219", "ground_truth": [{"get_neuron_coordinates": {"neuron_type": ["GABA"], "brain_region": ["All", "all part of the brain", "entire brain", "wszystkie obszary m\u00f3zgu", "wszystkie obszary mozgu", "wszystkie obszary", "wszystkie", "ca\u0142y m\u00f3zg", "caly mozg"]}}]}
+{"id": "simple_python_220", "ground_truth": [{"calculate_neuronal_activity": {"input_synaptic_rate": [200], "weight": [0.5], "decay_rate": [0.1]}}]}
+{"id": "simple_python_221", "ground_truth": [{"population_growth_estimate": {"location": ["Warszawa", "Warsaw", "Warszawa, Polska", "Warszawa, Poland", "Warsaw, Poland"], "years": [5], "rate": ["", 1.2]}}]}
+{"id": "simple_python_222", "ground_truth": [{"calculate_bmi": {"weight": [70], "height": [180], "unit": ["", "metric"]}}]}
+{"id": "simple_python_223", "ground_truth": [{"group_dynamics.pattern": {"total": [50], "extroverts": [15], "introverts": [35]}}]}
+{"id": "simple_python_224", "ground_truth": [{"social_media_analytics.most_followed": {"topic": ["psychologia", "psychology"], "sub_topics": [["zachowanie", "dynamika grupy"], ["zachowania", "dynamika grupy"], ["zachowanie", "dynamika grupowa"], ["zachowania", "dynamika grupowa"], ["behaviour", "group dynamics"], ["behavior", "group dynamics"]], "region": ["", "all"]}}]}
+{"id": "simple_python_225", "ground_truth": [{"psych_research.get_preference": {"category": ["czytanie", "reading"], "option_one": ["czytanie cyfrowe", "cyfrowe", "digital reading", "digital"], "option_two": ["ksi\u0105\u017cki papierowe", "ksiazki papierowe", "papierowe ksi\u0105\u017cki", "papierowe ksiazki", "ksi\u0105\u017cka papierowa", "ksiazka papierowa", "papierowe", "physical book", "physical", "physical books"], "demographic": ["", "all"]}}]}
+{"id": "simple_python_226", "ground_truth": [{"get_zodiac_compatibility": {"sign1": ["Baran", "Aries"], "sign2": ["Bli\u017ani\u0119ta", "Bliznieta", "Gemini"], "scale": ["percentage", ""]}}]}
+{"id": "simple_python_227", "ground_truth": [{"get_personality_traits": {"type": ["ENFJ"], "traits": [["strengths", "weaknesses"]]}}]}
+{"id": "simple_python_228", "ground_truth": [{"get_personality_traits": {"hobby": ["bieganie", "jogging", "running"], "trait_count": [3]}}]}
+{"id": "simple_python_229", "ground_truth": [{"get_bigfive_scores": {"characteristics": [["efektywny", "zorganizowany", "wyluzowany", "wsp\u00f3\u0142czuj\u0105cy"], ["efektywny", "zorganizowany", "wyluzowany", "wspolczujacy"], ["efficient", "organized", "easy going", "compassionate"]], "scale": ["medium", ""]}}]}
+{"id": "simple_python_230", "ground_truth": [{"historic_leader_search": {"location": ["Polska", "Poland"], "date": [1510], "title": ["King", "kr\u00f3l", "krol", ""]}}]}
+{"id": "simple_python_231", "ground_truth": [{"history.get_key_events": {"country": ["Niemcy", "Germany", "DE"], "start_year": [1871], "end_year": [1945], "event_type": [["War"]]}}]}
+{"id": "simple_python_232", "ground_truth": [{"monarch.getMonarchOfYear": {"location": ["Anglia", "England", "ENG"], "year": [1800], "fullName": [true]}}]}
+{"id": "simple_python_233", "ground_truth": [{"european_history.get_event_date": {"event_name": ["unia lubelska", "zawarcie unii lubelskiej", "Union of Lublin"], "format": ["YYYY"]}}]}
+{"id": "simple_python_234", "ground_truth": [{"history_eu.fetch_events": {"century": [19], "region": ["Northern", "Southern", "Eastern", "Western"], "category": ["Wars"]}}]}
+{"id": "simple_python_235", "ground_truth": [{"get_event_date": {"event": ["traktat lizbo\u0144ski", "traktat lizbonski", "podpisanie traktatu lizbo\u0144skiego", "podpisanie traktatu lizbonskiego", "Treaty of Lisbon", "Signing of the Treaty of Lisbon", "The signing of the Treaty of Lisbon"], "location": ["", "Lizbona", "Lisbon", "Lizbona, Portugalia", "Lisbon, Portugal"]}}]}
+{"id": "simple_python_236", "ground_truth": [{"us_history.get_event_info": {"event_name": ["wojna secesyjna", "wojna secesyjna w USA", "ameryka\u0144ska wojna secesyjna", "amerykanska wojna secesyjna", "American Civil War", "Civil War"], "specific_info": ["Start Date"]}}]}
+{"id": "simple_python_237", "ground_truth": [{"get_historical_GDP": {"country": ["Polska", "Poland", "PL"], "start_year": [1960], "end_year": [2000]}}]}
+{"id": "simple_python_238", "ground_truth": [{"us_history.get_president": {"event": ["wojna secesyjna", "wojna secesyjna w USA", "ameryka\u0144ska wojna secesyjna", "amerykanska wojna secesyjna", "American Civil War", "Civil War"], "year": [1861, 1862, 1863, 1864, 1865]}}]}
+{"id": "simple_python_239", "ground_truth": [{"US_president.in_year": {"year": [1861], "full_name": [true, ""]}}]}
+{"id": "simple_python_240", "ground_truth": [{"history_api.get_president_by_year": {"year": [1940], "full_term_only": ["", true, false]}}]}
+{"id": "simple_python_241", "ground_truth": [{"US_President_During_Event": {"event": ["wojna secesyjna", "wojna secesyjna w USA", "ameryka\u0144ska wojna secesyjna", "amerykanska wojna secesyjna", "Civil War", "American Civil War"], "country": ["USA", "Stany Zjednoczone", "United States", "US", ""]}}]}
+{"id": "simple_python_242", "ground_truth": [{"get_scientist_for_discovery": {"discovery": ["teoria ewolucji", "Theory of Evolution"]}}]}
+{"id": "simple_python_243", "ground_truth": [{"get_discoverer": {"discovery": ["neutron"], "detail": [true]}}]}
+{"id": "simple_python_244", "ground_truth": [{"publication_year.find": {"author": ["Miko\u0142aj Kopernik", "Mikolaj Kopernik", "Nicolaus Copernicus", "Kopernik", "Copernicus"], "work_title": ["O obrotach sfer niebieskich", "De revolutionibus orbium coelestium", "De revolutionibus", "On the Revolutions of the Heavenly Spheres"], "location": ["", "all"]}}]}
+{"id": "simple_python_245", "ground_truth": [{"discoverer.get": {"element_name": ["rad", "radium", "'rad'", "\"rad\"", "'radium'", "\"radium\""], "year": ["", 0], "first": [true, ""]}}]}
+{"id": "simple_python_246", "ground_truth": [{"science_history.get_discovery_details": {"discovery": ["grawitacja", "Gravity"], "method_used": ["", "default"]}}]}
+{"id": "simple_python_247", "ground_truth": [{"historical_contrib.get_contrib": {"scientist": ["Albert Einstein"], "date": ["1915-03-17", "03/17/1915", "Mar.17,1915", "17.03.1915"], "category": ["", "all"]}}]}
+{"id": "simple_python_248", "ground_truth": [{"science_history.get_invention": {"invention_name": ["teoria wzgl\u0119dno\u015bci", "teoria wzglednosci", "theory of relativity", "Theory of Relativity"], "want_year": [true]}}]}
+{"id": "simple_python_249", "ground_truth": [{"religion.history_info": {"religion": ["chrze\u015bcija\u0144stwo", "chrzescijanstwo", "Christianity"], "till_century": [14], "include_people": [false, ""]}}]}
+{"id": "simple_python_250", "ground_truth": [{"get_time_difference": {"place1": ["Warszawa", "Warsaw", "Warszawa, Polska", "Warszawa, Poland", "Warsaw, Poland"], "place2": ["Sydney", "Sydney, Australia"]}}]}
+{"id": "simple_python_251", "ground_truth": [{"get_earliest_reference": {"name": ["Jezus Chrystus", "Jesus Christ"], "source": ["historical records"]}}]}
+{"id": "simple_python_252", "ground_truth": [{"get_religion_history": {"religion": ["chrze\u015bcija\u0144stwo", "chrzescijanstwo", "Christianity"], "century": [16], "sort_by": ["importance"], "count": [10]}}]}
+{"id": "simple_python_253", "ground_truth": [{"retrieve_religion_info": {"religion_name": ["buddyzm", "Buddhism"], "detail_level": ["full"]}}]}
+{"id": "simple_python_254", "ground_truth": [{"get_religion_history": {"religion": ["chrze\u015bcija\u0144stwo", "chrzescijanstwo", "Christianity"], "start_year": [300], "end_year": [400], "event_type": ["all", ""]}}]}
+{"id": "simple_python_255", "ground_truth": [{"religious_history.get_papal_biography": {"papal_name": ["Jan Pawe\u0142 II", "Jan Pawel II", "John Paul II", "papie\u017c Jan Pawe\u0142 II", "papiez Jan Pawel II", "Pope John Paul II", "Ioannes Paulus II"], "include_contributions": [true]}}]}
+{"id": "simple_python_256", "ground_truth": [{"generate_circle_image": {"radius": [50], "color": ["czerwony", "Red"], "background": ["", "white", "bia\u0142y", "bialy"]}}]}
+{"id": "simple_python_257", "ground_truth": [{"identify_color_rgb": {"color_name": ["Sea Green", "morska ziele\u0144", "morska zielen"], "standard": ["basic", ""]}}]}
+{"id": "simple_python_258", "ground_truth": [{"mix_paint_color": {"color1": ["\u017c\u00f3\u0142ty", "zolty", "yellow"], "color2": ["niebieski", "blue"], "lightness": [60]}}]}
+{"id": "simple_python_259", "ground_truth": [{"calculate_paint_needed": {"coverage_rate": [400], "length": [30], "height": [12]}}]}
+{"id": "simple_python_260", "ground_truth": [{"paint_requirement.calculate": {"area": [{"width": [20], "height": [12]}], "paint_coverage": [350], "exclusion": [{"type": ["okno", "window"], "area": [15]}]}}]}
+{"id": "simple_python_261", "ground_truth": [{"draw_rectangle": {"width": [20], "height": [10], "color": ["czerwony", "red"]}}]}
+{"id": "simple_python_262", "ground_truth": [{"modify_painting": {"size": ["12x18", "12x18 cali", "12x18 in", "12x18 inches"], "medium": ["olej", "olejna", "technika olejna", "farba olejna", "farby olejne", "oil"], "dominant_color": ["czerwony", "red"]}}]}
+{"id": "simple_python_263", "ground_truth": [{"get_sculpture_info": {"artist_name": ["Magdalena Abakanowicz"], "detail": [true]}}]}
+{"id": "simple_python_264", "ground_truth": [{"sculpture.get_details": {"artist": ["Micha\u0142 Anio\u0142", "Michal Aniol", "Michelangelo", "Michelangelo Buonarroti"], "title": ["Dawid", "David"], "detail": ["wymiary", "rozmiar", "size"]}}]}
+{"id": "simple_python_265", "ground_truth": [{"sculpture_search": {"location": ["\u0141\u00f3d\u017a", "Lodz", "\u0141\u00f3d\u017a, Polska", "Lodz, Polska", "\u0141\u00f3d\u017a, Poland", "Lodz, Poland"], "time_frame": ["XIX wiek", "XIX w.", "19. wiek", "19th century", "1800-1899", "1801-1900"], "material": ["", "all"]}}]}
+{"id": "simple_python_266", "ground_truth": [{"get_sculpture_value": {"sculpture": ["My\u015bliciel", "Mysliciel", "The Thinker", "Le Penseur"], "artist": ["Rodin", "Auguste Rodin"]}}]}
+{"id": "simple_python_267", "ground_truth": [{"find_exhibition": {"location": ["Warszawa", "Warsaw", "Warszawa, mazowieckie", "Warszawa, Polska", "Warszawa, Poland", "Warsaw, Poland"], "art_form": ["rze\u017aba", "rzezba", "rze\u017aba nowoczesna", "rzezba nowoczesna", "rze\u017aba wsp\u00f3\u0142czesna", "rzezba wspolczesna", "sculpture", "modern sculpture"], "month": [""], "user_ratings": ["high"]}}]}
+{"id": "simple_python_268", "ground_truth": [{"sculpture_locator.find_by_artist": {"artist": ["Micha\u0142 Anio\u0142", "Michal Aniol", "Michelangelo", "Michelangelo Buonarroti"], "material": ["marmur", "Marble"], "location": ["Rzym", "Rome", "Rzym, W\u0142ochy", "Rzym, Wlochy", "Rome, Italy"]}}]}
+{"id": "simple_python_269", "ground_truth": [{"calculate_compound_interest": {"principle": [10000], "interest_rate": [0.05], "time": [10], "compounds_per_year": [1, ""]}}]}
+{"id": "simple_python_270", "ground_truth": [{"building.get_dimensions": {"building_name": ["Pa\u0142ac Kultury i Nauki", "Palac Kultury i Nauki", "PKiN", "Palace of Culture and Science"], "unit": ["meter"]}}]}
+{"id": "simple_python_271", "ground_truth": [{"analyze_structure": {"building_id": ["B1004"], "floors": [[2, 3, 4]], "mode": ["dynamic", "dynamiczna", "dynamiczny"]}}]}
+{"id": "simple_python_272", "ground_truth": [{"calculate_circle_dimensions": {"radius": [5]}}]}
+{"id": "simple_python_273", "ground_truth": [{"museum.get_hours": {"name": ["Muzeum Powstania Warszawskiego", "Warsaw Rising Museum", "Warsaw Uprising Museum"], "location": ["Warszawa", "Warsaw", "Warszawa, Polska", "Warszawa, Poland", "Warsaw, Poland"], "day": ["", "Monday"]}}]}
+{"id": "simple_python_274", "ground_truth": [{"museum_info": {"museum_name": ["Muzeum Narodowe w Warszawie", "National Museum in Warsaw"], "info_type": ["opening_hours", "godziny otwarcia", ""]}}]}
+{"id": "simple_python_275", "ground_truth": [{"metropolitan_museum.get_top_artworks": {"number": [5], "sort_by": ["popularity", ""]}}]}
+{"id": "simple_python_276", "ground_truth": [{"museum_working_hours.get": {"museum": ["Zamek Kr\u00f3lewski na Wawelu", "Zamek Krolewski na Wawelu", "Zamek Kr\u00f3lewski", "Zamek Krolewski", "Wawel", "Wawel Royal Castle"], "location": ["Krak\u00f3w", "Krakow", "Cracow", "Krak\u00f3w, Polska", "Krakow, Polska", "Krak\u00f3w, Poland", "Krakow, Poland", "Cracow, Poland"], "day": ["", "Monday"]}}]}
+{"id": "simple_python_277", "ground_truth": [{"museum_info": {"museum": ["Muzeum Fryderyka Chopina", "Muzeum Chopina", "Fryderyk Chopin Museum", "Chopin Museum"], "date": ["2023-06-20"], "information": [["opening_hours", "ticket_price"], ["ticket_price", "opening_hours"]]}}]}
+{"id": "simple_python_278", "ground_truth": [{"get_instrument_details": {"instrument": ["pianino", "piano"], "manufacturer": ["Yamaha"], "features": [["price", "rating"]]}}]}
+{"id": "simple_python_279", "ground_truth": [{"instrument_price.get": {"brand": ["Fender"], "model": ["American Professional II Stratocaster"], "finish": ["Rosewood", "palisander"]}}]}
+{"id": "simple_python_280", "ground_truth": [{"find_instrument": {"budget": [1000], "type": ["akustyczny", "instrument akustyczny", "akustyczna", "akustyczne", "acoustic"], "make": [""]}}]}
+{"id": "simple_python_281", "ground_truth": [{"get_instrument_info": {"name": ["skrzypce", "Violin"], "maker": ["Stradivarius", "Stradivari", "Antonio Stradivari"], "year": [1721]}}]}
+{"id": "simple_python_282", "ground_truth": [{"find_flute": {"brand": ["Yamaha"], "specs": [["open hole", "C foot", "silver headjoint"]]}}]}
+{"id": "simple_python_283", "ground_truth": [{"guitar_price.find": {"model": ["Gibson Les Paul"], "condition": ["Excellent"], "location": ["Szczecin", "Szczecin, Polska", "Szczecin, Poland"]}}]}
+{"id": "simple_python_284", "ground_truth": [{"concert_info.get": {"location": ["Katowice", "Katowice, Polska", "Katowice, Poland"], "date": ["przysz\u0142y miesi\u0105c", "przyszly miesiac", "w przysz\u0142ym miesi\u0105cu", "w przyszlym miesiacu", "next month", "2023-06-01", "06/01/2023", "Jun.1,2023", "June 2023", "czerwiec 2023", "01.06.2023"], "genre": ["Pop"]}}]}
+{"id": "simple_python_285", "ground_truth": [{"find_concert": {"location": ["Pozna\u0144", "Poznan", "Pozna\u0144, wielkopolskie", "Poznan, wielkopolskie", "Pozna\u0144, Polska", "Poznan, Polska", "Pozna\u0144, Poland", "Poznan, Poland"], "price": [100], "genre": ["Rock"]}}]}
+{"id": "simple_python_286", "ground_truth": [{"concert.get_details": {"artist": ["Dawid Podsiad\u0142o", "Dawid Podsiadlo"], "location": ["Gda\u0144sk", "Gdansk", "Gda\u0144sk, Polska", "Gdansk, Polska", "Gda\u0144sk, Poland", "Gdansk, Poland"], "date": ["04-2022", "April 2022", "kwiecie\u0144 2022", "kwiecien 2022"]}}]}
+{"id": "simple_python_287", "ground_truth": [{"concert.search": {"genre": ["muzyka klasyczna", "klasyczna", "klasyka", "classical", "classical music"], "location": ["Wroc\u0142aw", "Wroclaw", "Wroc\u0142aw, Polska", "Wroclaw, Polska", "Wroc\u0142aw, Poland", "Wroclaw, Poland"], "date": ["this weekend"], "price_range": ["cheap"]}}]}
+{"id": "simple_python_288", "ground_truth": [{"concert_booking.book_ticket": {"artist": ["Eminem"], "city": ["Warszawa", "Warsaw", "Warszawa, Polska", "Warszawa, Poland", "Warsaw, Poland"], "num_tickets": [2]}}]}
+{"id": "simple_python_289", "ground_truth": [{"concert.find_nearby": {"location": ["Bydgoszcz", "Bydgoszcz, kujawsko-pomorskie", "Bydgoszcz, Polska", "Bydgoszcz, Poland"], "genre": ["jazz", "Jazz"]}}]}
+{"id": "simple_python_290", "ground_truth": [{"concert.find_details": {"artist": ["The Weeknd"], "month": ["grudzie\u0144", "grudzien", "December"], "year": ["", 2022]}}]}
+{"id": "simple_python_291", "ground_truth": [{"music_generator.generate_melody": {"key": ["C"], "start_note": ["C4"], "length": [16], "tempo": [120, ""]}}]}
+{"id": "simple_python_292", "ground_truth": [{"compose_melody": {"progression": [["C", "F", "G"]], "measures": [4], "instrument": ["Piano", "pianino", "fortepian", ""]}}]}
+{"id": "simple_python_293", "ground_truth": [{"music_composer.create_mix": {"scale": ["C-dur", "C Major"], "note_duration": ["quarter"], "track_length": [180]}}]}
+{"id": "simple_python_294", "ground_truth": [{"music_generation.create_chord_progression": {"key": ["C"], "chords": [4], "progression_type": ["major", "durowa", "dur", ""]}}]}
+{"id": "simple_python_295", "ground_truth": [{"get_song_lyrics": {"song_title": ["Bohemian Rhapsody"], "artist_name": ["Queen"], "lang": ["English", ""]}}]}
+{"id": "simple_python_296", "ground_truth": [{"music_generator.generate_scale_progression": {"key": ["C"], "tempo": [80], "duration": [4], "scale_type": ["major", "dur", "durowa", ""]}}]}
+{"id": "simple_python_297", "ground_truth": [{"music.theory.chordProgression": {"progression": [["I", "V", "vi", "IV"]], "returnAllPossibleKeys": [true, false, ""], "assumeMajor": [true, false, ""]}}]}
+{"id": "simple_python_298", "ground_truth": [{"music_theory.key_signature": {"key": ["C#", "Cis"], "scale_type": ["major", ""]}}]}
+{"id": "simple_python_299", "ground_truth": [{"musical_scale": {"key": ["C#", "C sharp", "Cis"], "scale_type": ["major", "dur", "durowa", ""]}}]}
+{"id": "simple_python_300", "ground_truth": [{"music.calculate_note_duration": {"first_note_frequency": [440], "second_note_frequency": [880], "tempo": ["", 120]}}]}
+{"id": "simple_python_301", "ground_truth": [{"get_third_chord": {"key": ["C"], "type": ["major", ""]}}]}
+{"id": "simple_python_302", "ground_truth": [{"calculate_batting_average": {"hits": [180], "at_bats": [600], "decimal_places": [3, ""]}}]}
+{"id": "simple_python_303", "ground_truth": [{"soccer_stat.get_player_stats": {"player_name": ["Wojciech Szcz\u0119sny", "Wojciech Szczesny"], "season": ["2019-2020"], "league": [""]}}]}
+{"id": "simple_python_304", "ground_truth": [{"player_stats.getLastGame": {"player_name": ["LeBron James"], "team": ["Los Angeles Lakers", "LAL", "Lakers"], "metrics": [["Points", "Rebounds"]]}}]}
+{"id": "simple_python_305", "ground_truth": [{"sports_stats.get_performance": {"player_name": ["Messi", "Lionel Messi", "Leo Messi"], "tournament": ["La Liga"], "season": ["2020-2021"], "performance_indicator": [["Goals Scored", "Assists Made"]]}}]}
+{"id": "simple_python_306", "ground_truth": [{"average_batting_score": {"player_name": ["Virat Kohli"], "matches": [10], "match_format": ["T20", ""]}}]}
+{"id": "simple_python_307", "ground_truth": [{"game_result.get_winner": {"teams": [["Lakers", "Clippers"], ["Clippers", "Lakers"]], "date": ["2021-01-28", "01/28/2021", "Jan.28,2021", "28.01.2021"], "venue": ["", true]}}]}
+{"id": "simple_python_308", "ground_truth": [{"sports.match_schedule": {"team_name": ["Lech Pozna\u0144", "Lech Poznan", "Lech"], "num_matches": [5], "league": ["Ekstraklasa", "PKO BP Ekstraklasa", "PKO Ekstraklasa"]}}]}
+{"id": "simple_python_309", "ground_truth": [{"nfl_data.player_record": {"player_name": ["Tom Brady"], "season_year": [2020], "team": ["", "Tampa Bay Buccaneers"]}}]}
+{"id": "simple_python_310", "ground_truth": [{"get_career_stats": {"player_name": ["Marcin Gortat"], "team": [""]}}]}
+{"id": "simple_python_311", "ground_truth": [{"sports_db.find_athlete": {"name": ["Lebron James"], "sport": ["Basketball"], "team": [""]}}]}
+{"id": "simple_python_312", "ground_truth": [{"player_statistic": {"player_name": ["Ronaldo", "Cristiano Ronaldo"], "year": [2021], "team_name": [""]}}]}
+{"id": "simple_python_313", "ground_truth": [{"celebrity_net_worth.get": {"name": ["Robert Lewandowski", "Lewandowski"], "currency": ["PLN", "z\u0142", "z\u0142oty", "Polish zloty"]}}]}
+{"id": "simple_python_314", "ground_truth": [{"sports_celebrity.get_major_achievements": {"celebrity_name": ["Lionel Messi", "Messi"], "sports": ["Football", "Soccer", "", "pi\u0142ka no\u017cna", "pilka nozna"], "team": ["", "all"]}}]}
+{"id": "simple_python_315", "ground_truth": [{"get_defense_ranking": {"season": [2021], "top": [1, ""]}}]}
+{"id": "simple_python_316", "ground_truth": [{"get_sport_ranking": {"sport": ["tenis", "Tennis"], "player_name": ["Iga \u015awi\u0105tek", "Iga Swiatek"], "gender": ["", "all", "female"]}}]}
+{"id": "simple_python_317", "ground_truth": [{"get_team_rank": {"team_name": ["LA Lakers", "Los Angeles Lakers"], "league": ["NBA"], "season": ["2021"], "type": ["regular"]}}]}
+{"id": "simple_python_318", "ground_truth": [{"get_team_ranking": {"team_name": ["Polska", "Poland"], "year": [2021], "gender": ["men", ""]}}]}
+{"id": "simple_python_319", "ground_truth": [{"sports_ranking": {"team": ["Manchester United", "Man United", "Man U", "MUFC"], "league": ["Premier League"], "season": ["", 2023]}}]}
+{"id": "simple_python_320", "ground_truth": [{"sports_ranking.get_team_position": {"team": ["Golden State Warriors", "GSW"], "season": ["2022-2023"], "detailed": [true]}}]}
+{"id": "simple_python_321", "ground_truth": [{"sports_ranking": {"team": ["Barcelona", "FC Barcelona"], "league": ["La Liga"], "season": ["2021"]}}]}
+{"id": "simple_python_322", "ground_truth": [{"sports_ranking.get_current": {"team": ["Jagiellonia Bia\u0142ystok", "Jagiellonia Bialystok", "Jagiellonia"], "league": ["Ekstraklasa", "PKO BP Ekstraklasa", "PKO Ekstraklasa"], "season": ["", "2023-2024"]}}]}
+{"id": "simple_python_323", "ground_truth": [{"sports_ranking.get_top_player": {"sport": ["tenis", "tennis"], "gender": ["women", "kobiety"]}}]}
+{"id": "simple_python_324", "ground_truth": [{"team_score.get_latest": {"team": ["\u015al\u0105sk Wroc\u0142aw", "Slask Wroclaw", "\u015al\u0105sk", "Slask"], "include_opponent": [true]}}]}
+{"id": "simple_python_325", "ground_truth": [{"sports.match_results": {"team1": ["Chicago Bulls"], "team2": ["Los Angeles Lakers"], "season": [""]}}]}
+{"id": "simple_python_326", "ground_truth": [{"get_team_score": {"team_name": ["Los Angeles Lakers", "Lakers"], "league": ["NBA"], "include_player_stats": ["", true, false]}}]}
+{"id": "simple_python_327", "ground_truth": [{"sports_team.get_schedule": {"team_name": ["Legia Warszawa", "Legia Warsaw", "Legia"], "num_of_games": [6], "league": ["Ekstraklasa", "PKO BP Ekstraklasa", "PKO Ekstraklasa"], "location": [""]}}]}
+{"id": "simple_python_328", "ground_truth": [{"boardgame.get_info": {"name": ["Wsi\u0105\u015b\u0107 do poci\u0105gu", "Wsiasc do pociagu", "Ticket to Ride"], "parameters": [["rating", "player count"], ["player count", "rating"]], "language": ["", "English", "Polish", "polski"]}}]}
+{"id": "simple_python_329", "ground_truth": [{"monopoly_odds_calculator": {"number": [7], "dice_number": [2], "dice_faces": [6, ""]}}]}
+{"id": "simple_python_330", "ground_truth": [{"board_game_info": {"game_name": ["Catan", "Osadnicy z Catanu"], "info_required": [["average_review_rating", "age_range"]]}}]}
+{"id": "simple_python_331", "ground_truth": [{"board_game.chess.get_top_players": {"location": ["Warszawa", "Warsaw", "Warszawa, Polska", "Warszawa, Poland", "Warsaw, Poland"], "minimum_rating": [2300], "number_of_players": ["", 10]}}]}
+{"id": "simple_python_332", "ground_truth": [{"chess.rating": {"player_name": ["Jan-Krzysztof Duda"], "variant": ["classical", "", "klasyczny", "klasyczne"]}}]}
+{"id": "simple_python_333", "ground_truth": [{"detailed_weather_forecast": {"location": ["Gda\u0144sk", "Gdansk", "Gda\u0144sk, Polska", "Gdansk, Polska", "Gda\u0144sk, Poland", "Gdansk, Poland"], "days": [3], "details": [["high_low_temperature", "humidity", "precipitation"]]}}]}
+{"id": "simple_python_334", "ground_truth": [{"blackjack.check_winner": {"player_cards": [["A", "10"]], "dealer_cards": [["10", "9"]], "ace_value": [1]}}]}
+{"id": "simple_python_335", "ground_truth": [{"find_card_in_deck": {"rank": ["dama", "Queen"], "suit": ["kier", "Hearts"], "deck": [""]}}]}
+{"id": "simple_python_336", "ground_truth": [{"cards.shuffle_and_draw": {"num_cards": [3]}}]}
+{"id": "simple_python_337", "ground_truth": [{"poker_game_winner": {"players": [["Adam", "Szymon", "Robert", "Stefan"]], "cards": [{"Adam": [["A pik", "K pik"]], "Szymon": [["2 karo", "3 trefl"]], "Robert": [["Q kier", "10 kier"]], "Stefan": [["4 pik", "5 pik"]]}], "type": ["Texas Holdem", "", "Texas Hold'em"]}}]}
+{"id": "simple_python_338", "ground_truth": [{"card_game_probability.calculate": {"total_cards": [52], "desired_cards": [13], "cards_drawn": ["", 1]}}]}
+{"id": "simple_python_339", "ground_truth": [{"poker_probability.full_house": {"deck_size": [52], "hand_size": [5]}}]}
+{"id": "simple_python_340", "ground_truth": [{"card_games.poker_determine_winner": {"player1": ["Jan"], "hand1": [["8\u2665", "10\u2665", "J\u2665", "Q\u2665", "K\u2665"]], "player2": ["Micha\u0142", "Michal"], "hand2": [["9\u2660", "J\u2660", "10\u2660", "Q\u2660", "K\u2660"]]}}]}
+{"id": "simple_python_341", "ground_truth": [{"deck_of_cards.odds": {"suit": ["hearts"], "deck_type": ["without_joker", "normal"]}}]}
+{"id": "simple_python_342", "ground_truth": [{"game_list.get_games": {"release_year": [2019], "multiplayer": [true], "ESRB_rating": ["Everyone"]}}]}
+{"id": "simple_python_343", "ground_truth": [{"game_stats.fetch_player_statistics": {"game": ["Zelda"], "username": ["Kuba"], "platform": ["Switch", "Nintendo Switch"]}}]}
+{"id": "simple_python_344", "ground_truth": [{"get_game_item_stats": {"game": ["Legend of Zelda: Breath of the Wild"], "item": ["Guardian Sword+"], "stat": ["moc", "Power", "power", "power rating"]}}]}
+{"id": "simple_python_345", "ground_truth": [{"game_valuation": {"game_name": ["Super Mario Bros."], "release_year": [1985], "condition": ["Like New", "New"]}}]}
+{"id": "simple_python_346", "ground_truth": [{"get_collectables_in_season": {"game_name": ["Animal Crossing: New Horizons"], "season": ["wiosna", "Spring"], "item_type": ["", "all", "wszystkie"]}}]}
+{"id": "simple_python_347", "ground_truth": [{"soccer.get_last_match": {"team_name": ["Widzew \u0141\u00f3d\u017a", "Widzew Lodz", "Widzew"], "include_stats": [true]}}]}
+{"id": "simple_python_348", "ground_truth": [{"create_player_profile": {"player_name": ["GwiezdnyWojownik"], "_class": ["Mag", "Mage"], "starting_level": [5]}}]}
+{"id": "simple_python_349", "ground_truth": [{"game_score.highest": {"game": ["Overwatch"], "platform": ["PC"], "region": ["Global", "", "globalnie"]}}]}
+{"id": "simple_python_350", "ground_truth": [{"get_highest_scoring_player": {"game": ["Valorant"], "season": ["2022", "2022 season", "sezon 2022"]}}]}
+{"id": "simple_python_351", "ground_truth": [{"multiplayer_game_finder": {"platform": ["Windows 10"], "rating": [4.5], "genre": ["", "Action"]}}]}
+{"id": "simple_python_352", "ground_truth": [{"gamespot.getAverageUserScore": {"game_name": ["The Legend of Zelda: Breath of the Wild"], "platform": ["Nintendo Switch", "all platforms", "wszystkie platformy"]}}]}
+{"id": "simple_python_353", "ground_truth": [{"find_recipes": {"diet": ["bezglutenowa", "bezglutenowe", "gluten-free"], "meal_type": ["kolacja", "dinner"], "ingredients": [""]}}]}
+{"id": "simple_python_354", "ground_truth": [{"get_vegan_recipe": {"dish_type": ["soup"], "cooking_time": [30], "ingredient_preference": [""]}}]}
+{"id": "simple_python_355", "ground_truth": [{"recipe_info.get_calories": {"website": ["KwestiaSmaku.com", "Kwestia Smaku"], "recipe": ["bigos"], "optional_meal_time": [""]}}]}
+{"id": "simple_python_356", "ground_truth": [{"recipe_finder.find": {"servings": [2], "diet": ["wega\u0144ska", "weganska", "wega\u0144ski", "vegan"], "prep_time": [30]}}]}
+{"id": "simple_python_357", "ground_truth": [{"get_recipe": {"dish_name": ["ciasto czekoladowe", "wega\u0144skie ciasto czekoladowe", "weganskie ciasto czekoladowe", "chocolate cake", "vegan chocolate cake"], "diet_preference": ["wega\u0144ska", "weganska", "wega\u0144skie", "vegan"]}}]}
+{"id": "simple_python_358", "ground_truth": [{"recipe_search": {"diet": [["Gluten Free"], ["GF"], ["gluten free"]], "time_limit": [30], "dish": ["ciasteczka", "ciastka", "cookie"]}}]}
+{"id": "simple_python_359", "ground_truth": [{"recipe_search": {"dietary_restriction": ["wegetaria\u0144ska", "wegetarianska", "wegetaria\u0144ski", "Vegetarian"], "ingredients": [["makaron", "ser"], ["pasta", "cheese"]], "servings": [2]}}]}
+{"id": "simple_python_360", "ground_truth": [{"find_recipe": {"recipeName": ["placki ziemniaczane", "potato pancakes"], "maxCalories": [500]}}]}
+{"id": "simple_python_361", "ground_truth": [{"restaurant_finder": {"city": ["Krak\u00f3w", "Krakow", "Cracow", "Krak\u00f3w, Polska", "Krakow, Polska", "Krak\u00f3w, Poland", "Krakow, Poland", "Cracow, Poland"], "cuisine": ["kuchnia w\u0142oska", "kuchnia wloska", "w\u0142oska", "wloska", "Italian"], "diet": ["bezglutenowa", "bezglutenowe", "Gluten-free"]}}]}
+{"id": "simple_python_362", "ground_truth": [{"get_best_sushi_places": {"city": ["Katowice", "Katowice, Polska", "Katowice, Poland"], "top": [5], "review_rate": [4.0]}}]}
+{"id": "simple_python_363", "ground_truth": [{"restaurant_search.find_closest": {"location": ["Wroc\u0142aw", "Wroclaw", "Wroc\u0142aw, dolno\u015bl\u0105skie", "Wroc\u0142aw, dolnoslaskie", "Wroclaw, dolno\u015bl\u0105skie", "Wroclaw, dolnoslaskie", "Wroc\u0142aw, Polska", "Wroclaw, Polska", "Wroc\u0142aw, Poland", "Wroclaw, Poland"], "cuisine": ["Sushi", "sushi"], "amenities": [["Patio"]]}}]}
+{"id": "simple_python_364", "ground_truth": [{"find_restaurant": {"location": ["Mokot\u00f3w", "Mokotow", "Mokot\u00f3w, Warszawa", "Mokotow, Warszawa", "Mokot\u00f3w, Warsaw", "Mokotow, Warsaw", "Warszawa Mokot\u00f3w", "Warszawa Mokotow"], "type": ["kuchnia w\u0142oska", "kuchnia wloska", "w\u0142oska", "wloska", "Italian"], "diet_option": ["bezglutenowa", "bezglutenowe", "Gluten-free"]}}]}
+{"id": "simple_python_365", "ground_truth": [{"cooking_conversion.convert": {"quantity": [1], "from_unit": ["kilogram", "kilogramy", "kilograms", "kg"], "to_unit": ["dekagram", "dekagramy", "decagram", "decagrams", "dag", "dkg"], "item": ["mas\u0142o", "maslo", "butter"]}}]}
+{"id": "simple_python_366", "ground_truth": [{"recipe.unit_conversion": {"value": [2], "from_unit": ["tablespoon", "tbsp"], "to_unit": ["teaspoon", "tsp"], "precision": [1, ""]}}]}
+{"id": "simple_python_367", "ground_truth": [{"find_recipe": {"dietary_restrictions": ["wega\u0144ska", "weganska", "wega\u0144ski", "vegan"], "recipe_type": ["deser", "dessert"], "time": [30]}}]}
+{"id": "simple_python_368", "ground_truth": [{"calculate_cooking_time": {"weight_kg": [1.5], "cooking_method": ["", "roast", "pieczenie"], "temp_celsius": ["", 180]}}]}
+{"id": "simple_python_369", "ground_truth": [{"grocery_store.find_nearby": {"location": ["Pozna\u0144", "Poznan", "Pozna\u0144, wielkopolskie", "Poznan, wielkopolskie", "Pozna\u0144, Polska", "Poznan, Polska", "Pozna\u0144, Poland", "Poznan, Poland"], "categories": [["Organic", "Vegetables", "Fruits"], ["Organic", "Fruits", "Vegetables"], ["Vegetables", "Fruits", "Organic"], ["Fruits", "Vegetables", "Organic"], ["Fruits", "Organic", "Vegetables"], ["Vegetables", "Organic", "Fruits"]]}}]}
+{"id": "simple_python_370", "ground_truth": [{"safeway.order": {"location": ["Palo Alto", "Palo Alto, CA"], "items": [["oliwa z oliwek", "ry\u017c"], ["oliwa z oliwek", "worek ry\u017cu"], ["olive oil", "rice"], ["olive oil", "bag of rice"]], "quantity": [[3, 1]]}}]}
+{"id": "simple_python_371", "ground_truth": [{"whole_foods.check_price": {"location": ["Los Angeles", "LA"], "items": [["pomidory", "sa\u0142ata"], ["pomidory", "salata"], ["tomatoes", "lettuce"]]}}]}
+{"id": "simple_python_372", "ground_truth": [{"whole_foods.find_top_brands": {"product": ["banany", "bananas"], "number": [5, ""], "organic": [true]}}]}
+{"id": "simple_python_373", "ground_truth": [{"walmart.purchase": {"loc": ["San Jose", "San Jose, CA"], "product_list": [["jab\u0142ka", "ry\u017c", "woda butelkowana"], ["jab\u0142ka", "ry\u017c", "woda"], ["apples", "rice", "bottled water"], ["apples", "rice", "water"]], "pack_size": [[1, 1, 12]]}}]}
+{"id": "simple_python_374", "ground_truth": [{"grocery_info.nutritional_info": {"store": ["Biedronka"], "food": ["awokado", "avocado", "Avocado"], "information": [["Protein", "Calories", "Carbohydrates"]]}}]}
+{"id": "simple_python_375", "ground_truth": [{"walmart.check_price": {"items": [["dynie", "jajka"], ["dynia", "jajka"], ["dynie", "tuzin jajek"], ["dynia", "tuzin jajek"], ["pumpkins", "eggs"], ["pumpkin", "dozen eggs"]], "quantities": [[3, 24], [3, 2]], "store_location": [""]}}]}
+{"id": "simple_python_376", "ground_truth": [{"time_zone_converter": {"city": ["Londyn", "London"], "country": ["Wielka Brytania", "UK", "United Kingdom"], "display_format": ["24h", "24 hour"]}}]}
+{"id": "simple_python_377", "ground_truth": [{"get_current_time": {"city": ["Sydney"], "country": ["Australia"], "format": ["", "HH:MM:SS"]}}]}
+{"id": "simple_python_378", "ground_truth": [{"timezone.convert": {"time": ["15:00", "3pm", "3:00pm"], "from_timezone": ["America/New_York", "New York", "NYC", "New York City", "Nowy Jork"], "to_timezone": ["Europe/Warsaw", "Warszawa", "Warsaw", "Warszawa, Polska", "Warsaw, Poland"]}}]}
+{"id": "simple_python_379", "ground_truth": [{"get_current_time": {"location": ["Sydney"], "country": ["Australia", "Australia/Sydney"], "timezone": [""]}}]}
+{"id": "simple_python_380", "ground_truth": [{"hotel_booking": {"location": ["Stare Miasto, Krak\u00f3w", "Stare Miasto, Krakow", "Krak\u00f3w, Stare Miasto", "Krakow, Stare Miasto", "Krak\u00f3w", "Krakow", "Cracow", "Krak\u00f3w, Polska", "Krakow, Polska", "Krak\u00f3w, Poland", "Krakow, Poland", "Cracow, Poland"], "room_type": ["single"], "duration": [3], "start_date": ["2023-03-10", "03/10/2023", "Mar.10,2023", "March 10th, 2023", "March 10th,2023", "March10th, 2023", "March10th,2023", "10.03.2023"], "preferences": [["pet_friendly"]]}}]}
+{"id": "simple_python_381", "ground_truth": [{"hilton_hotel.check_availability": {"location": ["Gda\u0144sk", "Gdansk", "Gda\u0144sk, Polska", "Gdansk, Polska", "Gda\u0144sk, Poland", "Gdansk, Poland"], "check_in_date": ["2023-04-04"], "check_out_date": ["2023-04-08"], "no_of_adults": [2], "hotel_chain": ["Hilton", ""]}}]}
+{"id": "simple_python_382", "ground_truth": [{"book_hotel": {"hotel_name": ["Hilton Hotel", "Hilton", "hotel Hilton", "Hilton Warszawa", "Hilton Warsaw"], "location": ["Warszawa", "Warsaw", "Warszawa, Polska", "Warszawa, Poland", "Warsaw, Poland"], "room_type": ["single", "jednoosobowy", "pok\u00f3j jednoosobowy"], "start_date": ["2022-12-10", "10/12/2022", "Dec 10, 2022", "December 10, 2022", "10.12.2022"], "nights": [2]}}]}
+{"id": "simple_python_383", "ground_truth": [{"book_room": {"hotel_name": ["Bristol", "Hotel Bristol"], "room_type": ["Single", "single", "jednoosobowy", "pok\u00f3j jednoosobowy", "jedynka"], "num_nights": [2]}}]}
+{"id": "simple_python_384", "ground_truth": [{"hotel_booking.book": {"city": ["Zakopane", "Zakopane, Polska", "Zakopane, Poland"], "from_date": ["07-10-2022", "2022-07-10", "10/07/2022", "Jul.10,2022", "10.07.2022"], "to_date": ["07-20-2022", "2022-07-20", "20/07/2022", "Jul.20,2022", "20.07.2022"], "adults": [2], "children": [1], "room_type": ["Standard", ""]}}]}
+{"id": "simple_python_385", "ground_truth": [{"hotel_bookings.book_room": {"location": ["Gdynia", "Gdynia, pomorskie", "Gdynia, Polska", "Gdynia, Poland"], "room_type": ["King Size", "king size"], "check_in_date": ["15-10-2023", "15th October", "2023-10-15", "10/15/2023", "Oct.15,2023", "15.10.2023"], "no_of_nights": [2], "no_of_rooms": ["", 1]}}]}
+{"id": "simple_python_386", "ground_truth": [{"book_hotel": {"hotel_name": ["Monopol", "Hotel Monopol"], "location": ["Wroc\u0142aw", "Wroclaw", "Wroc\u0142aw, Polska", "Wroclaw, Polska", "Wroc\u0142aw, Poland", "Wroclaw, Poland"], "room_type": ["luksusowy", "pok\u00f3j luksusowy", "luxury", "Luxury"], "start_date": ["05-12-2022", "2022-05-12", "12/05/2022", "May.12,2022", "May 12, 2022", "12.05.2022"], "stay_duration": [3], "view": ["widok na miasto", "miasto", "city view", "city"]}}]}
+{"id": "simple_python_387", "ground_truth": [{"hotel_booking": {"hotel_name": ["Grand Hotel", "Sofitel Grand Sopot"], "location": ["Sopot", "Sopot, pomorskie", "Sopot, Polska", "Sopot, Poland"], "start_date": ["2022-06-01", "06/01/2022", "Jun.1,2022", "01.06.2022"], "end_date": ["2022-06-04", "06/04/2022", "Jun.4,2022", "04.06.2022"], "rooms": [1, ""]}}]}
+{"id": "simple_python_388", "ground_truth": [{"currency_exchange.convert": {"base_currency": ["PLN"], "target_currency": ["CAD"], "amount": [2000]}}]}
+{"id": "simple_python_389", "ground_truth": [{"currency_converter": {"base_currency": ["PLN"], "target_currency": ["GBP"], "amount": [800.0]}}]}
+{"id": "simple_python_390", "ground_truth": [{"currency_conversion.convert": {"amount": [150], "from_currency": ["EUR", "euro", "Euros"], "to_currency": ["PLN", "z\u0142oty", "z\u0142", "Polish zloty"]}}]}
+{"id": "simple_python_391", "ground_truth": [{"get_exchange_rate_with_fee": {"base_currency": ["PLN"], "target_currency": ["EUR"], "fee": [0.02]}}]}
+{"id": "simple_python_392", "ground_truth": [{"latest_exchange_rate": {"source_currency": ["CHF", "frank szwajcarski", "Swiss franc", "Swiss francs"], "target_currency": ["PLN", "z\u0142oty", "z\u0142", "Polish zloty"], "amount": ["", 1.0]}}]}
+{"id": "simple_python_393", "ground_truth": [{"convert_currency": {"base_currency": ["JPY"], "target_currency": ["PLN"], "amount": [20000]}}]}
+{"id": "simple_python_394", "ground_truth": [{"maps.get_distance_duration": {"start_location": ["Pa\u0142ac Kultury i Nauki", "Palac Kultury i Nauki", "Pa\u0142ac Kultury", "Pa\u0142ac Kultury i Nauki, Warszawa", "Palace of Culture and Science"], "end_location": ["\u0141azienki Kr\u00f3lewskie", "Lazienki Krolewskie", "\u0141azienki Kr\u00f3lewskie, Warszawa", "Muzeum \u0141azienki Kr\u00f3lewskie", "Royal \u0141azienki", "Royal Lazienki"], "traffic": ["", false]}}]}
+{"id": "simple_python_395", "ground_truth": [{"parking_lot.find_nearest": {"location": ["Stary Rynek, Pozna\u0144", "Stary Rynek, Poznan", "Pozna\u0144, Stary Rynek", "Poznan, Stary Rynek"], "radius": [2], "type": ["public", ""]}}]}
+{"id": "simple_python_396", "ground_truth": [{"hospital.locate": {"location": ["Lublin", "Lublin, lubelskie", "Lublin, Polska", "Lublin, Poland"], "radius": [5], "department": ["Pediatrics"]}}]}
+{"id": "simple_python_397", "ground_truth": [{"distance_calculator.calculate": {"origin": ["Krak\u00f3w", "Krakow", "Cracow", "Krak\u00f3w, Polska", "Krakow, Polska", "Krak\u00f3w, Poland", "Krakow, Poland", "Cracow, Poland"], "destination": ["Zakopane", "Zakopane, Polska", "Zakopane, Poland"], "consider_terrain": [true]}}]}
+{"id": "simple_python_398", "ground_truth": [{"get_museum_hours": {"museum_name": ["Muzeum Powstania Warszawskiego", "Warsaw Rising Museum", "Warsaw Uprising Museum"], "day": ["Saturday"]}}]}
+{"id": "simple_python_399", "ground_truth": [{"restaurant_search": {"location": ["\u0141\u00f3d\u017a", "Lodz", "\u0141\u00f3d\u017a, \u0142\u00f3dzkie", "\u0141\u00f3d\u017a, lodzkie", "Lodz, \u0142\u00f3dzkie", "Lodz, lodzkie", "\u0141\u00f3d\u017a, Polska", "Lodz, Polska", "\u0141\u00f3d\u017a, Poland", "Lodz, Poland"], "cuisine": ["kuchnia w\u0142oska", "kuchnia wloska", "w\u0142oska", "wloska", "Italian"], "rating": [4], "accepts_credit_cards": [true]}}]}
