@@ -1,0 +1,188 @@
+diff --git a/src/llama-graph.cpp b/src/llama-graph.cpp
+index 1db3be8..6f2bbaa 100644
+--- a/src/llama-graph.cpp
++++ b/src/llama-graph.cpp
+@@ -1914,9 +1914,45 @@ ggml_tensor * llm_graph_context::get_input_scale(const ggml_tensor * w) const {
+     return s;
+ }
+ 
++ggml_tensor * llm_graph_context::build_act_limit(
++          ggml_tensor * w,
++          ggml_tensor * cur,
++          ggml_tensor * ids) const {
++    bool per_expert = false;
++    float limit = w_scales ? w_scales->get_input_limit(w, &per_expert) : 0.0f;
++    if (limit <= 0.0f && cparams.ctx_other) {
++        limit = llama_get_model(cparams.ctx_other)->w_scales.get_input_limit(w, &per_expert);
++    }
++    if (limit <= 0.0f || cur->type != GGML_TYPE_F32) {
++        return cur;
++    }
++
++    // a per-expert range needs the expert of every row: [K, n_expert_used, n_tokens] rows with ids [n_expert_used, n_tokens]
++    if (per_expert && ids != nullptr && cur->ne[1] == ids->ne[0] && cur->ne[2] == ids->ne[1]) {
++        ggml_tensor * x_s = get_input_scale(w);
++        ggml_tensor * ids_flat = ggml_reshape_1d(ctx0, ggml_is_contiguous(ids) ? ids : ggml_cont(ctx0, ids), ggml_nelements(ids));
++        ggml_tensor * c = ggml_get_rows(ctx0, ggml_reshape_2d(ctx0, x_s, 1, ggml_nelements(x_s)), ids_flat);
++        c = ggml_scale(ctx0, ggml_reshape_3d(ctx0, c, 1, ids->ne[0], ids->ne[1]), 6.0f * 448.0f);
++
++        // min(max(x, -c), c) = c * clamp(x / c, -1, 1)
++        return ggml_mul(ctx0, ggml_clamp(ctx0, ggml_div(ctx0, cur, c), -1.0f, 1.0f), c);
++    }
++
++    // one range for the weight (per-tensor, or the same for every expert)
++    auto it = act_limit_cache.find({cur, limit});
++    if (it != act_limit_cache.end()) {
++        return it->second;
++    }
++    ggml_tensor * res = ggml_clamp(ctx0, cur, -limit, limit);
++    act_limit_cache[{cur, limit}] = res;
++    return res;
++}
++
+ ggml_tensor * llm_graph_context::build_lora_mm(
+           ggml_tensor * w,
+           ggml_tensor * cur) const {
++    cur = build_act_limit(w, cur, nullptr);
++
+     // a Hadamard-folded weight reads the transformed input; a LoRA delta lives in the primal basis and reads `cur`
+     ggml_tensor * cur_mm = build_hadamard_input(w, cur);
+     ggml_tensor * res = ggml_mul_mat_ext(ctx0, w, cur_mm, get_weight_scale(w), get_input_scale(w));
+@@ -1991,6 +2027,7 @@ ggml_tensor * llm_graph_context::build_lora_mm_id(
+           ggml_tensor * ids,
+           ggml_tensor * slots,
+                  bool   cached) const {
++    cur = build_act_limit(w, cur, ids);
+     ggml_tensor * w_s = get_weight_scale(w);
+     ggml_tensor * x_s = get_input_scale(w);
+     // as in build_lora_mm: the folded weight reads the transformed input, the LoRA delta reads `cur`
+diff --git a/src/llama-graph.h b/src/llama-graph.h
+index ce37687..dfe12d0 100644
+--- a/src/llama-graph.h
++++ b/src/llama-graph.h
+@@ -1189,6 +1189,9 @@ struct llm_graph_context {
+     ggml_tensor * h_nextn_src;
+     const llama_weight_scales * w_scales;
+ 
++    // inputs clamped by build_act_limit, reused by the weights that read the same input with the same range
++    mutable std::map<std::pair<const ggml_tensor *, float>, ggml_tensor *> act_limit_cache;
++
+     std::map<llama_seq_id, llama_sampler *> samplers;
+ 
+     const llm_graph_cb & cb_func;
+@@ -1231,6 +1234,12 @@ struct llm_graph_context {
+     ggml_tensor * get_input_scale(const ggml_tensor * w) const;
+ 
+     // do mat_mul, while optionally apply lora and the weight scale
++    // clamp the input of a weight with an NVFP4 activation range, see llama_weight_scales::input_limit
++    ggml_tensor * build_act_limit(
++              ggml_tensor * w,
++              ggml_tensor * cur,
++              ggml_tensor * ids) const;
++
+     ggml_tensor * build_lora_mm(
+               ggml_tensor * w,
+               ggml_tensor * cur) const;
+diff --git a/src/llama-model.cpp b/src/llama-model.cpp
+index 0cc4421..a85e61a 100644
+--- a/src/llama-model.cpp
++++ b/src/llama-model.cpp
+@@ -2191,11 +2191,57 @@ bool llama_model_base::load_tensors(llama_model_loader & ml) {
+         ggml_backend_tensor_get(per_layer_tok_embd_s, &per_layer_tok_embd_scale, 0, sizeof(per_layer_tok_embd_scale));
+     }
+ 
++    load_tensors_act_limits();
++
+     load_tensors_hadamard();
+ 
+     return true;
+ }
+ 
++// the NVFP4 activation limits, see llama_weight_scales::input_limit
++// an FP8 weight's input_scale is an FP8 activation scale, so models with FP8 weights get no limits;
++// a requantized NVFP4 model keeps the input scales of its NVFP4 source and gets them
++void llama_model_base::load_tensors_act_limits() {
++    w_scales.input_limit.clear();
++    w_scales.input_limit_per_expert.clear();
++
++    const char * env = getenv("LLAMA_NVFP4_ACT_SAT");
++    if (env != nullptr && atoi(env) == 0) {
++        LLAMA_LOG_INFO("%s: NVFP4 activation saturation disabled by LLAMA_NVFP4_ACT_SAT=0\n", __func__);
++        return;
++    }
++
++    for (const auto & [w, s] : w_scales.input_scale) {
++        if (w->type == GGML_TYPE_F8_E4M3) {
++            return;
++        }
++    }
++
++    size_t n = 0;
++    for (const auto & [w, s] : w_scales.input_scale) {
++        if (s->data == nullptr || s->buffer == nullptr) {
++            continue;
++        }
++        std::vector<float> v(ggml_nelements(s));
++        ggml_backend_tensor_get(s, v.data(), 0, ggml_nbytes(s));
++        float lo = INFINITY;
++        float hi = 0.0f;
++        for (float x : v) {
++            lo = std::min(lo, x);
++            hi = std::max(hi, x);
++        }
++        if (!(hi > 0.0f) || !std::isfinite(hi)) {
++            continue;
++        }
++        w_scales.input_limit[w]            = 6.0f * 448.0f * hi;
++        w_scales.input_limit_per_expert[w] = lo != hi;
++        n++;
++    }
++    if (n > 0) {
++        LLAMA_LOG_INFO("%s: NVFP4 activation saturation for %zu weights (W4A4 range, LLAMA_NVFP4_ACT_SAT=0 to disable)\n", __func__, n);
++    }
++}
++
+ // read and check the prism.hadamard metadata, and record the folded weights (load_tensors_hadamard makes the tensors)
+ void llama_model_base::load_hparams_hadamard(llama_model_loader & ml) {
+     uint32_t hadamard_version = 0;
+diff --git a/src/llama-model.h b/src/llama-model.h
+index 17d2c03..db68183 100644
+--- a/src/llama-model.h
++++ b/src/llama-model.h
+@@ -764,6 +764,28 @@ struct llama_weight_scales {
+     std::unordered_map<const ggml_tensor *, ggml_tensor *> scale;
+     std::unordered_map<const ggml_tensor *, ggml_tensor *> input_scale;
+ 
++    // NVFP4 W4A4 activation range of a weight, max |x| = 6 * 448 * input_scale: the FP4 activation
++    // quantization saturates there. Models trained with W4A4 (QAT) rely on that clipping, so the
++    // backends that keep the activations in higher precision clamp them to the same range.
++    // per weight: the largest limit over its experts; input_limit_per_expert marks varying limits
++    std::unordered_map<const ggml_tensor *, float> input_limit;
++    std::unordered_map<const ggml_tensor *, bool>  input_limit_per_expert;
++
++    float get_input_limit(const ggml_tensor * w, bool * per_expert = nullptr) const {
++        auto it = input_limit.find(w);
++        if (it == input_limit.end() && w->view_src) {
++            it = input_limit.find(w->view_src);
++        }
++        if (it == input_limit.end()) {
++            return 0.0f;
++        }
++        if (per_expert) {
++            auto pe = input_limit_per_expert.find(it->first);
++            *per_expert = pe != input_limit_per_expert.end() && pe->second;
++        }
++        return it->second;
++    }
++
+     ggml_tensor * get(const ggml_tensor * w) const {
+         auto it = scale.find(w);
+         if (it == scale.end() && w->view_src) {
+@@ -1151,6 +1173,7 @@ struct llama_model_base : public llama_model {
+ 
+     // helper: make the prism.hadamard rotation and sign tensors for the folded weights
+     void load_tensors_hadamard();
++    void load_tensors_act_limits();
+ 
+     // helper: read the SWA pattern as one flag per layer, or as a period expanded by set_swa_pattern
+     void load_swa_pattern(llama_model_loader & ml, uint32_t n_pattern, bool dense_first = false);
