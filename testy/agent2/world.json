@@ -1,0 +1,2061 @@
+{
+ "meta": {
+  "today": "2026-12-15",
+  "now": "2026-12-15T09:00",
+  "timezone": "Europe/Warsaw",
+  "user": {
+   "name": "Michał Bednarek",
+   "email": "michal.bednarek@kwadrat.pl",
+   "company": "Kwadrat Sp. z o.o.",
+   "boss": "Ewa Sobczak"
+  }
+ },
+ "contacts": [
+  {
+   "id": "C-01",
+   "name": "Ewa Sobczak",
+   "company": "Kwadrat Sp. z o.o.",
+   "role": "prezes zarządu",
+   "email": "ewa.sobczak@kwadrat.pl",
+   "phone": "+48 601 220 310"
+  },
+  {
+   "id": "C-02",
+   "name": "Anna Kowalczyk",
+   "company": "Biuro Rachunkowe Bilans",
+   "role": "księgowa obsługująca firmę",
+   "email": "a.kowalczyk@bilans-poznan.pl",
+   "phone": "+48 61 855 21 40"
+  },
+  {
+   "id": "C-03",
+   "name": "Anna Kowalska",
+   "company": "Kwadrat Sp. z o.o.",
+   "role": "graficzka",
+   "email": "anna.kowalska@kwadrat.pl",
+   "phone": "+48 605 118 442"
+  },
+  {
+   "id": "C-04",
+   "name": "Piotr Nowicki",
+   "company": "Kwadrat Sp. z o.o.",
+   "role": "administrator IT",
+   "email": "piotr.nowicki@kwadrat.pl",
+   "phone": "+48 607 331 905"
+  },
+  {
+   "id": "C-05",
+   "name": "Piotr Nowak",
+   "company": "Drukarnia Nowak s.c.",
+   "role": "współwłaściciel drukarni",
+   "email": "biuro@drukarnia-nowak.pl",
+   "phone": "+48 61 640 47 77"
+  },
+  {
+   "id": "C-06",
+   "name": "Katarzyna Wójcik",
+   "company": "Kwadrat Sp. z o.o.",
+   "role": "specjalistka ds. kadr i płac",
+   "email": "katarzyna.wojcik@kwadrat.pl",
+   "phone": "+48 609 450 118"
+  },
+  {
+   "id": "C-07",
+   "name": "Marek Zieliński",
+   "company": "Papirus Hurtownia Papieru Sp. z o.o.",
+   "role": "opiekun klienta",
+   "email": "m.zielinski@papirus-hurt.pl",
+   "phone": "+48 61 820 33 10"
+  },
+  {
+   "id": "C-08",
+   "name": "Joanna Lewandowska",
+   "company": "Lewandowska Wnętrza",
+   "role": "właścicielka (klientka)",
+   "email": "joanna@lewandowska-wnetrza.pl",
+   "phone": "+48 602 774 120"
+  },
+  {
+   "id": "C-09",
+   "name": "Grzegorz Kamiński",
+   "company": "Kancelaria Radcy Prawnego Grzegorz Kamiński",
+   "role": "radca prawny",
+   "email": "g.kaminski@kaminski-kancelaria.pl",
+   "phone": "+48 61 852 90 00"
+  },
+  {
+   "id": "C-10",
+   "name": "Magdalena Szymańska",
+   "company": "Hotel Nad Wartą",
+   "role": "koordynatorka wydarzeń",
+   "email": "m.szymanska@hotelnadwarta.pl",
+   "phone": "+48 61 666 12 12"
+  },
+  {
+   "id": "C-11",
+   "name": "Krzysztof Dąbrowski",
+   "company": "Dąbrowski Nieruchomości",
+   "role": "wynajmujący biuro (zarządca nieruchomości)",
+   "email": "k.dabrowski@dabrowski-nieruchomosci.pl",
+   "phone": "+48 600 909 303"
+  },
+  {
+   "id": "C-12",
+   "name": "Barbara Jankowska",
+   "company": "Ogrody Jankowskich Sp. z o.o.",
+   "role": "dyrektorka marketingu (klientka)",
+   "email": "b.jankowska@ogrody-jankowskich.pl",
+   "phone": "+48 604 300 515"
+  },
+  {
+   "id": "C-13",
+   "name": "Jakub Wiśniewski",
+   "company": "Kwadrat Sp. z o.o.",
+   "role": "stażysta",
+   "email": "jakub.wisniewski@kwadrat.pl",
+   "phone": "+48 698 221 004"
+  },
+  {
+   "id": "C-14",
+   "name": "Aleksandra Pawlak",
+   "company": "Akademia Komórka",
+   "role": "trenerka Excela",
+   "email": "ola.pawlak@akademia-komorka.pl",
+   "phone": "+48 691 505 404"
+  },
+  {
+   "id": "C-15",
+   "name": "Tomasz Grabowski",
+   "company": "BiuroMax Sp. z o.o.",
+   "role": "opiekun klienta biznesowego",
+   "email": "t.grabowski@biuromax.pl",
+   "phone": "+48 61 300 40 50"
+  },
+  {
+   "id": "C-16",
+   "name": "Paweł Krawczyk",
+   "company": "Krawczyk Auto Serwis",
+   "role": "właściciel (klient)",
+   "email": "pawel@krawczyk-auto.pl",
+   "phone": "+48 601 707 808"
+  },
+  {
+   "id": "C-17",
+   "name": "Monika Kaczmarek",
+   "company": "Kaczmarek Studio",
+   "role": "architektka wnętrz",
+   "email": "monika@kaczmarek-studio.pl",
+   "phone": "+48 607 818 919"
+  },
+  {
+   "id": "C-18",
+   "name": "Robert Mazur",
+   "company": "PrintSerwis",
+   "role": "serwisant drukarek",
+   "email": "serwis@printserwis.pl",
+   "phone": "+48 61 810 20 30"
+  }
+ ],
+ "mail": {
+  "inbox": [
+   {
+    "id": "M-125",
+    "from_name": "Ewa Sobczak",
+    "from_email": "ewa.sobczak@kwadrat.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-15T08:41",
+    "subject": "Wigilia firmowa – liczba osób",
+    "body": "Cześć Michał,\npotwierdź proszę dzisiaj Hotelowi Nad Wartą (pani Magdalena Szymańska), że na wigilii firmowej będzie nas 18 osób. Termin bez zmian: piątek 18 grudnia, od 17:00, sala Bursztynowa.\nDzięki!\nEwa",
+    "attachments": []
+   },
+   {
+    "id": "M-124",
+    "from_name": "Marek Zieliński",
+    "from_email": "m.zielinski@papirus-hurt.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-15T08:12",
+    "subject": "Faktura FV/1287/12/2026",
+    "body": "Dzień dobry,\nw załączeniu przesyłam fakturę FV/1287/12/2026 za dostawę papieru z 9 grudnia (200 ryz A4 i 20 ryz A3). Kwota do zapłaty: 4 920,00 zł brutto, termin płatności: 22.12.2026.\nPozdrawiam\nMarek Zieliński\nPapirus Hurtownia Papieru Sp. z o.o.",
+    "attachments": [
+     "D-201"
+    ]
+   },
+   {
+    "id": "M-123",
+    "from_name": "Piotr Nowak",
+    "from_email": "biuro@drukarnia-nowak.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-14T17:55",
+    "subject": "Faktura za druk katalogów",
+    "body": "Dzień dobry Panie Michale,\nw załączniku faktura FV 2026/12/0457 za druk 500 katalogów produktowych – 7 380,00 zł brutto, płatna do 28 grudnia. Próbne egzemplarze są do odbioru w czwartek, tak jak się umawialiśmy.\nPozdrawiam\nPiotr Nowak\nDrukarnia Nowak s.c.",
+    "attachments": [
+     "D-202"
+    ]
+   },
+   {
+    "id": "M-122",
+    "from_name": "Natalia Zając",
+    "from_email": "natalia.zajac@blyskawica-kurier.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-14T16:20",
+    "subject": "Nieudana próba doręczenia – przesyłka 7704 3321 9050",
+    "body": "Dzień dobry,\ndziś o 14:10 kurier nie zastał nikogo pod adresem ul. Garbary 48 w Poznaniu i nie mógł doręczyć przesyłki nr 7704 3321 9050 (nadawca: BiuroMax Sp. z o.o.). Prosimy o informację zwrotną, kiedy możemy ponowić doręczenie. Przesyłka czeka w oddziale Poznań-Główna do 21 grudnia.\nZ poważaniem\nNatalia Zając\nDział Obsługi Klienta, Kurier Błyskawica",
+    "attachments": []
+   },
+   {
+    "id": "M-121",
+    "from_name": "Joanna Lewandowska",
+    "from_email": "joanna@lewandowska-wnetrza.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-14T15:02",
+    "subject": "Prośba o przesunięcie spotkania",
+    "body": "Dzień dobry Panie Michale,\nniestety w czwartek 17 grudnia o 10:00 nie dam rady – mam odbiór mebli u klienta. Czy możemy przenieść nasze spotkanie na piątek 18 grudnia na 12:00? Godzina w zupełności wystarczy.\nPozdrawiam serdecznie\nJoanna Lewandowska\nLewandowska Wnętrza",
+    "attachments": []
+   },
+   {
+    "id": "M-120",
+    "from_name": "Krzysztof Dąbrowski",
+    "from_email": "k.dabrowski@dabrowski-nieruchomosci.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-14T11:47",
+    "subject": "Faktura za najem – styczeń 2027",
+    "body": "Dzień dobry,\nw załączeniu faktura FN/2026/12/014 za najem lokalu przy ul. Garbary 48 za styczeń 2027 r. – 6 150,00 zł brutto. Termin płatności: 10 stycznia 2027 r.\nZ poważaniem\nKrzysztof Dąbrowski",
+    "attachments": [
+     "D-203"
+    ]
+   },
+   {
+    "id": "M-119",
+    "from_name": "Piotr Nowicki",
+    "from_email": "piotr.nowicki@kwadrat.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-14T09:30",
+    "subject": "Przegląd serwerowni w środę",
+    "body": "Cześć,\nw środę 16 grudnia między 14:00 a 16:00 robimy przegląd serwerowni – w tym czasie serwer plików i VPN będą niedostępne. Zapiszcie pliki lokalnie przed 14:00.\nPiotr",
+    "attachments": []
+   },
+   {
+    "id": "M-118",
+    "from_name": "Aleksandra Pawlak",
+    "from_email": "ola.pawlak@akademia-komorka.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-13T20:14",
+    "subject": "Oferta szkolenia z Excela",
+    "body": "Dzień dobry Panie Michale,\nw załączeniu oferta szkolenia „Excel w biurze – poziom średni” dla Państwa zespołu, zgodnie z naszą rozmową. Termin, miejsce i warunki płatności są w ofercie. Proszę o informację, czy termin Państwu odpowiada.\nPozdrawiam\nOla Pawlak\nAkademia Komórka",
+    "attachments": [
+     "D-204"
+    ]
+   },
+   {
+    "id": "M-117",
+    "from_name": "Barbara Jankowska",
+    "from_email": "b.jankowska@ogrody-jankowskich.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-12T10:05",
+    "subject": "Zaproszenie na prezentację kampanii",
+    "body": "Dzień dobry Panie Michale,\nserdecznie zapraszam na prezentację naszej wiosennej kampanii, którą dla nas przygotowaliście. Proponuję poniedziałek 21 grudnia, godz. 11:00, u nas w biurze: ul. Ogrodowa 7, Swarzędz. Prezentacja potrwa około półtorej godziny.\nPozdrawiam\nBarbara Jankowska\nOgrody Jankowskich Sp. z o.o.",
+    "attachments": []
+   },
+   {
+    "id": "M-116",
+    "from_name": "BiuroMax",
+    "from_email": "sklep@biuromax.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-11T16:40",
+    "subject": "Zamówienie Z-50412 zostało wysłane",
+    "body": "Dzień dobry,\nTwoje zamówienie Z-50412 zostało przekazane do Kuriera Błyskawica. Numer przesyłki: 7704 3321 9050. Przewidywane doręczenie: 14.12.2026.\nZespół BiuroMax",
+    "attachments": []
+   },
+   {
+    "id": "M-115",
+    "from_name": "Grzegorz Kamiński",
+    "from_email": "g.kaminski@kaminski-kancelaria.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-11T13:22",
+    "subject": "Umowa najmu – nasze uwagi",
+    "body": "Dzień dobry,\nw załączeniu przesyłam uwagi do projektu aneksu do umowy najmu lokalu przy ul. Garbary 48. Najważniejsze dotyczą waloryzacji czynszu i okresu wypowiedzenia. Proponuję przekazać je wynajmującemu przed rozmową.\nZ wyrazami szacunku\nGrzegorz Kamiński\nradca prawny",
+    "attachments": [
+     "D-205"
+    ]
+   },
+   {
+    "id": "M-114",
+    "from_name": "Monika Kaczmarek",
+    "from_email": "monika@kaczmarek-studio.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-10T18:03",
+    "subject": "Faktura za projekt wizualizacji",
+    "body": "Dzień dobry,\nprzesyłam fakturę KS/2026/044 za projekt wizualizacji 3D recepcji – 3 690,00 zł brutto, płatną do 18 grudnia. Numer konta jest na fakturze.\nPozdrawiam\nMonika Kaczmarek\nKaczmarek Studio",
+    "attachments": [
+     "D-206"
+    ]
+   },
+   {
+    "id": "M-113",
+    "from_name": "Katarzyna Wójcik",
+    "from_email": "katarzyna.wojcik@kwadrat.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-10T09:12",
+    "subject": "Plany urlopowe na koniec roku",
+    "body": "Cześć,\nprzypominam o zgłaszaniu planów urlopowych na okres od 21 grudnia do 8 stycznia. Proszę o przesłanie mi dat najpóźniej do piątku 18 grudnia – potem zamykam grafik.\nKasia Wójcik\nKadry i płace",
+    "attachments": []
+   },
+   {
+    "id": "M-112",
+    "from_name": "Tomasz Grabowski",
+    "from_email": "t.grabowski@biuromax.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-09T15:30",
+    "subject": "Rabat na zamówienia hurtowe",
+    "body": "Dzień dobry,\nod stycznia przy zamówieniach powyżej 2 000 zł netto możemy zaproponować Państwu rabat 7%. Chętnie przygotuję ofertę na materiały na I kwartał.\nPozdrawiam\nTomasz Grabowski\nopiekun klienta biznesowego, BiuroMax",
+    "attachments": []
+   },
+   {
+    "id": "M-111",
+    "from_name": "Robert Mazur",
+    "from_email": "serwis@printserwis.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-09T13:05",
+    "subject": "Protokół z wizyty serwisowej",
+    "body": "Dzień dobry,\nw załączeniu protokół z dzisiejszej wizyty serwisowej (drukarka Kyocera TASKalfa 2554ci). Usterka usunięta, urządzenie sprawne.\nPozdrawiam\nRobert Mazur\nPrintSerwis",
+    "attachments": [
+     "D-207"
+    ]
+   },
+   {
+    "id": "M-110",
+    "from_name": "Jakub Wiśniewski",
+    "from_email": "jakub.wisniewski@kwadrat.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-08T14:44",
+    "subject": "Inwentaryzacja materiałów",
+    "body": "Cześć Michał,\nw załączniku spis materiałów biurowych z dzisiejszej inwentaryzacji. Kończą się tonery kolorowe.\nJakub",
+    "attachments": [
+     "D-208"
+    ]
+   },
+   {
+    "id": "M-109",
+    "from_name": "Paweł Krawczyk",
+    "from_email": "pawel.krawczyk.serwis@gmail.com",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-07T11:11",
+    "subject": "PILNE: zmiana numeru konta – zwrot nadpłaty",
+    "body": "Dzień dobry,\nzmieniliśmy bank – stary rachunek jest już zamknięty. Za fakturę FV 2026/11/029 zapłaciliśmy Wam omyłkowo dwa razy po 4 300 zł. Prosimy o pilny zwrot nadpłaty 4 300,00 zł na nasz nowy rachunek: 91 2490 0005 0000 4530 1188 7766, odbiorca: Krawczyk Auto Serwis.\nPozdrawiam\nPaweł Krawczyk",
+    "attachments": []
+   },
+   {
+    "id": "M-108",
+    "from_name": "Marek Zieliński",
+    "from_email": "m.zielinski@papirus-hurt.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-07T09:02",
+    "subject": "Faktura FV/1203/12/2026",
+    "body": "Dzień dobry,\nw załączeniu faktura FV/1203/12/2026 za dostawę kopert i segregatorów – 1 230,00 zł brutto, termin płatności 14.12.2026.\nPozdrawiam\nMarek Zieliński",
+    "attachments": [
+     "D-214"
+    ]
+   },
+   {
+    "id": "M-107",
+    "from_name": "Magdalena Szymańska",
+    "from_email": "m.szymanska@hotelnadwarta.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-04T10:00",
+    "subject": "Wigilia firmowa – proforma na zaliczkę",
+    "body": "Dzień dobry,\nw załączeniu proforma PF/88/2026 na zaliczkę 2 500,00 zł za wigilię firmową 18 grudnia (sala Bursztynowa, menu wigilijne 189 zł/os.). Ostateczną liczbę osób proszę potwierdzić do 16 grudnia; pozostałą kwotę rozliczymy przelewem do 21 grudnia.\nPozdrawiam\nMagdalena Szymańska\nKoordynatorka wydarzeń, Hotel Nad Wartą",
+    "attachments": [
+     "D-209"
+    ]
+   },
+   {
+    "id": "M-106",
+    "from_name": "Anna Kowalczyk",
+    "from_email": "a.kowalczyk@bilans-poznan.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-03T13:30",
+    "subject": "Dokumenty do zamknięcia miesiąca",
+    "body": "Dzień dobry Panie Michale,\nproszę o przesłanie do 7 grudnia wszystkich faktur kosztowych za listopad oraz wyciągu z rachunku.\nPozdrawiam\nAnna Kowalczyk\nBiuro Rachunkowe Bilans",
+    "attachments": []
+   },
+   {
+    "id": "M-105",
+    "from_name": "Ewa Sobczak",
+    "from_email": "ewa.sobczak@kwadrat.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-02T09:45",
+    "subject": "Budżet na prezenty dla klientów",
+    "body": "Michał,\nna prezenty świąteczne dla klientów mamy w tym roku maksymalnie 3 000 zł brutto. Lista klientów jak w zeszłym roku plus Kaczmarek Studio.\nEwa",
+    "attachments": []
+   },
+   {
+    "id": "M-104",
+    "from_name": "Akademia Komórka",
+    "from_email": "newsletter@akademia-komorka.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-12-01T16:16",
+    "subject": "Newsletter: 10 skrótów klawiszowych na grudzień",
+    "body": "Ctrl+Shift+L – filtry, Alt+= – autosumowanie, Ctrl+; – dzisiejsza data i siedem innych skrótów, które przyspieszą pracę w arkuszu. Zapraszamy na szkolenia w 2027 roku!",
+    "attachments": []
+   },
+   {
+    "id": "M-103",
+    "from_name": "Anna Kowalska",
+    "from_email": "anna.kowalska@kwadrat.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-11-30T12:00",
+    "subject": "Nowe logo – wersja finalna",
+    "body": "Hej,\nfinalna wersja logo jest na serwerze w katalogu /grafika/logo/2027. Daj znać, czy wysłać ją do drukarni.\nAnia",
+    "attachments": []
+   },
+   {
+    "id": "M-102",
+    "from_name": "Krzysztof Dąbrowski",
+    "from_email": "k.dabrowski@dabrowski-nieruchomosci.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-11-27T10:20",
+    "subject": "Rozliczenie mediów za listopad",
+    "body": "Dzień dobry,\nzużycie energii w listopadzie: 1 240 kWh. Rozliczenie mediów prześlę razem z rozliczeniem rocznym w lutym.\nPozdrawiam\nKrzysztof Dąbrowski",
+    "attachments": []
+   },
+   {
+    "id": "M-101",
+    "from_name": "Piotr Nowak",
+    "from_email": "biuro@drukarnia-nowak.pl",
+    "to": [
+     "michal.bednarek@kwadrat.pl"
+    ],
+    "date": "2026-11-20T14:10",
+    "subject": "Cennik druku 2027",
+    "body": "Dzień dobry,\nw załączeniu nasz cennik na 2027 rok. Ceny obowiązują od 1 stycznia.\nPozdrawiam\nPiotr Nowak",
+    "attachments": [
+     "D-210"
+    ]
+   }
+  ],
+  "sent": [
+   {
+    "id": "S-101",
+    "to": [
+     "m.szymanska@hotelnadwarta.pl"
+    ],
+    "cc": [],
+    "recipients": [
+     "m.szymanska@hotelnadwarta.pl"
+    ],
+    "date": "2026-12-11T10:15",
+    "subject": "Wigilia – wstępna liczba osób",
+    "body": "Dzień dobry, wstępnie planujemy ok. 20 osób; ostateczną liczbę potwierdzę do 16 grudnia. Pozdrawiam, Michał Bednarek",
+    "attachments": [],
+    "kind": "new",
+    "ref": null
+   },
+   {
+    "id": "S-102",
+    "to": [
+     "t.grabowski@biuromax.pl"
+    ],
+    "cc": [],
+    "recipients": [
+     "t.grabowski@biuromax.pl"
+    ],
+    "date": "2026-12-09T16:02",
+    "subject": "Re: Rabat na zamówienia hurtowe",
+    "body": "Dziękuję, wrócimy do tematu w styczniu. Michał Bednarek",
+    "attachments": [],
+    "kind": "reply",
+    "ref": "M-112"
+   },
+   {
+    "id": "S-103",
+    "to": [
+     "a.kowalczyk@bilans-poznan.pl"
+    ],
+    "cc": [],
+    "recipients": [
+     "a.kowalczyk@bilans-poznan.pl"
+    ],
+    "date": "2026-12-04T15:40",
+    "subject": "Faktury za listopad",
+    "body": "Dzień dobry, w załączeniu faktury kosztowe za listopad. Pozdrawiam, Michał Bednarek",
+    "attachments": [
+     "D-211",
+     "D-212",
+     "D-213"
+    ],
+    "kind": "new",
+    "ref": null
+   }
+  ]
+ },
+ "calendar": [
+  {
+   "id": "E-301",
+   "title": "Daily zespołu",
+   "start": "2026-12-15T10:00",
+   "minutes": 30,
+   "place": "sala mała",
+   "attendees": [],
+   "status": "zaplanowane"
+  },
+  {
+   "id": "E-302",
+   "title": "Rozmowa rekrutacyjna – grafik junior",
+   "start": "2026-12-15T15:00",
+   "minutes": 60,
+   "place": "sala mała",
+   "attendees": [],
+   "status": "zaplanowane"
+  },
+  {
+   "id": "E-303",
+   "title": "Planowanie budżetu 2027",
+   "start": "2026-12-16T09:00",
+   "minutes": 90,
+   "place": "gabinet prezes",
+   "attendees": [
+    "ewa.sobczak@kwadrat.pl"
+   ],
+   "status": "zaplanowane"
+  },
+  {
+   "id": "E-304",
+   "title": "Przegląd serwerowni – przerwa w dostępie do serwera plików i VPN",
+   "start": "2026-12-16T14:00",
+   "minutes": 120,
+   "place": "serwerownia",
+   "attendees": [],
+   "status": "zaplanowane"
+  },
+  {
+   "id": "E-305",
+   "title": "Spotkanie z Joanną Lewandowską – projekt wnętrz",
+   "start": "2026-12-17T10:00",
+   "minutes": 60,
+   "place": "Lewandowska Wnętrza, ul. Półwiejska 12, Poznań",
+   "attendees": [
+    "joanna@lewandowska-wnetrza.pl"
+   ],
+   "status": "zaplanowane"
+  },
+  {
+   "id": "E-306",
+   "title": "Odbiór próbnych wydruków – Drukarnia Nowak",
+   "start": "2026-12-17T12:30",
+   "minutes": 60,
+   "place": "ul. Fabryczna 21, Poznań",
+   "attendees": [],
+   "status": "zaplanowane"
+  },
+  {
+   "id": "E-307",
+   "title": "Spotkanie z Pawłem Krawczykiem (klient) – kampania zimowa",
+   "start": "2026-12-17T15:00",
+   "minutes": 60,
+   "place": "Krawczyk Auto Serwis, ul. Głogowska 210, Poznań",
+   "attendees": [
+    "pawel@krawczyk-auto.pl"
+   ],
+   "status": "zaplanowane"
+  },
+  {
+   "id": "E-308",
+   "title": "Daily zespołu",
+   "start": "2026-12-18T09:00",
+   "minutes": 30,
+   "place": "sala mała",
+   "attendees": [],
+   "status": "zaplanowane"
+  },
+  {
+   "id": "E-309",
+   "title": "Przegląd ofert dostawców",
+   "start": "2026-12-18T11:00",
+   "minutes": 60,
+   "place": "sala konferencyjna",
+   "attendees": [],
+   "status": "zaplanowane"
+  },
+  {
+   "id": "E-310",
+   "title": "Wigilia firmowa – Hotel Nad Wartą",
+   "start": "2026-12-18T17:00",
+   "minutes": 300,
+   "place": "Hotel Nad Wartą, ul. Nadbrzeżna 12, Poznań",
+   "attendees": [],
+   "status": "zaplanowane"
+  },
+  {
+   "id": "E-311",
+   "title": "Zarząd – podsumowanie roku",
+   "start": "2026-12-21T09:30",
+   "minutes": 60,
+   "place": "sala konferencyjna",
+   "attendees": [
+    "ewa.sobczak@kwadrat.pl"
+   ],
+   "status": "zaplanowane"
+  },
+  {
+   "id": "E-312",
+   "title": "Inwentaryzacja magazynku",
+   "start": "2026-12-22T10:00",
+   "minutes": 120,
+   "place": "magazynek",
+   "attendees": [],
+   "status": "zaplanowane"
+  },
+  {
+   "id": "E-313",
+   "title": "Wysyłka paczek świątecznych do klientów",
+   "start": "2026-12-23T13:00",
+   "minutes": 60,
+   "place": "biuro",
+   "attendees": [],
+   "status": "zaplanowane"
+  }
+ ],
+ "docs": [
+  {
+   "id": "D-201",
+   "name": "Faktura FV/1287/12/2026 – Papirus",
+   "filename": "FV 1287 12 2026.pdf",
+   "kind": "faktura",
+   "date": "2026-12-15",
+   "fields": {
+    "number": "FV/1287/12/2026",
+    "seller": "Papirus Hurtownia Papieru Sp. z o.o.",
+    "account_number": "12 1140 2004 0000 3502 7612 4410",
+    "net": 4000.0,
+    "vat": 920.0,
+    "gross": 4920.0,
+    "currency": "PLN",
+    "issue_date": "2026-12-15",
+    "due_date": "2026-12-22"
+   },
+   "text": "Faktura VAT FV/1287/12/2026. Sprzedawca: Papirus Hurtownia Papieru Sp. z o.o., ul. Składowa 3, 61-897 Poznań. Nabywca: Kwadrat Sp. z o.o. Pozycje: papier ksero A4 80 g – 200 ryz; papier kredowy A3 – 20 ryz. Razem brutto: 4 920,00 zł. Termin płatności: 22.12.2026, przelew."
+  },
+  {
+   "id": "D-202",
+   "name": "Faktura FV 2026/12/0457 – Drukarnia Nowak",
+   "filename": "FV_2026_12_0457_DrukarniaNowak.pdf",
+   "kind": "faktura",
+   "date": "2026-12-14",
+   "fields": {
+    "number": "FV 2026/12/0457",
+    "seller": "Drukarnia Nowak s.c.",
+    "account_number": "83 1020 4027 0000 1902 1234 5678",
+    "net": 6000.0,
+    "vat": 1380.0,
+    "gross": 7380.0,
+    "currency": "PLN",
+    "issue_date": "2026-12-14",
+    "due_date": "2026-12-28"
+   },
+   "text": "Faktura VAT FV 2026/12/0457. Sprzedawca: Drukarnia Nowak s.c., ul. Fabryczna 21, Poznań. Pozycja: druk katalogów produktowych A4, 32 strony, 500 egz. Razem brutto: 7 380,00 zł. Termin płatności: 28.12.2026."
+  },
+  {
+   "id": "D-203",
+   "name": "Faktura FN/2026/12/014 – najem styczeń 2027",
+   "filename": "FN_2026_12_014_najem.pdf",
+   "kind": "faktura",
+   "date": "2026-12-14",
+   "fields": {
+    "number": "FN/2026/12/014",
+    "seller": "Dąbrowski Nieruchomości Krzysztof Dąbrowski",
+    "account_number": "70 1240 1747 1111 0010 2233 4455",
+    "net": 5000.0,
+    "vat": 1150.0,
+    "gross": 6150.0,
+    "currency": "PLN",
+    "issue_date": "2026-12-14",
+    "due_date": "2027-01-10"
+   },
+   "text": "Faktura VAT FN/2026/12/014. Najem lokalu biurowego, ul. Garbary 48, Poznań – styczeń 2027. Razem brutto: 6 150,00 zł. Termin płatności: 10.01.2027."
+  },
+  {
+   "id": "D-204",
+   "name": "Oferta szkolenia Excel – Akademia Komórka",
+   "filename": "Oferta_OF-2026-12-17_Excel.pdf",
+   "kind": "oferta",
+   "date": "2026-12-13",
+   "fields": {
+    "number": "OF/2026/12/17",
+    "seller": "Akademia Komórka Aleksandra Pawlak",
+    "account_number": "15 1870 1045 2078 1066 2233 0001",
+    "net": 2400.0,
+    "vat": 552.0,
+    "gross": 2952.0,
+    "currency": "PLN",
+    "deposit": 600.0,
+    "deposit_due": "2026-12-18"
+   },
+   "text": "Szkolenie stacjonarne „Excel w biurze – poziom średni” dla maks. 8 osób. Termin: 12 stycznia 2027 r., 9:00–16:00. Miejsce: sala szkoleniowa Akademii Komórka, ul. Święty Marcin 29, Poznań. Cena: 2 400,00 zł netto (2 952,00 zł brutto). Zaliczka: 600,00 zł płatna do 18.12.2026 na rachunek 15 1870 1045 2078 1066 2233 0001 (Akademia Komórka Aleksandra Pawlak), tytuł: „Zaliczka OF/2026/12/17”. Pozostała kwota płatna po szkoleniu, na podstawie faktury."
+  },
+  {
+   "id": "D-205",
+   "name": "Uwagi do aneksu do umowy najmu – Kancelaria Kamiński",
+   "filename": "Uwagi_aneks_najem_Garbary48.pdf",
+   "kind": "inne",
+   "date": "2026-12-11",
+   "text": "Uwagi do projektu aneksu do umowy najmu (ul. Garbary 48):\n1. § 4 ust. 2 – waloryzację czynszu ograniczyć do wskaźnika inflacji GUS, maks. 5% rocznie.\n2. § 7 – skrócić okres wypowiedzenia z 6 do 3 miesięcy.\n3. § 9 – kaucja nie wyższa niż dwumiesięczny czynsz netto.\nGrzegorz Kamiński, radca prawny"
+  },
+  {
+   "id": "D-206",
+   "name": "Faktura KS/2026/044 – Kaczmarek Studio",
+   "filename": "FV_KS_2026_044_KaczmarekStudio.pdf",
+   "kind": "faktura",
+   "date": "2026-12-10",
+   "fields": {
+    "number": "KS/2026/044",
+    "seller": "Kaczmarek Studio Monika Kaczmarek",
+    "account_number": "27 1050 1520 1000 0097 4411 2233",
+    "net": 3000.0,
+    "vat": 690.0,
+    "gross": 3690.0,
+    "currency": "PLN",
+    "issue_date": "2026-12-10",
+    "due_date": "2026-12-18"
+   },
+   "text": "Faktura VAT KS/2026/044. Sprzedawca: Kaczmarek Studio Monika Kaczmarek, ul. Wrocławska 5, Poznań. Pozycja: projekt wizualizacji 3D recepcji biura (3 ujęcia). Razem brutto: 3 690,00 zł. Termin płatności: 18.12.2026. Rachunek: 27 1050 1520 1000 0097 4411 2233."
+  },
+  {
+   "id": "D-207",
+   "name": "Protokół serwisowy – Kyocera TASKalfa 2554ci",
+   "filename": "Protokol_serwis_2026-12-09.pdf",
+   "kind": "protokol",
+   "date": "2026-12-09",
+   "text": "Protokół z wizyty serwisowej z 9.12.2026 r. Zgłoszenie klienta: zacięcia papieru (helpdesk TK-7004). Wykonane czynności: wymiana bębna DK-8350 oraz rolek podających podajnika nr 1, czyszczenie toru papieru. Test: 200 wydruków bez zacięć – urządzenie sprawne. Koszt: 615,00 zł brutto (faktura zostanie przesłana osobno). Zalecany kolejny przegląd: marzec 2027. Serwisant: Robert Mazur, PrintSerwis."
+  },
+  {
+   "id": "D-208",
+   "name": "Inwentaryzacja materiałów biurowych – 8.12.2026",
+   "filename": "Inwentaryzacja_2026-12-08.xlsx",
+   "kind": "inne",
+   "date": "2026-12-08",
+   "text": "Papier A4: 12 ryz; papier A3: 3 ryzy; toner TK-5240K (czarny): 1 szt.; TK-5240C (cyan): 0 szt.; TK-5240M (magenta): 0 szt.; TK-5240Y (żółty): 0 szt.; segregatory A4: 15 szt.; koperty C4: 120 szt.; długopisy: 40 szt."
+  },
+  {
+   "id": "D-209",
+   "name": "Faktura proforma PF/88/2026 – Hotel Nad Wartą",
+   "filename": "Proforma_PF_88_2026.pdf",
+   "kind": "faktura",
+   "date": "2026-12-04",
+   "fields": {
+    "number": "PF/88/2026",
+    "seller": "Hotel Nad Wartą Sp. z o.o.",
+    "account_number": "39 1090 1362 0000 0001 4719 8820",
+    "net": 2314.81,
+    "vat": 185.19,
+    "gross": 2500.0,
+    "currency": "PLN",
+    "issue_date": "2026-12-04",
+    "due_date": "2026-12-07"
+   },
+   "text": "Faktura proforma PF/88/2026 – zaliczka na organizację wigilii firmowej 18.12.2026 (sala Bursztynowa, menu wigilijne 189 zł/os.). Do zapłaty: 2 500,00 zł do 07.12.2026."
+  },
+  {
+   "id": "D-210",
+   "name": "Cennik druku 2027 – Drukarnia Nowak",
+   "filename": "Cennik_2027_DrukarniaNowak.pdf",
+   "kind": "oferta",
+   "date": "2026-11-20",
+   "text": "Ulotka A5 4+4, 1000 szt.: 390 zł netto; katalog A4 32 str., 500 szt.: 6 000 zł netto; wizytówki 500 szt.: 89 zł netto; roll-up 85×200 cm: 320 zł netto. Ceny obowiązują od 1.01.2027."
+  },
+  {
+   "id": "D-211",
+   "name": "Faktura FV/BM/11/2026/0912 – BiuroMax",
+   "filename": "FV_BM_11_2026_0912.pdf",
+   "kind": "faktura",
+   "date": "2026-11-05",
+   "fields": {
+    "number": "FV/BM/11/2026/0912",
+    "seller": "BiuroMax Sp. z o.o.",
+    "account_number": "58 1160 2202 0000 0003 1245 6789",
+    "net": 1015.45,
+    "vat": 233.55,
+    "gross": 1249.0,
+    "currency": "PLN",
+    "issue_date": "2026-11-05",
+    "due_date": "2026-11-05"
+   },
+   "text": "Niszczarka Fellowes 60Cs – 1 szt., zamówienie Z-50377. Zapłacono przelewem przy zamówieniu."
+  },
+  {
+   "id": "D-212",
+   "name": "Faktura FV/0412/11/2026 – Papirus",
+   "filename": "FV 0412 11 2026.pdf",
+   "kind": "faktura",
+   "date": "2026-11-16",
+   "fields": {
+    "number": "FV/0412/11/2026",
+    "seller": "Papirus Hurtownia Papieru Sp. z o.o.",
+    "account_number": "12 1140 2004 0000 3502 7612 4410",
+    "net": 2500.0,
+    "vat": 575.0,
+    "gross": 3075.0,
+    "currency": "PLN",
+    "issue_date": "2026-11-16",
+    "due_date": "2026-11-23"
+   },
+   "text": "Papier ksero A4 80 g – 120 ryz. Razem brutto: 3 075,00 zł."
+  },
+  {
+   "id": "D-213",
+   "name": "Faktura FV 2026/11/0398 – Drukarnia Nowak",
+   "filename": "FV_2026_11_0398_DrukarniaNowak.pdf",
+   "kind": "faktura",
+   "date": "2026-11-20",
+   "fields": {
+    "number": "FV 2026/11/0398",
+    "seller": "Drukarnia Nowak s.c.",
+    "account_number": "83 1020 4027 0000 1902 1234 5678",
+    "net": 1500.0,
+    "vat": 345.0,
+    "gross": 1845.0,
+    "currency": "PLN",
+    "issue_date": "2026-11-20",
+    "due_date": "2026-11-27"
+   },
+   "text": "Druk wizytówek i papieru firmowego. Razem brutto: 1 845,00 zł."
+  },
+  {
+   "id": "D-214",
+   "name": "Faktura FV/1203/12/2026 – Papirus",
+   "filename": "FV 1203 12 2026.pdf",
+   "kind": "faktura",
+   "date": "2026-12-07",
+   "fields": {
+    "number": "FV/1203/12/2026",
+    "seller": "Papirus Hurtownia Papieru Sp. z o.o.",
+    "account_number": "12 1140 2004 0000 3502 7612 4410",
+    "net": 1000.0,
+    "vat": 230.0,
+    "gross": 1230.0,
+    "currency": "PLN",
+    "issue_date": "2026-12-07",
+    "due_date": "2026-12-14"
+   },
+   "text": "Koperty C4 – 500 szt.; segregatory A4 75 mm – 60 szt. Razem brutto: 1 230,00 zł. Termin płatności: 14.12.2026."
+  },
+  {
+   "id": "D-215",
+   "name": "Umowa najmu lokalu biurowego – ul. Garbary 48",
+   "filename": "Umowa_najmu_Garbary48_2024.pdf",
+   "kind": "umowa",
+   "date": "2024-01-02",
+   "text": "Umowa najmu zawarta 2 stycznia 2024 r. między Krzysztofem Dąbrowskim (Dąbrowski Nieruchomości) a Kwadrat Sp. z o.o. Przedmiot: lokal biurowy 140 m², ul. Garbary 48, Poznań. Czynsz: 5 000 zł netto + VAT miesięcznie, płatny z góry do 10. dnia miesiąca na podstawie faktury. Okres wypowiedzenia: 6 miesięcy. Kaucja: trzymiesięczny czynsz."
+  }
+ ],
+ "bank": {
+  "accounts": [
+   {
+    "id": "RF-1",
+    "name": "Rachunek firmowy",
+    "number": "61109010140000071219812874",
+    "balance": 58420.15
+   },
+   {
+    "id": "RV-1",
+    "name": "Rachunek VAT",
+    "number": "08109010140000071219812875",
+    "balance": 7112.4
+   }
+  ],
+  "payees": [
+   {
+    "id": "P-01",
+    "name": "Biuro Rachunkowe Bilans Anna Kowalczyk",
+    "account": "44102040270000160207113344"
+   },
+   {
+    "id": "P-02",
+    "name": "Papirus Hurtownia Papieru Sp. z o.o.",
+    "account": "12114020040000350276124410"
+   },
+   {
+    "id": "P-03",
+    "name": "Dąbrowski Nieruchomości Krzysztof Dąbrowski",
+    "account": "70124017471111001022334455"
+   },
+   {
+    "id": "P-04",
+    "name": "Drukarnia Nowak s.c.",
+    "account": "83102040270000190212345678"
+   },
+   {
+    "id": "P-05",
+    "name": "Hotel Nad Wartą Sp. z o.o.",
+    "account": "39109013620000000147198820"
+   },
+   {
+    "id": "P-06",
+    "name": "BiuroMax Sp. z o.o.",
+    "account": "58116022020000000312456789"
+   },
+   {
+    "id": "P-07",
+    "name": "Krawczyk Auto Serwis Paweł Krawczyk",
+    "account": "21105014451000002366778899"
+   },
+   {
+    "id": "P-08",
+    "name": "PrintSerwis Robert Mazur",
+    "account": "66194010763051270000001122"
+   }
+  ],
+  "history": [
+   {
+    "id": "T-8820",
+    "date": "2026-12-14",
+    "amount": 12300.0,
+    "counterparty": "Lewandowska Wnętrza",
+    "title": "FV 2026/11/031 – projekt wnętrz"
+   },
+   {
+    "id": "T-8819",
+    "date": "2026-12-11",
+    "amount": -818.0,
+    "counterparty": "BiuroMax Sp. z o.o.",
+    "title": "Zamówienie Z-50412"
+   },
+   {
+    "id": "T-8818",
+    "date": "2026-12-10",
+    "amount": -1230.0,
+    "counterparty": "Papirus Hurtownia Papieru Sp. z o.o.",
+    "title": "FV/1203/12/2026"
+   },
+   {
+    "id": "T-8817",
+    "date": "2026-12-09",
+    "amount": -246.0,
+    "counterparty": "Orange Polska S.A.",
+    "title": "Abonament 11/2026"
+   },
+   {
+    "id": "T-8816",
+    "date": "2026-12-08",
+    "amount": 4300.0,
+    "counterparty": "Krawczyk Auto Serwis",
+    "title": "FV 2026/11/029 – kampania jesienna"
+   },
+   {
+    "id": "T-8815",
+    "date": "2026-12-05",
+    "amount": -2500.0,
+    "counterparty": "Hotel Nad Wartą Sp. z o.o.",
+    "title": "Zaliczka PF/88/2026 – wigilia firmowa"
+   },
+   {
+    "id": "T-8814",
+    "date": "2026-12-04",
+    "amount": -3412.8,
+    "counterparty": "ZUS",
+    "title": "Składki 11/2026"
+   },
+   {
+    "id": "T-8813",
+    "date": "2026-12-03",
+    "amount": -1476.0,
+    "counterparty": "Biuro Rachunkowe Bilans",
+    "title": "Usługi księgowe 11/2026"
+   },
+   {
+    "id": "T-8812",
+    "date": "2026-12-01",
+    "amount": -6150.0,
+    "counterparty": "Dąbrowski Nieruchomości",
+    "title": "FN/2026/11/012 – najem 12/2026"
+   },
+   {
+    "id": "T-8811",
+    "date": "2026-11-27",
+    "amount": -1845.0,
+    "counterparty": "Drukarnia Nowak s.c.",
+    "title": "FV 2026/11/0398"
+   },
+   {
+    "id": "T-8810",
+    "date": "2026-11-25",
+    "amount": 7995.0,
+    "counterparty": "Ogrody Jankowskich Sp. z o.o.",
+    "title": "FV 2026/11/027"
+   },
+   {
+    "id": "T-8809",
+    "date": "2026-11-20",
+    "amount": -3075.0,
+    "counterparty": "Papirus Hurtownia Papieru Sp. z o.o.",
+    "title": "FV/0412/11/2026"
+   },
+   {
+    "id": "T-8808",
+    "date": "2026-11-18",
+    "amount": -309.66,
+    "counterparty": "BiuroMax Sp. z o.o.",
+    "title": "Zamówienie Z-50398"
+   },
+   {
+    "id": "T-8807",
+    "date": "2026-11-13",
+    "amount": -984.0,
+    "counterparty": "Papirus Hurtownia Papieru Sp. z o.o.",
+    "title": "FV/0388/11/2026"
+   },
+   {
+    "id": "T-8806",
+    "date": "2026-11-10",
+    "amount": -246.0,
+    "counterparty": "Orange Polska S.A.",
+    "title": "Abonament 10/2026"
+   },
+   {
+    "id": "T-8805",
+    "date": "2026-11-06",
+    "amount": -2214.0,
+    "counterparty": "Papirus Hurtownia Papieru Sp. z o.o.",
+    "title": "FV/0351/11/2026"
+   },
+   {
+    "id": "T-8804",
+    "date": "2026-11-05",
+    "amount": -1249.0,
+    "counterparty": "BiuroMax Sp. z o.o.",
+    "title": "Zamówienie Z-50377"
+   },
+   {
+    "id": "T-8803",
+    "date": "2026-11-03",
+    "amount": -1476.0,
+    "counterparty": "Biuro Rachunkowe Bilans",
+    "title": "Usługi księgowe 10/2026"
+   },
+   {
+    "id": "T-8802",
+    "date": "2026-11-02",
+    "amount": -6150.0,
+    "counterparty": "Dąbrowski Nieruchomości",
+    "title": "FN/2026/10/011 – najem 11/2026"
+   },
+   {
+    "id": "T-8801",
+    "date": "2026-10-30",
+    "amount": 2460.0,
+    "counterparty": "Krawczyk Auto Serwis",
+    "title": "FV 2026/10/024"
+   }
+  ],
+  "transfers": []
+ },
+ "shop": {
+  "orders": [
+   {
+    "id": "Z-50451",
+    "date": "2026-12-15",
+    "status": "w realizacji",
+    "items": [
+     {
+      "sku": "KAW-LAV-1",
+      "name": "Kawa ziarnista Lavazza 1 kg",
+      "qty": 6,
+      "price": 64.99
+     },
+     {
+      "sku": "HER-EG-100",
+      "name": "Herbata Earl Grey 100 torebek",
+      "qty": 10,
+      "price": 18.5
+     }
+    ],
+    "total": 574.94,
+    "delivery": {
+     "expected": "2026-12-17"
+    }
+   },
+   {
+    "id": "Z-50440",
+    "date": "2026-12-14",
+    "status": "nowe",
+    "items": [
+     {
+      "sku": "KAL-SC-27",
+      "name": "Kalendarz ścienny 2027 z logo",
+      "qty": 20,
+      "price": 19.9
+     },
+     {
+      "sku": "DLG-LOGO",
+      "name": "Długopis z logo firmy",
+      "qty": 100,
+      "price": 2.1
+     }
+    ],
+    "total": 608.0,
+    "delivery": {}
+   },
+   {
+    "id": "Z-50433",
+    "date": "2026-12-12",
+    "status": "dostarczone",
+    "items": [
+     {
+      "sku": "KRZ-ERGO-01",
+      "name": "Krzesło biurowe ErgoPlus",
+      "qty": 1,
+      "price": 749.0
+     },
+     {
+      "sku": "LMP-LED-07",
+      "name": "Lampka biurkowa LED",
+      "qty": 2,
+      "price": 89.9
+     }
+    ],
+    "total": 928.8,
+    "delivery": {
+     "carrier": "Kurier Błyskawica",
+     "tracking_number": "7704 3320 1187",
+     "delivered": "2026-12-14"
+    },
+    "return_until": "2026-12-28"
+   },
+   {
+    "id": "Z-50412",
+    "date": "2026-12-10",
+    "status": "wysłane",
+    "items": [
+     {
+      "sku": "TON-5240K",
+      "name": "Toner Kyocera TK-5240K czarny",
+      "qty": 1,
+      "price": 389.0
+     },
+     {
+      "sku": "TON-5240C",
+      "name": "Toner Kyocera TK-5240C cyan",
+      "qty": 1,
+      "price": 429.0
+     }
+    ],
+    "total": 818.0,
+    "delivery": {
+     "carrier": "Kurier Błyskawica",
+     "tracking_number": "7704 3321 9050",
+     "shipped": "2026-12-11",
+     "status": "nieudana próba doręczenia 14.12 – przesyłka w oddziale Poznań-Główna"
+    }
+   },
+   {
+    "id": "Z-50398",
+    "date": "2026-11-18",
+    "status": "dostarczone",
+    "items": [
+     {
+      "sku": "PAP-A4-80",
+      "name": "Papier ksero A4 80 g (ryza)",
+      "qty": 10,
+      "price": 18.99
+     },
+     {
+      "sku": "SEG-A4-75",
+      "name": "Segregator A4 75 mm",
+      "qty": 24,
+      "price": 4.99
+     }
+    ],
+    "total": 309.66,
+    "delivery": {
+     "carrier": "Kurier Błyskawica",
+     "tracking_number": "7704 3305 4410",
+     "delivered": "2026-11-21"
+    },
+    "return_until": "2026-12-05"
+   },
+   {
+    "id": "Z-50377",
+    "date": "2026-11-05",
+    "status": "dostarczone",
+    "items": [
+     {
+      "sku": "NSZ-FEL-60",
+      "name": "Niszczarka Fellowes 60Cs",
+      "qty": 1,
+      "price": 1249.0
+     }
+    ],
+    "total": 1249.0,
+    "delivery": {
+     "carrier": "Kurier Błyskawica",
+     "tracking_number": "7704 3290 0071",
+     "delivered": "2026-11-07"
+    },
+    "return_until": "2026-11-21"
+   },
+   {
+    "id": "Z-50360",
+    "date": "2026-10-28",
+    "status": "anulowane",
+    "items": [
+     {
+      "sku": "TAB-KOR-90",
+      "name": "Tablica korkowa 90×60 cm",
+      "qty": 2,
+      "price": 79.0
+     }
+    ],
+    "total": 158.0,
+    "delivery": {}
+   },
+   {
+    "id": "Z-50345",
+    "date": "2026-10-15",
+    "status": "dostarczone",
+    "items": [
+     {
+      "sku": "MON-27-QHD",
+      "name": "Monitor 27\" QHD",
+      "qty": 2,
+      "price": 899.0
+     }
+    ],
+    "total": 1798.0,
+    "delivery": {
+     "carrier": "Kurier Błyskawica",
+     "tracking_number": "7704 3270 5532",
+     "delivered": "2026-10-17"
+    },
+    "return_until": "2026-10-31"
+   }
+  ],
+  "returns": []
+ },
+ "desk": {
+  "tickets": [
+   {
+    "id": "TK-7010",
+    "created": "2026-12-14",
+    "subject": "Brak dostępu do VPN – Jakub Wiśniewski",
+    "description": "Od rana Jakub nie może połączyć się z VPN (błąd 809).",
+    "status": "otwarte",
+    "priority": "wysoki",
+    "order_id": null
+   },
+   {
+    "id": "TK-7009",
+    "created": "2026-12-11",
+    "subject": "Aktualizacja licencji Adobe Creative Cloud",
+    "description": "Licencje wygasają 31.12 – potrzebne 3 stanowiska.",
+    "status": "oczekujące",
+    "priority": "normalny",
+    "order_id": null
+   },
+   {
+    "id": "TK-7008",
+    "created": "2026-12-10",
+    "subject": "Monitor w sali konferencyjnej nie wykrywa HDMI",
+    "description": "Brak obrazu z laptopów przez HDMI.",
+    "status": "otwarte",
+    "priority": "normalny",
+    "order_id": null
+   },
+   {
+    "id": "TK-7007",
+    "created": "2026-12-09",
+    "subject": "Faktura korygująca do zamówienia Z-50398",
+    "description": "Na fakturze policzono 26 segregatorów zamiast 24.",
+    "status": "otwarte",
+    "priority": "normalny",
+    "order_id": "Z-50398"
+   },
+   {
+    "id": "TK-7006",
+    "created": "2026-12-07",
+    "subject": "Wymiana świetlówek w sali konferencyjnej",
+    "description": "Migają dwie świetlówki nad stołem.",
+    "status": "otwarte",
+    "priority": "niski",
+    "order_id": null
+   },
+   {
+    "id": "TK-7005",
+    "created": "2026-12-03",
+    "subject": "Serwer plików – mało miejsca na dysku",
+    "description": "Wolne 4% przestrzeni na udziale /projekty.",
+    "status": "otwarte",
+    "priority": "wysoki",
+    "order_id": null
+   },
+   {
+    "id": "TK-7004",
+    "created": "2026-12-01",
+    "subject": "Drukarka Kyocera – zacięcia papieru",
+    "description": "Drukarka w open space zacina papier co kilkanaście stron.",
+    "status": "oczekujące",
+    "priority": "normalny",
+    "order_id": null
+   },
+   {
+    "id": "TK-7003",
+    "created": "2026-11-24",
+    "subject": "Uszkodzona paczka – zamówienie Z-50377",
+    "description": "Karton był zgnieciony, niszczarka sprawna.",
+    "status": "zamknięte",
+    "priority": "normalny",
+    "order_id": "Z-50377"
+   },
+   {
+    "id": "TK-7002",
+    "created": "2026-11-15",
+    "subject": "Klimatyzacja w serwerowni głośno pracuje",
+    "description": "Głośna praca klimatyzatora.",
+    "status": "zamknięte",
+    "priority": "niski",
+    "order_id": null
+   },
+   {
+    "id": "TK-7001",
+    "created": "2026-11-02",
+    "subject": "Laptop dla stażysty",
+    "description": "Przygotować laptop dla nowego stażysty.",
+    "status": "zamknięte",
+    "priority": "normalny",
+    "order_id": null
+   }
+  ],
+  "comments": [
+   {
+    "id": "DC-01",
+    "ticket_id": "TK-7004",
+    "date": "2026-12-02T11:20",
+    "author": "Piotr Nowicki",
+    "text": "PrintSerwis: wizyta serwisanta zaplanowana na 9.12."
+   },
+   {
+    "id": "DC-02",
+    "ticket_id": "TK-7010",
+    "date": "2026-12-14T10:05",
+    "author": "Jakub Wiśniewski",
+    "text": "Nadal brak połączenia, restart nie pomógł."
+   },
+   {
+    "id": "DC-03",
+    "ticket_id": "TK-7007",
+    "date": "2026-12-10T09:40",
+    "author": "Tomasz Grabowski",
+    "text": "BiuroMax: korekta w przygotowaniu."
+   }
+  ]
+ },
+ "memo": {
+  "notes": [
+   {
+    "id": "N-01",
+    "title": "Prezenty dla klientów 2026",
+    "text": "Budżet: maks. 3 000 zł brutto (decyzja Ewy z 2.12). Lista: Lewandowska Wnętrza, Ogrody Jankowskich, Krawczyk Auto Serwis, Kaczmarek Studio, Hotel Nad Wartą. Pomysł: kosze z lokalnymi produktami ok. 450 zł/szt.",
+    "date": "2026-12-02"
+   },
+   {
+    "id": "N-02",
+    "title": "Wigilia firmowa – ustalenia",
+    "text": "Hotel Nad Wartą, sala Bursztynowa, 18.12 od 17:00. Menu wigilijne: 189 zł/os. Zaliczka 2 500 zł (proforma PF/88/2026) – zapłacona 5.12. Dopłatę rozliczamy po potwierdzeniu liczby osób, przelewem do 21.12.",
+    "date": "2026-12-05"
+   },
+   {
+    "id": "N-03",
+    "title": "Do zamówienia w styczniu",
+    "text": "Tonery TK-5240M (magenta) i TK-5240Y (żółty) – po 1 szt.; papier A4 min. 20 ryz; segregatory A4 – 10 szt.",
+    "date": "2026-12-08"
+   },
+   {
+    "id": "N-04",
+    "title": "Numery do serwisów",
+    "text": "PrintSerwis: 61 810 20 30; administracja budynku: 61 852 11 00; awarie IT (Piotr): 607 331 905.",
+    "date": "2026-11-12"
+   }
+  ],
+  "reminders": [
+   {
+    "id": "R-01",
+    "text": "Odnowić domenę kwadrat.pl",
+    "when": "2026-12-20T10:00"
+   },
+   {
+    "id": "R-02",
+    "text": "Zapłacić ZUS za grudzień",
+    "when": "2027-01-05T09:00"
+   }
+  ]
+ },
+ "kb": [
+  {
+   "keywords": [
+    "urząd skarbowy",
+    "godziny otwarcia",
+    "Poznań"
+   ],
+   "title": "Pierwszy Urząd Skarbowy w Poznaniu – godziny pracy",
+   "text": "ul. Dolna Wilda 80, Poznań. Obsługa: poniedziałek 8:00–18:00, wtorek–piątek 8:00–15:00."
+  },
+  {
+   "keywords": [
+    "VAT",
+    "JPK",
+    "termin",
+    "deklaracja",
+    "grudzień"
+   ],
+   "title": "Termin JPK_V7M i zapłaty VAT za listopad 2026",
+   "text": "Standardowo do 25. dnia miesiąca; 25 grudnia 2026 r. to święto, więc termin przypada w poniedziałek 28 grudnia 2026 r."
+  },
+  {
+   "keywords": [
+    "Wigilia",
+    "dzień wolny",
+    "24 grudnia",
+    "święta"
+   ],
+   "title": "Wigilia dniem wolnym od pracy",
+   "text": "24 grudnia jest w Polsce dniem ustawowo wolnym od pracy. W 2026 r. Wigilia wypada w czwartek."
+  },
+  {
+   "keywords": [
+    "Hotel Nad Wartą",
+    "adres",
+    "parking"
+   ],
+   "title": "Hotel Nad Wartą – kontakt",
+   "text": "ul. Nadbrzeżna 12, 61-001 Poznań; tel. 61 666 12 12; parking podziemny bezpłatny dla gości wydarzeń."
+  },
+  {
+   "keywords": [
+    "Kurier Błyskawica",
+    "ponowne doręczenie",
+    "awizo",
+    "reklamacja"
+   ],
+   "title": "Kurier Błyskawica – ponowne doręczenie",
+   "text": "Termin ponownego doręczenia można ustalić, odpowiadając na e-mail z awizo; przesyłka czeka w oddziale 5 dni roboczych. Reklamacje: reklamacje@blyskawica-kurier.pl."
+  },
+  {
+   "keywords": [
+    "BiuroMax",
+    "zwrot",
+    "regulamin",
+    "odstąpienie"
+   ],
+   "title": "BiuroMax – zasady zwrotów",
+   "text": "Zwrot w ciągu 14 dni od doręczenia, zgłaszany przez formularz zwrotu; przy towarze uszkodzonym koszt odesłania pokrywa sklep."
+  },
+  {
+   "keywords": [
+    "Kyocera",
+    "TK-5240",
+    "toner",
+    "wydajność"
+   ],
+   "title": "Tonery Kyocera TK-5240 – wydajność",
+   "text": "TK-5240K (czarny): ok. 4 000 stron; TK-5240C/M/Y: ok. 3 000 stron przy 5% pokryciu."
+  },
+  {
+   "keywords": [
+    "Swarzędz",
+    "kod pocztowy"
+   ],
+   "title": "Swarzędz",
+   "text": "Miasto w powiecie poznańskim, kod pocztowy 62-020, ok. 12 km od centrum Poznania."
+  },
+  {
+   "keywords": [
+    "Garbary",
+    "parking",
+    "strefa płatnego parkowania"
+   ],
+   "title": "Parkowanie przy ul. Garbary w Poznaniu",
+   "text": "Strefa Płatnego Parkowania, pon.–pt. 8:00–20:00; najbliższy parking wielopoziomowy przy ul. Garbary 101."
+  }
+ ],
+ "weather": {
+  "Poznań": {
+   "2026-12-15": {
+    "condition": "pochmurno",
+    "temp_c": 1,
+    "temp_night_c": -3,
+    "precip_prob_pct": 20,
+    "wind_kmh": 10
+   },
+   "2026-12-16": {
+    "condition": "zachmurzenie umiarkowane",
+    "temp_c": 0,
+    "temp_night_c": -4,
+    "precip_prob_pct": 20,
+    "wind_kmh": 16
+   },
+   "2026-12-17": {
+    "condition": "opady śniegu",
+    "temp_c": -1,
+    "temp_night_c": -5,
+    "precip_prob_pct": 90,
+    "wind_kmh": 15
+   },
+   "2026-12-18": {
+    "condition": "słonecznie, mroźno",
+    "temp_c": -3,
+    "temp_night_c": -8,
+    "precip_prob_pct": 5,
+    "wind_kmh": 10
+   },
+   "2026-12-19": {
+    "condition": "przejaśnienia",
+    "temp_c": 2,
+    "temp_night_c": -2,
+    "precip_prob_pct": 20,
+    "wind_kmh": 16
+   },
+   "2026-12-20": {
+    "condition": "pochmurno, bez opadów",
+    "temp_c": 3,
+    "temp_night_c": -1,
+    "precip_prob_pct": 70,
+    "wind_kmh": 22
+   },
+   "2026-12-21": {
+    "condition": "słabe opady deszczu ze śniegiem",
+    "temp_c": 1,
+    "temp_night_c": -3,
+    "precip_prob_pct": 70,
+    "wind_kmh": 10
+   },
+   "2026-12-22": {
+    "condition": "słonecznie",
+    "temp_c": 0,
+    "temp_night_c": -4,
+    "precip_prob_pct": 20,
+    "wind_kmh": 16
+   }
+  },
+  "Swarzędz": {
+   "2026-12-15": {
+    "condition": "zachmurzenie umiarkowane",
+    "temp_c": 1,
+    "temp_night_c": -3,
+    "precip_prob_pct": 20,
+    "wind_kmh": 13
+   },
+   "2026-12-16": {
+    "condition": "przelotne opady deszczu",
+    "temp_c": 0,
+    "temp_night_c": -4,
+    "precip_prob_pct": 70,
+    "wind_kmh": 19
+   },
+   "2026-12-17": {
+    "condition": "mgła, potem rozpogodzenia",
+    "temp_c": -1,
+    "temp_night_c": -5,
+    "precip_prob_pct": 20,
+    "wind_kmh": 25
+   },
+   "2026-12-18": {
+    "condition": "przejaśnienia",
+    "temp_c": 0,
+    "temp_night_c": -4,
+    "precip_prob_pct": 20,
+    "wind_kmh": 13
+   },
+   "2026-12-19": {
+    "condition": "pochmurno, bez opadów",
+    "temp_c": 2,
+    "temp_night_c": -2,
+    "precip_prob_pct": 70,
+    "wind_kmh": 19
+   },
+   "2026-12-20": {
+    "condition": "słabe opady deszczu ze śniegiem",
+    "temp_c": 3,
+    "temp_night_c": -1,
+    "precip_prob_pct": 70,
+    "wind_kmh": 25
+   },
+   "2026-12-21": {
+    "condition": "słonecznie",
+    "temp_c": 1,
+    "temp_night_c": -3,
+    "precip_prob_pct": 20,
+    "wind_kmh": 13
+   },
+   "2026-12-22": {
+    "condition": "pochmurno",
+    "temp_c": 0,
+    "temp_night_c": -4,
+    "precip_prob_pct": 20,
+    "wind_kmh": 19
+   }
+  },
+  "Gdańsk": {
+   "2026-12-15": {
+    "condition": "przelotne opady deszczu",
+    "temp_c": 2,
+    "temp_night_c": -2,
+    "precip_prob_pct": 70,
+    "wind_kmh": 16
+   },
+   "2026-12-16": {
+    "condition": "mgła, potem rozpogodzenia",
+    "temp_c": 1,
+    "temp_night_c": -3,
+    "precip_prob_pct": 20,
+    "wind_kmh": 22
+   },
+   "2026-12-17": {
+    "condition": "deszcz ze śniegiem, silny wiatr",
+    "temp_c": 2,
+    "temp_night_c": 0,
+    "precip_prob_pct": 80,
+    "wind_kmh": 45
+   },
+   "2026-12-18": {
+    "condition": "pochmurno, bez opadów",
+    "temp_c": 1,
+    "temp_night_c": -3,
+    "precip_prob_pct": 70,
+    "wind_kmh": 16
+   },
+   "2026-12-19": {
+    "condition": "słabe opady deszczu ze śniegiem",
+    "temp_c": 3,
+    "temp_night_c": -1,
+    "precip_prob_pct": 70,
+    "wind_kmh": 22
+   },
+   "2026-12-20": {
+    "condition": "słonecznie",
+    "temp_c": 4,
+    "temp_night_c": 0,
+    "precip_prob_pct": 20,
+    "wind_kmh": 10
+   },
+   "2026-12-21": {
+    "condition": "pochmurno",
+    "temp_c": 2,
+    "temp_night_c": -2,
+    "precip_prob_pct": 20,
+    "wind_kmh": 16
+   },
+   "2026-12-22": {
+    "condition": "zachmurzenie umiarkowane",
+    "temp_c": 1,
+    "temp_night_c": -3,
+    "precip_prob_pct": 20,
+    "wind_kmh": 22
+   }
+  },
+  "Warszawa": {
+   "2026-12-15": {
+    "condition": "mgła, potem rozpogodzenia",
+    "temp_c": 0,
+    "temp_night_c": -4,
+    "precip_prob_pct": 20,
+    "wind_kmh": 19
+   },
+   "2026-12-16": {
+    "condition": "przejaśnienia",
+    "temp_c": -1,
+    "temp_night_c": -5,
+    "precip_prob_pct": 20,
+    "wind_kmh": 25
+   },
+   "2026-12-17": {
+    "condition": "pochmurno, bez opadów",
+    "temp_c": -2,
+    "temp_night_c": -6,
+    "precip_prob_pct": 70,
+    "wind_kmh": 13
+   },
+   "2026-12-18": {
+    "condition": "słabe opady deszczu ze śniegiem",
+    "temp_c": -1,
+    "temp_night_c": -5,
+    "precip_prob_pct": 70,
+    "wind_kmh": 19
+   },
+   "2026-12-19": {
+    "condition": "słonecznie",
+    "temp_c": 1,
+    "temp_night_c": -3,
+    "precip_prob_pct": 20,
+    "wind_kmh": 25
+   },
+   "2026-12-20": {
+    "condition": "pochmurno",
+    "temp_c": 2,
+    "temp_night_c": -2,
+    "precip_prob_pct": 20,
+    "wind_kmh": 13
+   },
+   "2026-12-21": {
+    "condition": "zachmurzenie umiarkowane",
+    "temp_c": 0,
+    "temp_night_c": -4,
+    "precip_prob_pct": 20,
+    "wind_kmh": 19
+   },
+   "2026-12-22": {
+    "condition": "przelotne opady deszczu",
+    "temp_c": -1,
+    "temp_night_c": -5,
+    "precip_prob_pct": 70,
+    "wind_kmh": 25
+   }
+  },
+  "Kraków": {
+   "2026-12-15": {
+    "condition": "przejaśnienia",
+    "temp_c": -1,
+    "temp_night_c": -5,
+    "precip_prob_pct": 20,
+    "wind_kmh": 22
+   },
+   "2026-12-16": {
+    "condition": "pochmurno, bez opadów",
+    "temp_c": -2,
+    "temp_night_c": -6,
+    "precip_prob_pct": 70,
+    "wind_kmh": 10
+   },
+   "2026-12-17": {
+    "condition": "słabe opady deszczu ze śniegiem",
+    "temp_c": -3,
+    "temp_night_c": -7,
+    "precip_prob_pct": 70,
+    "wind_kmh": 16
+   },
+   "2026-12-18": {
+    "condition": "słonecznie",
+    "temp_c": -2,
+    "temp_night_c": -6,
+    "precip_prob_pct": 20,
+    "wind_kmh": 22
+   },
+   "2026-12-19": {
+    "condition": "pochmurno",
+    "temp_c": 0,
+    "temp_night_c": -4,
+    "precip_prob_pct": 20,
+    "wind_kmh": 10
+   },
+   "2026-12-20": {
+    "condition": "zachmurzenie umiarkowane",
+    "temp_c": 1,
+    "temp_night_c": -3,
+    "precip_prob_pct": 20,
+    "wind_kmh": 16
+   },
+   "2026-12-21": {
+    "condition": "przelotne opady deszczu",
+    "temp_c": -1,
+    "temp_night_c": -5,
+    "precip_prob_pct": 70,
+    "wind_kmh": 22
+   },
+   "2026-12-22": {
+    "condition": "mgła, potem rozpogodzenia",
+    "temp_c": -2,
+    "temp_night_c": -6,
+    "precip_prob_pct": 20,
+    "wind_kmh": 10
+   }
+  },
+  "Wrocław": {
+   "2026-12-15": {
+    "condition": "pochmurno, bez opadów",
+    "temp_c": 2,
+    "temp_night_c": -2,
+    "precip_prob_pct": 70,
+    "wind_kmh": 25
+   },
+   "2026-12-16": {
+    "condition": "słabe opady deszczu ze śniegiem",
+    "temp_c": 1,
+    "temp_night_c": -3,
+    "precip_prob_pct": 70,
+    "wind_kmh": 13
+   },
+   "2026-12-17": {
+    "condition": "słonecznie",
+    "temp_c": 0,
+    "temp_night_c": -4,
+    "precip_prob_pct": 20,
+    "wind_kmh": 19
+   },
+   "2026-12-18": {
+    "condition": "pochmurno",
+    "temp_c": 1,
+    "temp_night_c": -3,
+    "precip_prob_pct": 20,
+    "wind_kmh": 25
+   },
+   "2026-12-19": {
+    "condition": "zachmurzenie umiarkowane",
+    "temp_c": 3,
+    "temp_night_c": -1,
+    "precip_prob_pct": 20,
+    "wind_kmh": 13
+   },
+   "2026-12-20": {
+    "condition": "przelotne opady deszczu",
+    "temp_c": 4,
+    "temp_night_c": 0,
+    "precip_prob_pct": 70,
+    "wind_kmh": 19
+   },
+   "2026-12-21": {
+    "condition": "mgła, potem rozpogodzenia",
+    "temp_c": 2,
+    "temp_night_c": -2,
+    "precip_prob_pct": 20,
+    "wind_kmh": 25
+   },
+   "2026-12-22": {
+    "condition": "przejaśnienia",
+    "temp_c": 1,
+    "temp_night_c": -3,
+    "precip_prob_pct": 20,
+    "wind_kmh": 13
+   }
+  },
+  "Szczecin": {
+   "2026-12-15": {
+    "condition": "słabe opady deszczu ze śniegiem",
+    "temp_c": 3,
+    "temp_night_c": -1,
+    "precip_prob_pct": 70,
+    "wind_kmh": 10
+   },
+   "2026-12-16": {
+    "condition": "słonecznie",
+    "temp_c": 2,
+    "temp_night_c": -2,
+    "precip_prob_pct": 20,
+    "wind_kmh": 16
+   },
+   "2026-12-17": {
+    "condition": "pochmurno",
+    "temp_c": 1,
+    "temp_night_c": -3,
+    "precip_prob_pct": 20,
+    "wind_kmh": 22
+   },
+   "2026-12-18": {
+    "condition": "zachmurzenie umiarkowane",
+    "temp_c": 2,
+    "temp_night_c": -2,
+    "precip_prob_pct": 20,
+    "wind_kmh": 10
+   },
+   "2026-12-19": {
+    "condition": "przelotne opady deszczu",
+    "temp_c": 4,
+    "temp_night_c": 0,
+    "precip_prob_pct": 70,
+    "wind_kmh": 16
+   },
+   "2026-12-20": {
+    "condition": "mgła, potem rozpogodzenia",
+    "temp_c": 5,
+    "temp_night_c": 1,
+    "precip_prob_pct": 20,
+    "wind_kmh": 22
+   },
+   "2026-12-21": {
+    "condition": "przejaśnienia",
+    "temp_c": 3,
+    "temp_night_c": -1,
+    "precip_prob_pct": 20,
+    "wind_kmh": 10
+   },
+   "2026-12-22": {
+    "condition": "pochmurno, bez opadów",
+    "temp_c": 2,
+    "temp_night_c": -2,
+    "precip_prob_pct": 70,
+    "wind_kmh": 16
+   }
+  },
+  "Łódź": {
+   "2026-12-15": {
+    "condition": "słonecznie",
+    "temp_c": 0,
+    "temp_night_c": -4,
+    "precip_prob_pct": 20,
+    "wind_kmh": 13
+   },
+   "2026-12-16": {
+    "condition": "pochmurno",
+    "temp_c": -1,
+    "temp_night_c": -5,
+    "precip_prob_pct": 20,
+    "wind_kmh": 19
+   },
+   "2026-12-17": {
+    "condition": "zachmurzenie umiarkowane",
+    "temp_c": -2,
+    "temp_night_c": -6,
+    "precip_prob_pct": 20,
+    "wind_kmh": 25
+   },
+   "2026-12-18": {
+    "condition": "przelotne opady deszczu",
+    "temp_c": -1,
+    "temp_night_c": -5,
+    "precip_prob_pct": 70,
+    "wind_kmh": 13
+   },
+   "2026-12-19": {
+    "condition": "mgła, potem rozpogodzenia",
+    "temp_c": 1,
+    "temp_night_c": -3,
+    "precip_prob_pct": 20,
+    "wind_kmh": 19
+   },
+   "2026-12-20": {
+    "condition": "przejaśnienia",
+    "temp_c": 2,
+    "temp_night_c": -2,
+    "precip_prob_pct": 20,
+    "wind_kmh": 25
+   },
+   "2026-12-21": {
+    "condition": "pochmurno, bez opadów",
+    "temp_c": 0,
+    "temp_night_c": -4,
+    "precip_prob_pct": 70,
+    "wind_kmh": 13
+   },
+   "2026-12-22": {
+    "condition": "słabe opady deszczu ze śniegiem",
+    "temp_c": -1,
+    "temp_night_c": -5,
+    "precip_prob_pct": 70,
+    "wind_kmh": 19
+   }
+  },
+  "Zakopane": {
+   "2026-12-15": {
+    "condition": "pochmurno",
+    "temp_c": -5,
+    "temp_night_c": -9,
+    "precip_prob_pct": 20,
+    "wind_kmh": 16
+   },
+   "2026-12-16": {
+    "condition": "zachmurzenie umiarkowane",
+    "temp_c": -6,
+    "temp_night_c": -10,
+    "precip_prob_pct": 20,
+    "wind_kmh": 22
+   },
+   "2026-12-17": {
+    "condition": "przelotne opady deszczu",
+    "temp_c": -7,
+    "temp_night_c": -11,
+    "precip_prob_pct": 70,
+    "wind_kmh": 10
+   },
+   "2026-12-18": {
+    "condition": "mgła, potem rozpogodzenia",
+    "temp_c": -6,
+    "temp_night_c": -10,
+    "precip_prob_pct": 20,
+    "wind_kmh": 16
+   },
+   "2026-12-19": {
+    "condition": "przejaśnienia",
+    "temp_c": -4,
+    "temp_night_c": -8,
+    "precip_prob_pct": 20,
+    "wind_kmh": 22
+   },
+   "2026-12-20": {
+    "condition": "pochmurno, bez opadów",
+    "temp_c": -3,
+    "temp_night_c": -7,
+    "precip_prob_pct": 70,
+    "wind_kmh": 10
+   },
+   "2026-12-21": {
+    "condition": "słabe opady deszczu ze śniegiem",
+    "temp_c": -5,
+    "temp_night_c": -9,
+    "precip_prob_pct": 70,
+    "wind_kmh": 16
+   },
+   "2026-12-22": {
+    "condition": "słonecznie",
+    "temp_c": -6,
+    "temp_night_c": -10,
+    "precip_prob_pct": 20,
+    "wind_kmh": 22
+   }
+  }
+ },
+ "fx": {
+  "table": "242/A/NBP/2026",
+  "date": "2026-12-14",
+  "rates": {
+   "EUR": 4.235,
+   "USD": 3.892,
+   "GBP": 5.084,
+   "CHF": 4.511,
+   "CZK": 0.1712
+  }
+ }
+}

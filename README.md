@@ -1,7 +1,7 @@
 # Bocian
 
 Bocian to polski model językowy do pracy z narzędziami, dostrojony z [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B).
-W tym repozytorium są instrukcje uruchomienia i poprawka do llama.cpp. Wagi leżą na Hugging Face.
+W tym repozytorium są instrukcje uruchomienia, poprawka do llama.cpp i nasze testy agentów. Wagi leżą na Hugging Face.
 
 | Wagi | Format | Uruchomienie |
 |---|---|---|
@@ -39,6 +39,24 @@ cd ..
 LLAMA=llama.cpp-src/build/bin sh bocian/llama.cpp/run_bocian.sh \
   bocian-s14-IQ3_S-HQ2.gguf bocian-s14-ple-Q4_0.gguf
 ```
+
+## Testy agentów
+
+Dwa polskie zestawy z oceną zapisaną w kodzie, bez modelu w roli sędziego. Wystarczy Python 3 i serwer z API zgodnym z OpenAI.
+
+| Zestaw | Co sprawdza | Zadania |
+|---|---|---|
+| `testy/agent` | wybór narzędzia, argumenty, dopytywanie, odpowiedzi w JSON | 60 |
+| `testy/agent2` | praca w wielu krokach na fikcyjnych danych firmy | 47 |
+
+```bash
+python3 testy/agent/run_agent_bench.py --base http://127.0.0.1:30000/v1 --model bocian \
+  --extra '{"enable_thinking": false}' --out wyniki/agent.jsonl
+python3 testy/agent2/run_loop_bench.py --base http://127.0.0.1:30000/v1 --model bocian \
+  --extra '{"enable_thinking": false}' --out wyniki/agent2.jsonl
+```
+
+Nasze wyniki i opis zadań: [localhost.pl/raport](https://localhost.pl/raport).
 
 ## Licencja
 
