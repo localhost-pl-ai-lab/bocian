@@ -1,12 +1,12 @@
 # Bocian
 
-Bocian to polski model językowy do pracy z narzędziami, dostrojony z [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B).
+**Bocian S 1.0** to polski model językowy do pracy z narzędziami, dostrojony z [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B).
 W tym repozytorium są instrukcje uruchomienia, poprawka do llama.cpp i nasze testy agentów. Wagi leżą na Hugging Face.
 
 | Wagi | Format | Uruchomienie |
 |---|---|---|
 | [Bocian-35B-A3B](https://huggingface.co/localhost-pl/Bocian-35B-A3B) | NVFP4 (W4A4) | SGLang |
-| [Bocian-35B-A3B-GGUF](https://huggingface.co/localhost-pl/Bocian-35B-A3B-GGUF) | GGUF, wariant s14 | llama.cpp z poprawką z tego repozytorium |
+| [Bocian-35B-A3B-GGUF](https://huggingface.co/localhost-pl/Bocian-35B-A3B-GGUF) | GGUF, IQ3_S | llama.cpp z poprawką z tego repozytorium |
 
 Wyniki i metodologia: [localhost.pl/raport](https://localhost.pl/raport). Symulator agenta: [localhost.pl/agent](https://localhost.pl/agent).
 
@@ -37,7 +37,7 @@ cmake -B build && cmake --build build -j
 cd ..
 
 LLAMA=llama.cpp-src/build/bin sh bocian/llama.cpp/run_bocian.sh \
-  bocian-s14-IQ3_S-HQ2.gguf bocian-s14-ple-Q4_0.gguf
+  Bocian-S-1.0-IQ3_S.gguf Bocian-S-1.0-ple-Q4_0.gguf
 ```
 
 ## Testy agentów
