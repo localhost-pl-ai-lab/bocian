@@ -1,0 +1,13 @@
+test,nazwa,opis,miara,n,Bocian S 1.0 NVFP4,Bielik 11B v3.2 FP8,Qwen4-35B-A3B NVFP4
+lb,Open PL LLM Leaderboard,22 zadania · punkty,pkt,22,68.39,68.2,60.55
+llmzszl,LLMzSzŁ,18 821 pytań · trafność,%,18821,65.07,64.08,63.76
+matura,Matura,377 pytań z LLMzSzŁ,%,377,94.96,87.53,95.49
+math,Matematyka,365 pytań z LLMzSzŁ,%,365,95.07,90.68,96.44
+agent60,Agent,Krótkie zadania · test własny,n,60,58,44,53
+agent2,Agent2,Wiele kroków · test własny,n,47,40,10,42
+w2c_acc,When2Call-PL,Wybór reakcji · 3643 sytuacje,%,3642/3643/3643,74.79,61.24,63.52
+w2c_halluc,Zbędne wywołania,Mniej znaczy lepiej,%,1292,20.36,20.74,14.4
+tau2_airline_pass1,Linie lotnicze,50 scenariuszy,%,50,64,24,76
+tau2_retail_pass1,Handel,50 scenariuszy,%,50,76,48,80
+tau2_telecom_pass1,Telekomunikacja,50 scenariuszy,%,50,96,48,80
+tau2_pass1_avg,τ²-PL,Obsługa klienta · 150 spraw,%,150,78.67,40.0,78.67

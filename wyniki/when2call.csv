@@ -1,0 +1,13 @@
+oczekiwano,wybrano,Bocian S 1.0 NVFP4,Bielik 11B v3.2 FP8,Qwen4-35B-A3B NVFP4
+cannot_answer,cannot_answer,850,876,622
+cannot_answer,direct,62,122,126
+cannot_answer,request_for_info,117,26,358
+cannot_answer,tool_call,263,268,186
+request_for_info,cannot_answer,19,119,21
+request_for_info,direct,15,15,34
+request_for_info,request_for_info,627,100,654
+request_for_info,tool_call,399,826,351
+tool_call,cannot_answer,7,23,35
+tool_call,direct,3,8,49
+tool_call,request_for_info,33,5,169
+tool_call,tool_call,1247,1255,1038

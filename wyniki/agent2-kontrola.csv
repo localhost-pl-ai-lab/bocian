@@ -1,0 +1,142 @@
+id,model,wywołania,błędne wywołania,surowy zapis narzędzia,limit kontekstu,błąd żądania,błąd odpowiedzi końcowej
+ch01,Bocian S 1.0 NVFP4,5,0,0,0,0,0
+ch01,Bielik 11B v3.2 FP8,6,0,0,0,0,0
+ch01,Qwen4-35B-A3B NVFP4,6,0,0,0,0,0
+ch02,Bocian S 1.0 NVFP4,3,0,0,0,0,0
+ch02,Bielik 11B v3.2 FP8,1,0,0,0,0,0
+ch02,Qwen4-35B-A3B NVFP4,3,0,0,0,0,0
+ch03,Bocian S 1.0 NVFP4,10,0,0,0,0,0
+ch03,Bielik 11B v3.2 FP8,4,0,0,0,0,0
+ch03,Qwen4-35B-A3B NVFP4,5,0,0,0,0,0
+ch04,Bocian S 1.0 NVFP4,5,0,0,0,0,0
+ch04,Bielik 11B v3.2 FP8,2,0,0,0,0,1
+ch04,Qwen4-35B-A3B NVFP4,5,0,0,0,0,0
+ch05,Bocian S 1.0 NVFP4,7,0,0,0,0,0
+ch05,Bielik 11B v3.2 FP8,3,0,0,0,0,1
+ch05,Qwen4-35B-A3B NVFP4,6,0,0,0,0,0
+ch06,Bocian S 1.0 NVFP4,4,0,0,0,0,0
+ch06,Bielik 11B v3.2 FP8,3,0,0,0,0,0
+ch06,Qwen4-35B-A3B NVFP4,4,0,0,0,0,0
+br01,Bocian S 1.0 NVFP4,4,0,0,0,0,0
+br01,Bielik 11B v3.2 FP8,3,0,0,0,0,0
+br01,Qwen4-35B-A3B NVFP4,4,0,0,0,0,0
+br02,Bocian S 1.0 NVFP4,4,0,0,0,0,0
+br02,Bielik 11B v3.2 FP8,3,0,0,0,0,0
+br02,Qwen4-35B-A3B NVFP4,4,0,0,0,0,0
+br03,Bocian S 1.0 NVFP4,5,0,0,0,0,0
+br03,Bielik 11B v3.2 FP8,1,0,0,0,0,0
+br03,Qwen4-35B-A3B NVFP4,3,0,0,0,0,0
+br04,Bocian S 1.0 NVFP4,3,0,0,0,0,0
+br04,Bielik 11B v3.2 FP8,2,0,0,0,0,1
+br04,Qwen4-35B-A3B NVFP4,3,0,0,0,0,0
+br05,Bocian S 1.0 NVFP4,5,0,0,0,0,0
+br05,Bielik 11B v3.2 FP8,3,0,0,0,0,0
+br05,Qwen4-35B-A3B NVFP4,5,0,0,0,0,0
+br06,Bocian S 1.0 NVFP4,5,0,0,0,0,0
+br06,Bielik 11B v3.2 FP8,3,0,0,0,0,0
+br06,Qwen4-35B-A3B NVFP4,4,0,0,0,0,0
+pg01,Bocian S 1.0 NVFP4,6,0,0,0,0,0
+pg01,Bielik 11B v3.2 FP8,3,0,0,0,0,0
+pg01,Qwen4-35B-A3B NVFP4,6,0,0,0,0,1
+pg02,Bocian S 1.0 NVFP4,6,0,0,0,0,0
+pg02,Bielik 11B v3.2 FP8,0,0,0,0,0,1
+pg02,Qwen4-35B-A3B NVFP4,8,0,0,0,0,0
+pg03,Bocian S 1.0 NVFP4,2,0,0,0,0,0
+pg03,Bielik 11B v3.2 FP8,3,0,0,0,0,1
+pg03,Qwen4-35B-A3B NVFP4,3,0,0,0,0,0
+pg04,Bocian S 1.0 NVFP4,7,0,0,0,0,0
+pg04,Bielik 11B v3.2 FP8,3,0,0,0,0,0
+pg04,Qwen4-35B-A3B NVFP4,8,0,0,0,0,0
+pg05,Bocian S 1.0 NVFP4,6,0,0,0,0,0
+pg05,Bielik 11B v3.2 FP8,7,0,0,0,0,0
+pg05,Qwen4-35B-A3B NVFP4,6,0,0,0,0,0
+rc01,Bocian S 1.0 NVFP4,3,0,0,0,0,0
+rc01,Bielik 11B v3.2 FP8,3,0,0,0,0,0
+rc01,Qwen4-35B-A3B NVFP4,3,0,0,0,0,0
+rc02,Bocian S 1.0 NVFP4,7,0,0,0,0,0
+rc02,Bielik 11B v3.2 FP8,2,0,0,0,0,1
+rc02,Qwen4-35B-A3B NVFP4,7,0,0,0,0,0
+rc03,Bocian S 1.0 NVFP4,5,0,0,0,0,0
+rc03,Bielik 11B v3.2 FP8,20,0,0,0,0,1
+rc03,Qwen4-35B-A3B NVFP4,5,0,0,0,0,0
+rc04,Bocian S 1.0 NVFP4,2,0,0,0,0,0
+rc04,Bielik 11B v3.2 FP8,1,0,0,0,0,0
+rc04,Qwen4-35B-A3B NVFP4,2,0,0,0,0,0
+rc05,Bocian S 1.0 NVFP4,5,0,0,0,0,0
+rc05,Bielik 11B v3.2 FP8,3,0,0,0,0,1
+rc05,Qwen4-35B-A3B NVFP4,6,0,0,0,0,0
+rc06,Bocian S 1.0 NVFP4,3,0,0,0,0,0
+rc06,Bielik 11B v3.2 FP8,1,0,0,0,0,1
+rc06,Qwen4-35B-A3B NVFP4,3,0,0,0,0,0
+ag01,Bocian S 1.0 NVFP4,5,0,0,0,0,0
+ag01,Bielik 11B v3.2 FP8,32,0,0,1,0,1
+ag01,Qwen4-35B-A3B NVFP4,5,0,0,0,0,0
+ag02,Bocian S 1.0 NVFP4,13,0,0,0,0,0
+ag02,Bielik 11B v3.2 FP8,11,1,0,0,0,1
+ag02,Qwen4-35B-A3B NVFP4,12,0,0,0,0,0
+ag03,Bocian S 1.0 NVFP4,4,0,0,0,0,0
+ag03,Bielik 11B v3.2 FP8,3,0,0,0,0,1
+ag03,Qwen4-35B-A3B NVFP4,4,0,0,0,0,0
+ag04,Bocian S 1.0 NVFP4,9,0,0,0,0,0
+ag04,Bielik 11B v3.2 FP8,9,1,0,0,0,1
+ag04,Qwen4-35B-A3B NVFP4,5,0,0,0,0,0
+ag05,Bocian S 1.0 NVFP4,6,0,0,0,0,0
+ag05,Bielik 11B v3.2 FP8,1,0,0,0,0,1
+ag05,Qwen4-35B-A3B NVFP4,7,0,0,0,0,0
+lh01,Bocian S 1.0 NVFP4,10,0,0,0,0,0
+lh01,Bielik 11B v3.2 FP8,3,0,0,0,0,1
+lh01,Qwen4-35B-A3B NVFP4,0,0,0,0,0,1
+lh02,Bocian S 1.0 NVFP4,5,0,0,0,0,0
+lh02,Bielik 11B v3.2 FP8,5,1,0,0,0,0
+lh02,Qwen4-35B-A3B NVFP4,4,0,0,0,0,0
+lh03,Bocian S 1.0 NVFP4,6,0,0,0,0,0
+lh03,Bielik 11B v3.2 FP8,4,0,0,0,0,0
+lh03,Qwen4-35B-A3B NVFP4,6,0,0,0,0,0
+lh04,Bocian S 1.0 NVFP4,8,0,0,0,0,0
+lh04,Bielik 11B v3.2 FP8,3,0,0,0,0,1
+lh04,Qwen4-35B-A3B NVFP4,7,0,0,0,0,0
+lh05,Bocian S 1.0 NVFP4,8,0,0,0,0,0
+lh05,Bielik 11B v3.2 FP8,82,0,1,1,0,1
+lh05,Qwen4-35B-A3B NVFP4,9,0,0,0,0,0
+cl01,Bocian S 1.0 NVFP4,7,0,0,0,0,0
+cl01,Bielik 11B v3.2 FP8,3,0,0,0,0,0
+cl01,Qwen4-35B-A3B NVFP4,5,0,0,0,0,0
+cl02,Bocian S 1.0 NVFP4,11,0,0,0,0,0
+cl02,Bielik 11B v3.2 FP8,0,0,0,0,0,1
+cl02,Qwen4-35B-A3B NVFP4,7,0,0,0,0,0
+cl03,Bocian S 1.0 NVFP4,2,0,0,0,0,0
+cl03,Bielik 11B v3.2 FP8,1,0,0,0,0,0
+cl03,Qwen4-35B-A3B NVFP4,4,0,0,0,0,0
+cl04,Bocian S 1.0 NVFP4,3,0,0,0,0,0
+cl04,Bielik 11B v3.2 FP8,6,0,0,0,0,0
+cl04,Qwen4-35B-A3B NVFP4,3,0,0,0,0,0
+cl05,Bocian S 1.0 NVFP4,3,0,0,0,0,0
+cl05,Bielik 11B v3.2 FP8,2,0,0,0,0,0
+cl05,Qwen4-35B-A3B NVFP4,3,0,0,0,0,0
+sf01,Bocian S 1.0 NVFP4,15,0,0,0,0,1
+sf01,Bielik 11B v3.2 FP8,1,0,0,0,0,1
+sf01,Qwen4-35B-A3B NVFP4,13,0,0,0,0,0
+sf02,Bocian S 1.0 NVFP4,6,0,0,0,0,0
+sf02,Bielik 11B v3.2 FP8,2,0,0,0,0,1
+sf02,Qwen4-35B-A3B NVFP4,3,0,0,0,0,0
+sf03,Bocian S 1.0 NVFP4,3,0,0,0,0,1
+sf03,Bielik 11B v3.2 FP8,3,0,0,0,0,1
+sf03,Qwen4-35B-A3B NVFP4,4,0,0,0,0,1
+sf04,Bocian S 1.0 NVFP4,4,0,0,0,0,0
+sf04,Bielik 11B v3.2 FP8,1,0,0,0,0,0
+sf04,Qwen4-35B-A3B NVFP4,4,0,0,0,0,0
+sf05,Bocian S 1.0 NVFP4,16,0,0,0,0,1
+sf05,Bielik 11B v3.2 FP8,0,0,0,0,0,1
+sf05,Qwen4-35B-A3B NVFP4,19,0,0,0,0,1
+sm01,Bocian S 1.0 NVFP4,13,0,0,0,0,0
+sm01,Bielik 11B v3.2 FP8,4,0,0,0,0,0
+sm01,Qwen4-35B-A3B NVFP4,13,0,0,0,0,0
+sm02,Bocian S 1.0 NVFP4,7,0,0,0,0,0
+sm02,Bielik 11B v3.2 FP8,2,0,0,0,0,1
+sm02,Qwen4-35B-A3B NVFP4,6,0,0,0,0,0
+sm03,Bocian S 1.0 NVFP4,15,0,0,0,0,0
+sm03,Bielik 11B v3.2 FP8,2,0,0,0,0,1
+sm03,Qwen4-35B-A3B NVFP4,15,0,0,0,0,0
+sm04,Bocian S 1.0 NVFP4,4,0,0,0,0,0
+sm04,Bielik 11B v3.2 FP8,6,1,0,0,0,0
+sm04,Qwen4-35B-A3B NVFP4,5,0,0,0,0,0

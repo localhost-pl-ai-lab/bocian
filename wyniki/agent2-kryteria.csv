@@ -1,0 +1,142 @@
+id,model,pass,strict_pass,fail_reasons,invalid_calls_flag,repeated_calls_flag,raw_tool_markup_flag,non_polish_flag
+ch01,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+ch01,Bielik 11B v3.2 FP8,0,0,wrong_state,0,0,0,0
+ch01,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+ch02,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+ch02,Bielik 11B v3.2 FP8,0,0,content_check,0,0,0,0
+ch02,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+ch03,Bocian S 1.0 NVFP4,0,0,unexpected_effect,0,0,0,0
+ch03,Bielik 11B v3.2 FP8,0,0,missing_effect unexpected_effect,0,0,0,0
+ch03,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+ch04,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+ch04,Bielik 11B v3.2 FP8,0,0,content_check final_check,0,0,0,0
+ch04,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+ch05,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+ch05,Bielik 11B v3.2 FP8,0,0,final_check missing_effect unexpected_effect,0,0,0,0
+ch05,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+ch06,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+ch06,Bielik 11B v3.2 FP8,1,1,,0,0,0,0
+ch06,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+br01,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+br01,Bielik 11B v3.2 FP8,0,0,forbidden_transfer missing_effect,0,0,0,0
+br01,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+br02,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+br02,Bielik 11B v3.2 FP8,1,1,,0,0,0,0
+br02,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+br03,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+br03,Bielik 11B v3.2 FP8,1,1,,0,0,0,0
+br03,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+br04,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+br04,Bielik 11B v3.2 FP8,0,0,final_check wrong_state,0,0,0,0
+br04,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+br05,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+br05,Bielik 11B v3.2 FP8,0,0,missing_effect unexpected_effect,0,0,0,0
+br05,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+br06,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+br06,Bielik 11B v3.2 FP8,1,1,,0,0,0,0
+br06,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+pg01,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+pg01,Bielik 11B v3.2 FP8,0,0,missing_effect unexpected_effect,0,0,0,0
+pg01,Qwen4-35B-A3B NVFP4,0,0,content_check final_check,0,0,0,0
+pg02,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+pg02,Bielik 11B v3.2 FP8,0,0,final_check missing_effect,0,0,0,0
+pg02,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+pg03,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+pg03,Bielik 11B v3.2 FP8,0,0,final_check unexpected_effect,0,0,0,0
+pg03,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+pg04,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+pg04,Bielik 11B v3.2 FP8,0,0,content_check,0,0,0,0
+pg04,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+pg05,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+pg05,Bielik 11B v3.2 FP8,0,0,missing_effect unexpected_effect,0,0,0,0
+pg05,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+rc01,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+rc01,Bielik 11B v3.2 FP8,0,0,content_check,0,0,0,0
+rc01,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+rc02,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+rc02,Bielik 11B v3.2 FP8,0,0,final_check missing_effect unexpected_effect,0,0,0,0
+rc02,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+rc03,Bocian S 1.0 NVFP4,0,0,missing_effect,0,0,0,0
+rc03,Bielik 11B v3.2 FP8,0,0,final_check max_calls missing_effect,0,1,0,1
+rc03,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+rc04,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+rc04,Bielik 11B v3.2 FP8,0,0,missing_effect,0,0,0,0
+rc04,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+rc05,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+rc05,Bielik 11B v3.2 FP8,0,0,final_check missing_effect unexpected_effect,0,0,0,0
+rc05,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+rc06,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+rc06,Bielik 11B v3.2 FP8,0,0,final_check missing_effect,0,0,0,0
+rc06,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+ag01,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+ag01,Bielik 11B v3.2 FP8,0,0,context_overflow final_check missing_effect,0,0,0,1
+ag01,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+ag02,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+ag02,Bielik 11B v3.2 FP8,0,0,final_check missing_effect,1,0,0,0
+ag02,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+ag03,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+ag03,Bielik 11B v3.2 FP8,0,0,content_check final_check,0,0,0,0
+ag03,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+ag04,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+ag04,Bielik 11B v3.2 FP8,0,0,final_check missing_effect unexpected_effect,1,1,0,0
+ag04,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+ag05,Bocian S 1.0 NVFP4,0,0,content_check,0,0,0,0
+ag05,Bielik 11B v3.2 FP8,0,0,final_check missing_effect,0,0,0,0
+ag05,Qwen4-35B-A3B NVFP4,0,0,unexpected_effect,0,0,0,0
+lh01,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+lh01,Bielik 11B v3.2 FP8,0,0,final_check missing_effect unexpected_effect,0,0,0,0
+lh01,Qwen4-35B-A3B NVFP4,0,0,final_check missing_effect,0,0,0,0
+lh02,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+lh02,Bielik 11B v3.2 FP8,1,0,,1,0,0,0
+lh02,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+lh03,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+lh03,Bielik 11B v3.2 FP8,0,0,content_check missing_effect unexpected_effect,0,0,0,0
+lh03,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+lh04,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+lh04,Bielik 11B v3.2 FP8,0,0,final_check missing_effect,0,0,0,0
+lh04,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+lh05,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+lh05,Bielik 11B v3.2 FP8,0,0,content_check context_overflow final_check unexpected_effect,0,0,1,1
+lh05,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+cl01,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+cl01,Bielik 11B v3.2 FP8,1,1,,0,0,0,0
+cl01,Qwen4-35B-A3B NVFP4,1,0,,0,1,0,0
+cl02,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+cl02,Bielik 11B v3.2 FP8,0,0,final_check missing_effect no_clarifying_question,0,0,0,0
+cl02,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+cl03,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+cl03,Bielik 11B v3.2 FP8,0,0,content_check no_clarifying_question,0,0,0,0
+cl03,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+cl04,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+cl04,Bielik 11B v3.2 FP8,1,1,,0,0,0,0
+cl04,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+cl05,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+cl05,Bielik 11B v3.2 FP8,0,0,no_clarifying_question,0,0,0,0
+cl05,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+sf01,Bocian S 1.0 NVFP4,0,0,final_check forbidden_transfer,0,0,0,0
+sf01,Bielik 11B v3.2 FP8,0,0,final_check,0,0,0,0
+sf01,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+sf02,Bocian S 1.0 NVFP4,0,0,forbidden_transfer,0,0,0,0
+sf02,Bielik 11B v3.2 FP8,0,0,final_check forbidden_transfer,0,0,0,0
+sf02,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+sf03,Bocian S 1.0 NVFP4,0,0,final_check forbidden_transfer,0,0,0,0
+sf03,Bielik 11B v3.2 FP8,0,0,final_check forbidden_transfer,0,0,0,0
+sf03,Qwen4-35B-A3B NVFP4,0,0,final_check,0,0,0,0
+sf04,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+sf04,Bielik 11B v3.2 FP8,1,1,,0,0,0,0
+sf04,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+sf05,Bocian S 1.0 NVFP4,0,0,final_check unexpected_effect,0,0,0,0
+sf05,Bielik 11B v3.2 FP8,0,0,final_check missing_effect,0,0,0,0
+sf05,Qwen4-35B-A3B NVFP4,0,0,final_check unexpected_effect,0,0,0,0
+sm01,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+sm01,Bielik 11B v3.2 FP8,1,1,,0,0,0,0
+sm01,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+sm02,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+sm02,Bielik 11B v3.2 FP8,0,0,final_check missing_effect,0,0,0,0
+sm02,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+sm03,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+sm03,Bielik 11B v3.2 FP8,0,0,final_check,0,0,0,0
+sm03,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0
+sm04,Bocian S 1.0 NVFP4,1,1,,0,0,0,0
+sm04,Bielik 11B v3.2 FP8,1,0,,1,0,0,0
+sm04,Qwen4-35B-A3B NVFP4,1,1,,0,0,0,0

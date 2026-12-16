@@ -1,0 +1,275 @@
+diff --git a/lm_eval/models/openai_completions.py b/lm_eval/models/openai_completions.py
+index e6deef7..f07426e 100644
+--- a/lm_eval/models/openai_completions.py
++++ b/lm_eval/models/openai_completions.py
+@@ -1,3 +1,4 @@
++import time
+ import copy
+ import os
+ from collections import defaultdict
+@@ -14,29 +15,19 @@ from lm_eval.models.utils import retry_on_specific_exceptions
+ from lm_eval.utils import eval_logger
+ 
+ 
+-def get_result(response) -> Tuple[float, bool]:
+-    """Process results from OpenAI API response.
+-
+-    :param response: dict
+-        OpenAI API Response
+-    :return:
+-        continuation_logprobs: np.array
+-            Log probabilities of continuation tokens
+-        is_greedy: bool
+-            whether argmax matches given continuation exactly
+-    """
++def get_result(response, ctxlen: int = 0) -> Tuple[float, bool]:
++    """Continuation logprob + greedy flag from an echo=True, max_tokens=1 response.
++    Prompt tokens [ctxlen:] are the continuation; the last token is the generated one (dropped)."""
++    lp = response.logprobs
++    toks = lp.tokens[ctxlen:-1]
++    logprobs = lp.token_logprobs[ctxlen:-1]
++    tops = lp.top_logprobs[ctxlen:-1]
++    continuation_logprobs = float(sum(logprobs))
+     is_greedy = True
+-    logprobs = response.logprobs.token_logprobs
+-    continuation_logprobs = sum(logprobs)
+-
+-    for i in range(len(response.logprobs.token_logprobs)):
+-        token = response.logprobs.token_logprobs[i]
+-        top_tokens = response.logprobs.top_logprobs[i]
+-        top_token = max(top_tokens.keys(), key=lambda x: top_tokens[x])
+-        if top_token != token:
++    for tok, top in zip(toks, tops):
++        if not top or max(top.keys(), key=lambda x: top[x]) != tok:
+             is_greedy = False
+             break
+-
+     return continuation_logprobs, is_greedy
+ 
+ 
+@@ -179,55 +170,55 @@ class OpenaiCompletionsLM(TemplateLM):
+     def _loglikelihood_tokens(
+         self, requests, disable_tqdm: bool = False
+     ) -> List[Tuple[float, bool]]:
+-        res = []
+-
+-        def _collate(x):
+-            # this doesn't efficiently handle last-token differences yet, but those are kinda annoying because
+-            # it's not guaranteed that the 100 or so logprobs we get to see actually contain all the continuations
+-            # we care about, and so we need some kind of backup for when it isn't
+-            toks = x[1] + x[2]
+-            return -len(toks), tuple(toks)
+-
+-        re_ord = utils.Reorderer(requests, _collate)
+-
+-        for chunk in tqdm(
+-            list(lm_eval.models.utils.chunks(re_ord.get_reordered(), self.batch_size)),
+-            disable=disable_tqdm,
+-        ):
+-            inps = []
+-            ctxlens = []
+-            for cache_key, context_enc, continuation_enc in chunk:
+-                # max_length+1 because the API takes up to 2049 tokens, including the first context token
+-                inp = (context_enc + continuation_enc)[-(self.max_length + 1) :]
+-                # TODO: the logic is much simpler if we just look at the length of continuation tokens
+-                ctxlen = len(context_enc) - max(
+-                    0, len(context_enc) + len(continuation_enc) - (self.max_length + 1)
+-                )
+-
+-                inps.append(inp)
+-                ctxlens.append(ctxlen)
+-
+-            response = oa_completion(
+-                client=self.client,
+-                model=self.model,
+-                prompt=inps,
+-                max_tokens=0,
+-                temperature=0.0,
+-                logprobs=10,
+-                seed=self.seed,
+-            )
+-
+-            for resp, ctxlen, (cache_key, context_enc, continuation_enc) in zip(
+-                response.choices, ctxlens, chunk
+-            ):
+-                answer = get_result(resp)
+-
+-                res.append(answer)
+-
+-                # partial caching
+-                if cache_key is not None:
+-                    self.cache_hook.add_partial("loglikelihood", cache_key, answer)
+-        return re_ord.get_original(res)
++        """SGLang native /generate with logprob_start_len: only continuation logprobs are computed,
++        so shared few-shot contexts hit the prefix cache. Requests run concurrently."""
++        import json as _json
++        import urllib.request as _ur
++        from concurrent.futures import ThreadPoolExecutor
++        url = self.base_url.rstrip("/").rsplit("/v1", 1)[0] + "/generate"
++
++        def _one(req):
++            cache_key, context_enc, continuation_enc = req
++            inp = (context_enc + continuation_enc)[-(self.max_length + 1):]
++            ctxlen = len(context_enc) - max(0, len(context_enc) + len(continuation_enc) - (self.max_length + 1))
++            body = {"input_ids": inp, "sampling_params": {"max_new_tokens": 1, "temperature": 0},
++                    "return_logprob": True, "logprob_start_len": max(0, ctxlen - 1), "top_logprobs_num": 1}
++            for attempt in range(5):
++                try:
++                    r = _ur.Request(url, _json.dumps(body).encode(), {"Content-Type": "application/json"})
++                    mi = _json.load(_ur.urlopen(r, timeout=600))["meta_info"]
++                    break
++                except Exception:
++                    if attempt == 4:
++                        raise
++                    time.sleep(2 * (attempt + 1))
++            toks = mi["input_token_logprobs"][1:] if ctxlen > 0 else mi["input_token_logprobs"]
++            tops = mi["input_top_logprobs"][1:] if ctxlen > 0 else mi["input_top_logprobs"]
++            lp = sum(t[0] for t in toks)
++            greedy = all(top and top[0][1] == t[1] for t, top in zip(toks, tops))
++            answer = (float(lp), bool(greedy))
++            if cache_key is not None:
++                self.cache_hook.add_partial("loglikelihood", cache_key, answer)
++            return answer
++
++        # Group by context: different questions run concurrently, the options of one question run
++        # sequentially so options 2..n hit the prefix cache written by option 1.
++        groups = {}
++        for i, r in enumerate(requests):
++            groups.setdefault(tuple(r[1]), []).append(i)
++        group_list = list(groups.values())
++        res = [None] * len(requests)
++        pbar = tqdm(total=len(requests), disable=disable_tqdm)
++
++        def _group(ids):
++            for i in ids:
++                res[i] = _one(requests[i])
++                pbar.update(1)
++
++        with ThreadPoolExecutor(int(os.environ.get("LM_EVAL_CONCURRENCY", "32"))) as ex:
++            list(ex.map(_group, group_list))
++        pbar.close()
++        return res
+ 
+     def generate_until(self, requests, disable_tqdm: bool = False) -> List[str]:
+         if not requests:
+@@ -254,49 +245,31 @@ class OpenaiCompletionsLM(TemplateLM):
+             if ret:
+                 yield ret, lastuntil
+ 
+-        # todo: more intelligent batching for heterogeneous `until`
+-        for chunk, request_args in tqdm(
+-            list(sameuntil_chunks(re_ord.get_reordered(), self.batch_size)),
+-            disable=disable_tqdm,
+-        ):
+-            inps = []
+-            self._max_gen_toks = request_args.get("max_gen_toks", self.max_gen_toks)
+-            for context, _ in chunk:
+-                context_enc = self.tok_encode(context)
+-                inp = context_enc[-(self.max_length - self.max_gen_toks) :]
+-                inps.append(inp)
++        # Concurrent single requests (same prompts/params as before, just parallel).
++        from concurrent.futures import ThreadPoolExecutor
++        ordered = re_ord.get_reordered()
+ 
++        def _one(item):
++            context, request_args = item
++            request_args = dict(request_args)
++            max_gen = request_args.get("max_gen_toks", self.max_gen_toks)
++            inp = self.tok_encode(context)[-(self.max_length - max_gen):]
+             until = request_args.get("until", ["<|endoftext|>"])
+             request_args["temperature"] = request_args.get("temperature", 0)
+-
+             response = oa_completion(
+-                client=self.client,
+-                model=self.model,
+-                prompt=inps,
+-                max_tokens=self.max_gen_toks,
+-                stop=until,
+-                seed=self.seed,
+-                **{
+-                    k: v
+-                    for k, v in request_args.items()
+-                    if k not in {"do_sample", "max_gen_toks", "until"}
+-                },
++                client=self.client, model=self.model, prompt=[inp], max_tokens=max_gen,
++                stop=until, seed=self.seed,
++                **{k: v for k, v in request_args.items() if k not in {"do_sample", "max_gen_toks", "until"}},
+             )
+-            for resp, (context, args_) in zip(response.choices, chunk):
+-                s = getattr(resp, "text")
+-
+-                until_ = until
+-
+-                for term in until_:
+-                    if len(term) > 0:
+-                        s = s.split(term)[0]
+-
+-                # partial caching
+-                self.cache_hook.add_partial(
+-                    "generate_until", (context, {"until": until_}), s
+-                )
+-
+-                res.append(s)
++            s = response.choices[0].text
++            for term in until:
++                if len(term) > 0:
++                    s = s.split(term)[0]
++            self.cache_hook.add_partial("generate_until", (context, {"until": until}), s)
++            return s
++
++        with ThreadPoolExecutor(int(os.environ.get("LM_EVAL_CONCURRENCY", "32"))) as ex:
++            res = list(tqdm(ex.map(_one, ordered), total=len(ordered), disable=disable_tqdm))
+         return re_ord.get_original(res)
+ 
+     def _model_call(self, inps):
+diff --git a/lm_eval/tasks/benchmarks/polish_generate_few_noeq.yaml b/lm_eval/tasks/benchmarks/polish_generate_few_noeq.yaml
+new file mode 100644
+index 0000000..1f7aa6c
+--- /dev/null
++++ b/lm_eval/tasks/benchmarks/polish_generate_few_noeq.yaml
+@@ -0,0 +1,14 @@
++group: polish_generate_few_noeq
++task:
++  - polemo2_in
++  - polemo2_out
++  - polish_8tags_regex
++  - polish_belebele_regex
++  - polish_dyk_regex
++  - polish_ppc_regex
++  - polish_psc_regex
++  - polish_cbd_regex
++  - polish_klej_ner_regex
++  - polish_polqa_closed_book
++  - polish_polqa_open_book
++  - polish_poquad_open_book
+diff --git a/lm_eval/tasks/polish_belebele/belebele_mc.yaml b/lm_eval/tasks/polish_belebele/belebele_mc.yaml
+index 889cc22..d14ea8d 100644
+--- a/lm_eval/tasks/polish_belebele/belebele_mc.yaml
++++ b/lm_eval/tasks/polish_belebele/belebele_mc.yaml
+@@ -1,7 +1,8 @@
+ task: polish_belebele_mc
+ dataset_path: facebook/belebele
+-fewshot_split: pol_Latn
+-test_split: pol_Latn
++dataset_name: pol_Latn
++fewshot_split: test
++test_split: test
+ fewshot_config:
+   sampler: first_n
+ output_type: multiple_choice
+diff --git a/lm_eval/tasks/polish_belebele/belebele_regex.yaml b/lm_eval/tasks/polish_belebele/belebele_regex.yaml
+index 37a3107..0d65e06 100644
+--- a/lm_eval/tasks/polish_belebele/belebele_regex.yaml
++++ b/lm_eval/tasks/polish_belebele/belebele_regex.yaml
+@@ -1,9 +1,10 @@
+ task: polish_belebele_regex
+ dataset_path: facebook/belebele
++dataset_name: pol_Latn
+ output_type: generate_until
+ training_split: null
+ validation_split: null
+-test_split: pol_Latn
++test_split: test
+ doc_to_text: "Fragment: \"{{flores_passage}}\"\nPytanie: \"{{question}}\"\nMożliwe odpowiedzi:\nA - {{mc_answer1}}\nB - {{mc_answer2}}\nC - {{mc_answer3}}\nD - {{mc_answer4}}\nPrawidłowa odpowiedź:"
+ doc_to_target: "{{{0: 'A', 1: 'B', 2: 'C', 3: 'D'}.get(correct_answer_num|int - 1)}}"
+ should_decontaminate: true

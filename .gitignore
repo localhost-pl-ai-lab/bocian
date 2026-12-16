@@ -1,2 +1,8 @@
 __pycache__/
-wyniki/
+wyniki/nowe/
+/data/
+/out/
+/venv/
+/lm-evaluation-harness/
+/bocian-tokenizer/
+*.gguf

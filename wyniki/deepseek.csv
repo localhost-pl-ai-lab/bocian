@@ -1,0 +1,11 @@
+model,czas,test,nazwa,sekcja,wynik,skala,jednostka
+DeepSeek-V4.1-Flash-1214,2026-12-15 22:52 CET,agent60,Agent,agent,58.0,60,zaliczone
+DeepSeek-V4.1-Flash-1214,2026-12-15 23:06 CET,agent2,Agent2,agent2,44.0,47,zaliczone
+DeepSeek-V4.1-Flash-1214,2026-12-15 23:06 CET,w2c,When2Call-PL,when2call,68.73,100,%
+DeepSeek-V4.1-Flash-1214,2026-12-16 11:46 CET,tau2_airline,τ² · lotnictwo,tau,84.0,100,%
+DeepSeek-V4.1-Flash-1214,2026-12-16 11:44 CET,tau2_retail,τ² · handel,tau,76.0,100,%
+DeepSeek-V4.1-Flash-1214,2026-12-15 23:20 CET,tau2_telecom,τ² · telekomunikacja,tau,96.0,100,%
+DeepSeek-V4.1-Flash-1214,2026-12-16 11:46 CET,tau2_avg,τ² · średnia,tau,85.33,100,%
+DeepSeek-V4.1-Flash-1214,2026-12-15 23:20 CET,llmzszl,LLMzSzŁ,egzaminy,78.95,100,%
+DeepSeek-V4.1-Flash-1214,2026-12-15 23:06 CET,matura_cot,Matura,egzaminy,96.02,100,%
+DeepSeek-V4.1-Flash-1214,2026-12-15 23:06 CET,math_cot,Matematyka,egzaminy,97.81,100,%
