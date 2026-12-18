@@ -1,6 +1,6 @@
 # Bocian
 
-**Bocian S 1.0** to polski model językowy do pracy z narzędziami, dostrojony z [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B).
+**Bocian S 1.01** to polski model językowy do pracy z narzędziami, dostrojony z [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B).
 W tym repozytorium są instrukcje uruchomienia, poprawka do llama.cpp, skrypty testów i wyniki. Wagi leżą na Hugging Face.
 
 | Wagi | Format | Uruchomienie |
@@ -22,11 +22,16 @@ docker run --rm --gpus all --ipc=host -p 127.0.0.1:30000:30000 \
   --trust-remote-code \
   --context-length 32768 \
   --tool-call-parser qwen4 \
+  --reasoning-parser qwen4 \
   --mem-fraction-static 0.8 \
   --host 0.0.0.0 --port 30000
 ```
 
 API zgodne z OpenAI działa pod `http://127.0.0.1:30000/v1`.
+
+Model domyślnie myśli na poziomie `high`. Poziom wybierasz w zapytaniu: `"chat_template_kwargs": {"reasoning_effort": "low"}` (albo `"high"`, `"xhigh"`), a myślenie wyłączasz przez `"chat_template_kwargs": {"enable_thinking": false}`. Do zadań agentowych zalecamy włączone myślenie.
+
+Poprzednia wersja, Bocian S 1.0, jest na Hugging Face pod tagiem `v1.0` (`--revision v1.0`).
 
 ## llama.cpp
 
@@ -45,12 +50,19 @@ cd ..
 hf download localhost-pl/Bocian-35B-A3B-GGUF --include "*.gguf" --local-dir .
 
 LLAMA=llama.cpp-src/build/bin sh bocian/llama.cpp/run_bocian.sh \
-  Bocian-S-1.0-IQ3_S.gguf Bocian-S-1.0-ple-Q4_0.gguf
+  Bocian-S-1.01-IQ3_S.gguf Bocian-S-1.01-ple-Q4_0.gguf
+```
+
+Myślenie jest domyślnie włączone. Jeśli odpowiedzi są za wolne, wyślij `"chat_template_kwargs": {"reasoning_effort": "low"}` albo uruchom serwer z `BOCIAN_THINK=off`.
+
+```bash
+# wersja bez myślenia
+BOCIAN_THINK=off LLAMA=llama.cpp-src/build/bin sh bocian/llama.cpp/run_bocian.sh
 ```
 
 ## Testy
 
-W katalogu [`testy`](testy) są skrypty, którymi mierzyliśmy model, z instrukcjami. W [`wyniki`](wyniki) są werdykty z naszych prób i skrypt, który przelicza z nich tabele.
+W katalogu [`testy`](testy) są skrypty, którymi mierzyliśmy model, z instrukcjami. W [`wyniki`](wyniki) są werdykty z naszych prób i skrypt, który przelicza z nich tabele. Te wyniki dotyczą Bociana S 1.0 bez myślenia; polecenia poniżej je odtwarzają. Skrypty działają tak samo z 1.01.
 
 Na początek wystarczą Python 3.11 i działający serwer:
 
@@ -59,7 +71,7 @@ python3 testy/agent/run_agent_bench.py --base http://127.0.0.1:30000/v1 --model 
   --extra '{"enable_thinking": false}' --out wyniki/nowe/agent.jsonl
 ```
 
-To 60 polskich poleceń z narzędziami. Ocenia kod, bez modelu w roli sędziego. Dla llama.cpp użyj adresu `http://127.0.0.1:18080/v1`.
+To 60 polskich poleceń z narzędziami. Ocenia kod, bez modelu w roli sędziego. Bez `--extra` model 1.01 pracuje z myśleniem, które zalecamy do zadań agentowych. Dla llama.cpp użyj adresu `http://127.0.0.1:18080/v1`.
 
 ## Licencja
 
