@@ -72,7 +72,7 @@ BOCIAN_THINK=off LLAMA=llama.cpp-src/build/bin sh bocian/llama.cpp/run_bocian.sh
 BOCIAN_SPEC=off LLAMA=llama.cpp-src/build/bin sh bocian/llama.cpp/run_bocian.sh
 ```
 
-Wariant Q8F (warstwy gęste w Q8_0, plik o 0,7 GB większy) ma niższą perplexity i jest szybszy w PolyStracie na kartach NVIDIA. Na Macu 24 GB zostań przy IQ3_S-MTP. Szczegóły: [Bocian-35B-A3B-GGUF](https://huggingface.co/localhost-pl/Bocian-35B-A3B-GGUF).
+Wariant Q8F (warstwy gęste w Q8_0, plik o 0,7 GB większy) ma niższą perplexity i jest szybszy w PolyStracie na kartach NVIDIA. Na Macu 24 GB Q8F nie mieści się w pamięci GPU, więc tam używaj IQ3_S-MTP. Szczegóły: [Bocian-35B-A3B-GGUF](https://huggingface.co/localhost-pl/Bocian-35B-A3B-GGUF).
 
 Poprawka `llama.cpp/nvfp4_act_sat.patch` jest potrzebna tylko do plików GGUF wersji 1.0 i 1.01 (tagi `v1.0` i `v1.01` repozytorium GGUF).
 
